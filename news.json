@@ -1,82 +1,131 @@
 {
-    "last_updated": "2026-11-28T19:26:43.471039+00:00",
+    "last_updated": "2026-11-29T05:01:59.127250+00:00",
     "articles": [
         {
-            "title": "J&K gets advocate general after 2 years",
-            "summary": "Recent news snippets cover K-pop group Stray Kids member Felix detailing his tour downtime activities, focusing on food, fitness, and gaming. Separately, a historian suggests that Princess Kate's cancer documentary signals a new era of royal openness within the British Monarchy. These updates highlight international entertainment trends and evolving public communication strategies from prominent international figures.",
-            "url": "https://timesofindia.indiatimes.com/india/jk-gets-advocate-general-after-2-years/articleshow/136231920.cms",
+            "title": "Russia commissions nuclear sub armed with hypersonic missiles (VIDEOS)",
+            "summary": "Russia has commissioned the 'Perm,' its first nuclear-powered submarine designed to carry Zircon hypersonic cruise missiles as standard armament. This strategic addition significantly bolsters Russia's naval capabilities and its conventional deterrence, marking a major advancement in its military technology. The 'Perm' represents a new class of advanced submarines for the Russian Navy.",
+            "url": "https://rt-english.com/russia/649437-russia-commissions-nuclear-sub-hypersonic/",
+            "category": "Defence",
+            "date": "2026-11-28T04:18:01Z"
+        },
+        {
+            "title": "Quick Shifter by variatype",
+            "summary": "The provided text is not a news article for SSB aspirants but a generic welcome message for font downloads. It instructs users to carefully review the terms, conditions, and license agreement before installing the font to understand usage rights. This content focuses on digital asset licensing rather than current affairs.",
+            "url": "https://www.fontspace.com/quick-shifter-font-f175183",
+            "category": "Sci & Tech",
+            "date": "2026-11-28T03:44:36Z"
+        },
+        {
+            "title": "Taiwan votes in local elections to choose mayors, other leaders",
+            "summary": "Taiwan is currently holding crucial local elections across its 22 cities and counties, with citizens voting for mayors, council members, and other community leaders. These polls have proven unusually competitive in some of the island's largest urban areas, reflecting significant engagement and diverse political dynamics among its populace. The results will shape local governance and potentially influence broader political narratives.",
+            "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders",
             "category": "International",
-            "date": "2026-11-27T19:12:36Z"
+            "date": "2026-11-28T02:05:27Z"
+        },
+        {
+            "title": "10 Batman Storylines That Changed the DC Universe Forever",
+            "summary": "The article details Batman's evolution from a pulp detective to a profound psychological figure within the DC universe, significantly influenced by landmark comic arcs. Key developments, particularly Frank Miller's \"The Dark Knight Returns\" in the 1980s, are highlighted for their role in reshaping his enduring mythos and character depth over decades of publication.",
+            "url": "https://screenrant.com/batman-stories-changed-dc-universe-forever/",
+            "category": "National",
+            "date": "2026-11-28T01:30:18Z"
+        },
+        {
+            "title": "Taiwan votes in high-stakes local elections as China watches closely",
+            "summary": "Taiwanese citizens participated in local elections on Saturday, selecting mayors, county chiefs, and council members across 22 cities and counties. This closely observed electoral contest is significant as it could indicate shifts in public sentiment and potentially influence national politics or cross-strait relations, offering insights into Taiwan's democratic landscape and future trajectory.",
+            "url": "https://timesofindia.indiatimes.com/world/rest-of-world/taiwan-votes-in-high-stakes-local-elections-as-china-watches-closely/articleshow/136236059.cms",
+            "category": "International",
+            "date": "2026-11-28T00:53:35Z"
+        },
+        {
+            "title": "Star Wars: Bob Iger Reportedly \"Hated\" George Lucas' Sequel Trilogy Plans \u2014 And Refused To Make Them",
+            "summary": "Disney's $4 billion acquisition of Lucasfilm aimed to develop a new Star Wars sequel trilogy. Although George Lucas provided original story outlines, he was not slated to direct the films. This major corporate transaction reshaped the iconic franchise's future direction and creative leadership on a global scale.",
+            "url": "https://comicbookmovie.com/sci_fi/star-wars/star-wars-bob-iger-reportedly-hated-george-lucas-sequel-trilogy-plans-and-refused-to-make-them-a231232",
+            "category": "International",
+            "date": "2026-11-27T23:08:00Z"
+        },
+        {
+            "title": "Putin unveils new nuclear submarine",
+            "summary": "A critical component of a website encountered a loading failure, potentially stemming from browser extensions, network disruptions, or specific browser configurations. Users experiencing this issue are advised to take remedial actions such as verifying their internet connection, disabling ad-blockers, or switching to a different web browser to ensure full site functionality. This highlights common technical troubleshooting steps.",
+            "url": "https://www.freemalaysiatoday.com/category/highlight/2026/11/28/putin-unveils-new-nuclear-submarine",
+            "category": "Sci & Tech",
+            "date": "2026-11-27T23:07:47Z"
+        },
+        {
+            "title": "'Nobody is going to help us': India's drone and robotics firms face hurdles amid growing military demand",
+            "summary": "During a panel at the Bengaluru Tech Summit, a speaker emphasized the critical need to develop local alternatives and diversify suppliers. This strategy aims to prevent disruptions stemming from supply shortages or foreign restrictions, bolstering economic resilience. The discussion highlighted the importance of building robust domestic supply chains to ensure self-reliance and stability in key sectors against external vulnerabilities.",
+            "url": "https://www.channelnewsasia.com/asia/nobody-going-help-us-indias-drone-and-robotics-firms-face-hurdles-amid-growing-military-demand-6587486",
+            "category": "Sci & Tech",
+            "date": "2026-11-27T22:00:00Z"
+        },
+        {
+            "title": "'Geopolitics created the urgency': India's drone and robotics firms ride a wave of defence demand",
+            "summary": "Speaking at the Bengaluru Tech Summit, an expert underscored the urgent need to develop indigenous alternatives and diversify supplier networks. This proactive strategy aims to insulate critical sectors from supply chain disruptions caused by global shortages or foreign restrictions. By fostering local capabilities and broadening the base of suppliers, India can enhance its resilience and ensure greater self-reliance, particularly within the technology domain.",
+            "url": "https://www.channelnewsasia.com/asia/geopolitics-created-urgency-indias-drone-and-robotics-firms-ride-wave-defence-demand-6587486",
+            "category": "Sci & Tech",
+            "date": "2026-11-27T22:00:00Z"
+        },
+        {
+            "title": "US backs IAEA authority to negotiate South Korean submarine safeguards after China objects",
+            "summary": "The United States has affirmed the International Atomic Energy Agency's (IAEA) authority to negotiate safeguards for South Korea's planned nuclear-powered submarines. A State Department statement clarifies the UN nuclear watchdog's role in ensuring non-proliferation as Seoul pursues advanced naval capabilities. This position addresses international concerns regarding the spread of nuclear technology while supporting South Korea's defence aspirations, highlighting the balance between national security and global disarmament efforts.",
+            "url": "https://www.voanews.com/a/8228757.html",
+            "category": "Defence",
+            "date": "2026-11-27T21:34:54Z"
+        },
+        {
+            "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons",
+            "summary": "President Putin unveiled Russia's new nuclear-powered submarine, reportedly the first equipped with advanced Zircon hypersonic missiles. This strategic development significantly enhances Russia's naval capabilities and underwater deterrence. Moscow plans to expand this fleet, marking a crucial modernization of its maritime warfare arsenal and projecting increased global power for future defence posture.",
+            "url": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons",
+            "category": "Defence",
+            "date": "2026-11-27T20:39:57Z"
         },
         {
             "title": "Sukhoi roar, aerobatic stunts leave 13,000 students spellbound at Pune air force station in Lohegaon",
-            "summary": "The Indian Air Force conducted its 'Know Your Forces' initiative at Lohegaon Air Force Station, Pune, attracting over 13,000 visitors, including students and defence enthusiasts. This outreach program aimed to foster public awareness and interest in the IAF and its diverse operations. For SSB aspirants, understanding such initiatives highlights the armed forces' commitment to public engagement and national spirit.",
+            "summary": "The Indian Air Force successfully conducted its 'Know Your Forces' initiative at Air Force Station, Lohegaon, Pune. This public engagement event attracted over 13,000 visitors, including defence enthusiasts and families, fostering strong community interaction with the armed forces. Such initiatives are vital for enhancing public awareness, building national spirit, and inspiring youth towards a career in India's defence services.",
             "url": "https://timesofindia.indiatimes.com/city/pune/sukhoi-roar-aerobatic-stunts-leave-13000-students-spellbound-at-pune-air-force-station-in-lohegaon/articleshow/136232285.cms",
             "category": "Defence",
             "date": "2026-11-27T19:00:21Z"
         },
         {
-            "title": "Putin unveils new nuclear-powered submarine, promises five more by 2030",
-            "summary": "Russian President Vladimir Putin unveiled a new nuclear-powered submarine, demonstrating Russia's commitment to enhancing its naval strength. He announced ambitious plans to further expand the fleet, with five additional nuclear submarines slated for induction by 2030. This move highlights Russia's ongoing strategic efforts to modernize its defence capabilities and project maritime power on the international stage, reinforcing its military posture.",
-            "url": "https://punchng.com/putin-unveils-new-nuclear-powered-submarine-promises-five-more-by-2030/",
-            "category": "Defence",
-            "date": "2026-11-27T18:51:15Z"
-        },
-        {
-            "title": "At 10, Amaira scripts history as Goa\u2019s first national singles b\u2019ton champion",
-            "summary": "Recent snippets highlight public figures' activities and disclosures. K-pop group Stray Kids' member Felix reportedly focuses on food, fitness, and gaming during tour breaks. Separately, a historian suggests that Princess Kate's cancer documentary marks a new era of openness for the royal family, reflecting evolving public engagement strategies.",
-            "url": "https://timesofindia.indiatimes.com/city/goa/at-10-amaira-scripts-history-as-goas-first-national-singles-bton-champion/articleshow/136231924.cms",
-            "category": "International",
-            "date": "2026-11-27T18:39:27Z"
-        },
-        {
             "title": "Churchill end losing streak with 1-0 win over bitter rivals Kashi",
-            "summary": "A historian suggests that Princess Kate's recent cancer documentary marks a significant new era of openness for the British Royal Family. This unprecedented transparency regarding personal health challenges is seen as a crucial step, potentially redefining how royals engage with the public and adapting to contemporary expectations for public figures. It signals a notable shift in traditional royal protocol.",
+            "summary": "The news snippet presents two distinct international topics. It covers K-pop idol Felix's preferred downtime activities during Stray Kids' tour, emphasizing food, fitness, and gaming. Additionally, it references a historian's analysis of Princess Kate's cancer documentary, suggesting it marks a significant new era of transparency and openness for the British Royal family, drawing global attention to royal affairs and celebrity well-being.",
             "url": "https://timesofindia.indiatimes.com/city/goa/churchill-end-losing-streak-with-1-0-win-over-bitter-rivals-kashi/articleshow/136231903.cms",
             "category": "International",
             "date": "2026-11-27T18:37:20Z"
         },
         {
-            "title": "AP bets big on space economy with India's first integrated space city near Sriharikota",
-            "summary": "Andhra Pradesh is planning India's first \u20b925,000-crore private space city in Tirupati. This ambitious project aims to be an end-to-end hub for space research and development, alongside advanced space hardware manufacturing. It signifies a major leap in India's private space sector, fostering indigenous capabilities and creating significant opportunities in space technology and innovation, aligning with national self-reliance goals.",
-            "url": "https://timesofindia.indiatimes.com/city/vijayawada/ap-bets-big-on-space-economy-with-indias-first-integrated-space-city-near-sriharikota/articleshow/136231852.cms",
-            "category": "Sci & Tech",
-            "date": "2026-11-27T18:34:39Z"
-        },
-        {
-            "title": "College-goer mistaken for gangster, chased & shot dead in hotel corridor",
-            "summary": "A college student, Himanshu, was tragically gunned down in a gangland shooting at a Rohtak highway dhaba. Police sources confirmed he was mistakenly identified as gangster Sunny Ritolia. This unfortunate incident highlights the dangers of organized crime, where innocent lives can be lost due to mistaken identity, underscoring the importance of law enforcement vigilance.",
-            "url": "https://timesofindia.indiatimes.com/city/chandigarh/college-goer-mistaken-for-gangster-chased-shot-dead-in-hotel-corridor/articleshow/136231587.cms",
-            "category": "National",
-            "date": "2026-11-27T18:26:33Z"
-        },
-        {
             "title": "IndiGo flight diverted to Lucknow after minimum fuel alert, to leave for Varanasi at 9am",
-            "summary": "Democrats issued a stern warning to former President Trump regarding a potential veto threat, following what they termed a 'midterm rout.' Concurrently, Trump faced backlash for his Thanksgiving message, where he praised the MAGA movement and highlighted stock market performance, drawing criticism amidst the ongoing political climate and election aftermath.",
+            "summary": "Democrats issued a stark warning to former President Donald Trump regarding potential veto threats following the midterm election results, criticizing his actions. Separately, Trump faced significant backlash over his Thanksgiving message, where he praised his 'MAGA' base. This snippet highlights ongoing political tensions, divisions, and the fallout from recent elections within the United States.",
             "url": "https://timesofindia.indiatimes.com/city/lucknow/indigo-flight-diverted-to-lucknow-after-minimum-fuel-alert-to-leave-for-varanasi-at-9am/articleshow/136230504.cms",
-            "category": "International",
+            "category": "National",
             "date": "2026-11-27T18:00:30Z"
         },
         {
-            "title": "Chief minister Devendra Fadnavis invites German firms to set up manufacturing and R&D centres in state, directs setting up of Maharashtra-Lower Saxony Joint Working Group to boost partnership",
-            "summary": "Maharashtra's Chief Minister Devendra Fadnavis invited German firms to establish manufacturing and R&D centres in the state. This strategic move aims to boost industrial growth, foster innovation, and attract foreign investment. The Chief Minister also directed the formation of a state-level initiative, signaling a concerted effort towards creating employment opportunities and strengthening the state's economic landscape through international collaboration.",
-            "url": "https://timesofindia.indiatimes.com/city/mumbai/chief-minister-devendra-fadnavis-invites-german-firms-to-set-up-manufacturing-and-rd-centres-in-state-directs-setting-up-of-maharashtra-lower-saxony-joint-working-group-to-boost-partnership/articleshow/136230537.cms",
-            "category": "National",
-            "date": "2026-11-27T17:52:01Z"
-        },
-        {
-            "title": "Temple management graduates hold convocation at Shirdi Sai Baba temple",
-            "summary": "Former President Trump's past boast about acquiring Greenland led to a significant diplomatic rebuke from Denmark. This international incident highlighted the complexities of global politics, national sovereignty issues, and the sensitivities involved in high-level diplomatic exchanges. For an SSB aspirant, understanding such events is crucial for grasping international relations and geopolitical dynamics.",
-            "url": "https://timesofindia.indiatimes.com/city/mumbai/temple-management-graduates-hold-convocation-at-shirdi-sai-baba-temple/articleshow/136230508.cms",
+            "title": "Outreach from tribal hamlets to jail cells power Maharashtra\u2019s state teacher awardees",
+            "summary": "Democrats issued a strong warning to former President Donald Trump, criticizing his veto threats following the recent midterm elections. This intense rhetoric reflects ongoing political tensions. Separately, Trump drew backlash for his Thanksgiving message, where he reportedly praised MAGA supporters. These events highlight the continued post-election political dynamics within the United States, impacting its domestic landscape.",
+            "url": "https://timesofindia.indiatimes.com/city/mumbai/outreach-from-tribal-hamlets-to-jail-cells-power-maharashtras-state-teacher-awardees/articleshow/136229447.cms",
             "category": "International",
-            "date": "2026-11-27T17:51:31Z"
+            "date": "2026-11-27T17:51:00Z"
         },
         {
-            "title": "aha-hal added to PyPI",
-            "summary": "A crucial website component failed to load, potentially caused by browser extensions, network problems, or user settings. To resolve this, visitors are advised to inspect their internet connection, deactivate any ad blockers, or attempt accessing the site using an alternative browser. This technical issue aims to guide users in self-troubleshooting common web display failures, ensuring smooth access to information.",
-            "url": "https://pypi.org/project/aha-hal/",
-            "category": "Sci & Tech",
-            "date": "2026-11-27T17:48:35Z"
+            "title": "Kutch digs deep to crack down on mineral theft",
+            "summary": "Former US President Donald Trump's previous ambition regarding Greenland faced a diplomatic setback. His 'boast' about acquiring the autonomous Danish territory was met with a 'humiliating rebuke' from Denmark. This incident underscored the complexities of international relations and territorial sovereignty, causing friction with a US ally and highlighting sensitivities in global diplomacy.",
+            "url": "https://timesofindia.indiatimes.com/city/rajkot/kutch-digs-deep-to-crack-down-on-mineral-theft/articleshow/136230394.cms",
+            "category": "International",
+            "date": "2026-11-27T17:47:36Z"
+        },
+        {
+            "title": "Fake silver sheets bring a bitter shine to sweet treats",
+            "summary": "Former U.S. President Donald Trump's informal proposal to purchase Greenland reportedly caused a significant diplomatic incident. Denmark swiftly rejected the idea, leading to a public and somewhat humiliating rebuke. This event underscored sensitivities in international relations and sovereignty discussions, becoming a notable moment in global diplomacy.",
+            "url": "https://timesofindia.indiatimes.com/city/hyderabad/fake-silver-sheets-bring-a-bitter-shine-to-sweet-treats/articleshow/136230278.cms",
+            "category": "International",
+            "date": "2026-11-27T17:42:33Z"
+        },
+        {
+            "title": "Man held with ganja worth \u20b926L in Azamgarh",
+            "summary": "Former US President Trump's controversial boast about purchasing Greenland from Denmark met with a sharp diplomatic rebuke from Copenhagen. The incident led to international embarrassment and strained relations between the US and Denmark, highlighting the complexities of national sovereignty and the delicate nature of international diplomacy. It underscored how such proposals can cause significant friction.",
+            "url": "https://timesofindia.indiatimes.com/city/varanasi/man-held-with-ganja-worth-26l-in-azamgarh/articleshow/136230228.cms",
+            "category": "International",
+            "date": "2026-11-27T17:41:27Z"
         }
     ]
 }
