@@ -1,131 +1,145 @@
 {
-    "last_updated": "2026-12-06T19:45:57.575774+00:00",
+    "last_updated": "2026-12-07T05:43:31.974174+00:00",
     "articles": [
         {
+            "title": "Pioneer Head Unit Animations",
+            "summary": "A developer has created a playable, browser-based emulator for vintage Pioneer car stereo head units featuring classic blue Organic EL displays. This nostalgic project allows users to interact with retro custom animations and interfaces directly without installation, highlighting creative preservation of early 2000s automotive entertainment technology.",
+            "url": "https://github.com/youxufkhan/carozerra",
+            "category": "Sci & Tech",
+            "date": "2026-12-06T05:08:43Z"
+        },
+        {
+            "title": "Omar Abdullah accuses AIMIM's Owaisi of using delimitation abstention to split UP votes",
+            "summary": "Jammu and Kashmir Chief Minister Omar Abdullah stated that Asaduddin Owaisi\u2019s abstention on the delimitation bill reveals the AIMIM's intention to spread influence into Jammu and Kashmir. Abdullah accused the party of aligning with opposing political narratives rather than focusing on regional development, highlighting shifting political dynamics in the newly formed union territory.",
+            "url": "https://m.economictimes.com/news/politics-and-nation/omar-abdullah-accuses-aimims-owaisi-of-using-delimitation-abstention-to-split-up-votes/articleshow/136492894.cms",
+            "category": "National",
+            "date": "2026-12-06T04:08:13Z"
+        },
+        {
+            "title": "Omega (2026)",
+            "summary": "Samehadaku is widely recognized in Indonesia as a leading online platform for streaming anime with Indonesian subtitles, offering a comprehensive and daily updated catalog that caters to the country's growing community of animation enthusiasts.",
+            "url": "https://lebensraum-jurte.com/omega-2026/",
+            "category": "Sci & Tech",
+            "date": "2026-12-06T03:44:39Z"
+        },
+        {
+            "title": "Once More (2026)",
+            "summary": "Samehadaku is widely recognized in Indonesia as a leading online platform for streaming anime with Indonesian subtitles, offering a comprehensive and daily updated catalog that caters to the country's growing community of animation enthusiasts.",
+            "url": "https://lebensraum-jurte.com/once-more-2026/",
+            "category": "Sci & Tech",
+            "date": "2026-12-06T03:44:25Z"
+        },
+        {
+            "title": "Inside China's Type 055 warship: 112 missile cells, advanced radar and a role beyond coastal waters",
+            "summary": "China's PLA Navy is set to display its formidable Type 055 guided-missile destroyer to the general public for the first time at the upcoming Airshow China in Zhuhai. This unprecedented move highlights Beijing's growing confidence in showcasing its advanced naval capabilities and modern warships, providing observers a rare up-close look at one of its premier surface combatants.",
+            "url": "https://timesofindia.indiatimes.com/defence/international/inside-chinas-type-055-warship-112-missile-cells-advanced-radar-and-a-role-beyond-coastal-waters/articleshow/136492027.cms",
+            "category": "Defence",
+            "date": "2026-12-06T03:10:31Z"
+        },
+        {
+            "title": "Ultimate Fans: Pressure by the defense, patience from the offense get Broncos back on track",
+            "summary": "The past week brought mixed fortunes for the team following a disappointing Black Friday defeat. While the lows involved defensive line concerns, the highs featured positive roster developments, notably former undrafted free agent cornerback Ja'Quan McMillian securing a well-earned contract extension, highlighting resilience and individual growth amidst team setbacks.",
+            "url": "https://www.milehighreport.com/denver-broncos-news/194410/ultimate-fans-pressure-by-the-defense-patience-from-the-offense-get-broncos-back-on-track",
+            "category": "National",
+            "date": "2026-12-06T02:17:46Z"
+        },
+        {
+            "title": "This Top Gun Fighter Jet Miniature Has a Connection to One of the Movie\u2019s Saddest Moments",
+            "summary": "Model airplane collecting is a popular hobby celebrating aviation history, ranging from classic warbirds like the Submarine Spitfire to modern jets like the F-16. This engaging pastime not only fosters a deep appreciation for aerospace engineering and military aviation heritage among enthusiasts but also sharpens attention to detail, making it a delightful pursuit for aviation and defense aficionados alike.",
+            "url": "https://comicbook.com/collectibles/news/this-top-gun-fighter-jet-miniature-has-a-connection-to-one-of-the-movies-saddest-moments/",
+            "category": "Defence",
+            "date": "2026-12-06T00:31:00Z"
+        },
+        {
+            "title": "The tragedy in Afghanistan: Imperatives for Nepal",
+            "summary": "Reflecting on the September 11, 2001, World Trade Center attacks, this piece examines the profound geopolitical and security transformations that followed. For defense aspirants, it highlights the evolution of global counter-terrorism strategies, intelligence sharing, and homeland security measures over the past two decades in an increasingly unpredictable international security landscape.",
+            "url": "https://english.khabarhub.com/2026/06/578092/",
+            "category": "International",
+            "date": "2026-12-06T00:15:48Z"
+        },
+        {
+            "title": "Articles On: Pacific Security, Australia\u2013Solomon Islands Ties, Nuclear Submarines, Military Readiness, Wartime Infrastructure, European Defense Supply Chains, and Aerospace Restrictions",
+            "summary": "Australia is recalibrating its Pacific strategy by effectively countering Chinese influence in the Solomon Islands, a move experts view as rectifying a major post-WWII foreign policy misstep. Amid escalating regional tensions and Beijing's expanding naval capabilities, this strategic shift highlights Australia's renewed commitment to safeguarding Indo-Pacific security and curbing adversarial geopolitical expansion in its immediate maritime neighborhood.",
+            "url": "https://www.hoover.org/research/articles-pacific-security-australia-solomon-islands-ties-nuclear-submarines-military",
+            "category": "International",
+            "date": "2026-12-06T00:00:00Z"
+        },
+        {
+            "title": "Are You Future-Proofing Your Business With AI or Just Past-Proofing It?",
+            "summary": "Modern leadership requires unlocking human potential and driving continuous value creation in rapidly evolving technological landscapes. Industry experts emphasize that adaptive strategies, fostering innovation, and empowering teams are critical for organizational success and strategic resilience in competitive global markets.",
+            "url": "https://briansolis.com/2026/12/are-you-future-proofing-your-business-with-ai-or-just-past-proofing-it/",
+            "category": "National",
+            "date": "2026-12-05T23:02:44Z"
+        },
+        {
+            "title": "'We come unseen\u2019: The obscure history of this stretch of the Brisbane River",
+            "summary": "Brisbane's iconic Brisbane River, central to the city's 2032 Olympic and Paralympic Games preparations, is undergoing major waterfront transformations. Planners are focusing on sustainable urban development, enhanced public transport integration, and creating vibrant celebration hubs along its banks, aiming to showcase the Australian city's modern infrastructure and boost global tourism ahead of the global sporting event.",
+            "url": "https://www.abc.net.au/news/2026-12-06/american-submarines-wwii-brisbane-river/107455960",
+            "category": "International",
+            "date": "2026-12-05T21:17:34Z"
+        },
+        {
+            "title": "New Releases on Netflix This Week and Top 10 Movies & Series: December 5, 2026",
+            "summary": "This article provides the weekly update of new movies and television series added to the Netflix catalog in the United States as the month of December begins, highlighting a massive influx of over 120 new entertainment titles for viewers.",
+            "url": "https://www.whats-on-netflix.com/whats-new/new-releases-on-netflix-this-week-and-top-10-movies-series-december-5-2026/",
+            "category": "National",
+            "date": "2026-12-05T21:01:22Z"
+        },
+        {
+            "title": "Nancy Mace calls for impeachment as Washington GOP urges judge\u2019s removal over girls\u2019 sports ruling",
+            "summary": "Rep. Nancy Mace has called for the impeachment of a Washington state judge who temporarily blocked a voter-approved measure prohibiting biological males from participating in girls' school sports. This legal and political battle highlights intensifying debates over gender identity, Title IX protections, and state-level legislation regarding fairness and safety in women's athletics across the United States.",
+            "url": "https://www.foxnews.com/outkick-sports/nancy-mace-calls-impeachment-washington-gop-urges-judges-removal-girls-sports-ruling",
+            "category": "National",
+            "date": "2026-12-05T20:24:58Z"
+        },
+        {
+            "title": "DC\u2019s New Justice League Lineup Is Suspiciously Missing One Member",
+            "summary": "DC Comics has introduced its newly formed Justice League lineup, but the conspicuous absence of one key member has sparked widespread speculation among fans regarding the team's future dynamics and roster completeness. This significant shift in the multiversal narrative sets the stage for upcoming storylines across the franchise.",
+            "url": "https://screenrant.com/dc-new-justice-league-missing-member/",
+            "category": "International",
+            "date": "2026-12-05T20:00:18Z"
+        },
+        {
             "title": "St Andrew\u2019s Orthodox Valiyapally marks platinum jubilee with landmark visit by supreme head of the Malankara Orthodox Syrian Church",
-            "summary": "St Andrew\u2019s Orthodox Valiyapally in West Marredpally, Hyderabad, is celebrating its platinum jubilee. Established 75 years ago, the church has served as a vital spiritual and cultural focal point for the Malayali Christian community in the twin cities, witnessing decades of growth, community service, and rich heritage preservation in the region.",
+            "summary": "St Andrew\u2019s Orthodox Valiyapally in West Marredpally, Hyderabad, is celebrating its platinum jubilee, marking 75 years of rich heritage and spiritual service as a vital focal point for the Malayali Christian community in the twin cities.",
             "url": "https://timesofindia.indiatimes.com/city/hyderabad/st-andrews-orthodox-valiyapally-marks-platinum-jubilee-with-landmark-visit-by-supreme-head-of-the-malankara-orthodox-syrian-church/articleshow/136488166.cms",
             "category": "National",
             "date": "2026-12-05T18:34:03Z"
         },
         {
-            "title": "How Are The Trump Boys Bleeding The Taxpayers Dry Today?",
-            "summary": "Political scrutiny has intensified surrounding the administration's policy decisions regarding Nvidia and technology exports. For SSB aspirants, this highlights the critical intersection of national security, global technological dominance, and foreign policy. Understanding how economic and tech regulations influence geopolitical stability is essential for current affairs and group discussions.",
-            "url": "https://www.wonkette.com/p/how-are-the-trump-boys-the-taxpayers",
-            "category": "Sci & Tech",
-            "date": "2026-12-05T18:30:38Z"
-        },
-        {
             "title": "27 years after soldier\u2019s death, 16 Jat Regiment performs kanyadaan at daughter\u2019s wedding",
-            "summary": "Nearly 27 years after Sepoy Bhup Singh made the supreme sacrifice in the line of duty, his parent regiment visited his native village in Rewari to support his family. Demonstrating the unbreakable bond of military brotherhood, the unit proudly stood by his daughter on her wedding day and performed the sacred ritual of 'kanyadaan'.",
+            "summary": "Nearly 27 years after Sepoy Bhup Singh made the ultimate sacrifice in the line of duty, his parent regiment visited his native village in Rewari to support his family. Demonstrating the unbreakable bonds of military brotherhood and ethos, regiment personnel proudly stood by his daughter on her wedding day and performed the traditional kanyadaan.",
             "url": "https://timesofindia.indiatimes.com/city/chandigarh/27-years-after-soldiers-death-16-jat-regiment-performs-kanyadaan-at-daughters-wedding/articleshow/136487728.cms",
             "category": "Defence",
             "date": "2026-12-05T18:18:01Z"
         },
         {
             "title": "How \u2018The Invite,\u2019 \u2018Digger,\u2019 \u2018Wicker\u2019 and \u2018The Odyssey\u2019 Scores Broke the Rules and Found Unique Sounds",
-            "summary": "While not directly related to defence operations, recent trends in creative direction and unconventional media scoring highlight the importance of out-of-the-box thinking and adaptability. For SSB aspirants, cultivating creative problem-solving skills across diverse scenarios is essential for success in psychology tests and overall leadership roles.",
+            "summary": "This article discusses innovative music composition in recent cinema, highlighting how modern composers utilize minimalist and unconventional soundscapes rather than traditional orchestras to create compelling scores for films like Olivia Wilde's comedy-drama \"The Invite,\" showcasing evolving artistic trends in the entertainment industry.",
             "url": "https://variety.com/2026/artisans/focus/unusual-film-scores-invite-digger-wicker-odyssey-1236962823/",
             "category": "National",
             "date": "2026-12-05T18:15:00Z"
         },
         {
-            "title": "27 years after soldier\u2019s martyrdom, 16 jat regiment performs kanyadaan at his daughter\u2019s wedding in Rewari, gifts Rs 1.51 lakh and honours his wife",
-            "summary": "Demonstrating the Indian Army's unwavering regimental brotherhood, the force continues to stand firmly with the families of its fallen soldiers long after their martyrdom. This enduring commitment highlights the Army's core values of loyalty, welfare, and social support, ensuring that dependents of bravehearts receive continuous care, respect, and assistance from their respective units.",
-            "url": "https://timesofindia.indiatimes.com/city/gurgaon/27-years-after-soldiers-martyrdom-16-jat-regiment-performs-kanyadaan-at-his-daughters-wedding-in-rewari-gifts-rs-1-51-lakh-and-honours-his-wife/articleshow/136487148.cms",
-            "category": "Defence",
-            "date": "2026-12-05T18:02:29Z"
-        },
-        {
-            "title": "What Diana's bodyguard told me about Harry and Meghan's security fiasco has left me stunned... my instinct tells me this is the beginning of the end: ROBERT JOBSON",
-            "summary": "Princess Diana's former Scotland Yard bodyguard revealed he advised her against relinquishing her armed police protection. Weeks after his departure, she chose to dismiss her security detail. This historical insight highlights crucial decisions surrounding royal security protocols and personal safety measures, offering a reflective perspective relevant to leadership and tactical awareness.",
-            "url": "https://www.dailymail.com/news/royals/article-16233289/harry-meghan-security-diana-bodyguard-robert-jobson.html",
-            "category": "International",
-            "date": "2026-12-05T17:54:59Z"
-        },
-        {
             "title": "neuroverse added to PyPI",
-            "summary": "NEUROVERSE has been introduced as an offline-first, AI-free Python library designed for software repository intelligence, static code analysis, and architecture discovery. This tool helps developers analyze complex codebases, understand internal connections, and map software relationships securely without relying on cloud-based artificial intelligence.",
+            "summary": "NEUROVERSE has been introduced as an offline-first, AI-free Python library designed for advanced software repository intelligence, static code analysis, architecture discovery, and complex relationship analysis. This tool empowers developers to thoroughly inspect and comprehend code structures and connections securely without relying on cloud-based artificial intelligence.",
             "url": "https://pypi.org/project/neuroverse/",
             "category": "Sci & Tech",
             "date": "2026-12-05T17:36:14Z"
         },
         {
-            "title": "Defence minister signs Rs 767cr deal with BEML for mine-laying equipment; self-propelled mine burier to be made in India for first time",
-            "summary": "The Defence Ministry has placed a Rs 767.54 crore order with PSU BEML for self-propelled mine buriers (SPMB). Designed by DRDO, this advanced mine-laying equipment significantly boosts the Indian Army's combat engineering and tactical obstacle-creation capabilities along borders, highlighting the nation's push towards indigenous defense manufacturing and technological self-reliance.",
-            "url": "https://timesofindia.indiatimes.com/defence/news/defence-minister-signs-rs-767cr-deal-with-beml-for-mine-laying-equipment-self-propelled-mine-burier-to-be-made-in-india-for-first-time/articleshow/136486071.cms",
-            "category": "Defence",
-            "date": "2026-12-05T17:19:25Z"
-        },
-        {
             "title": "oscar-winning production designer patrice vermette on dune: part three, carlo scarpa, and ornithopters",
-            "summary": "Oscar-winning production designer Patrice Vermette discusses his creative process and behind-the-scenes artistry in bringing Denis Villeneuve's epic sci-fi film adaptation of Frank Herbert's 'Dune' trilogy to life. Vermette shares insights into crafting the visually stunning, immersive worlds that captivated global audiences and defined the modern cinematic masterpiece.",
+            "summary": "This article features a conversation with production designer Patrice Vermette regarding the behind-the-scenes visuals of Denis Villeneuve's acclaimed sci-fi film adaptation, Dune. It highlights the intricate creative process and design aesthetics that brought Frank Herbert's iconic universe to life on the big screen, offering valuable insights into modern cinematic world-building and filmmaking art direction.",
             "url": "https://www.designboom.com/design/oscar-winning-production-designer-patrice-vermette-dune-part-three/",
-            "category": "International",
+            "category": "Sci & Tech",
             "date": "2026-12-05T15:45:02Z"
         },
         {
-            "title": "Prayagraj airport expansion boosts tourism, jobs in UP",
-            "summary": "State tourism policies and central civil aviation initiatives have significantly improved connectivity to religious sites in Uttar Pradesh, particularly boosting infrastructure around major pilgrimage hubs like Prayagraj. This synergy between central and state governments aims to facilitate smoother pilgrim movement, promote religious tourism, and drive regional economic growth through enhanced transport networks.",
-            "url": "https://timesofindia.indiatimes.com/city/allahabad/prayagraj-airport-expansion-boosts-tourism-jobs-in-up/articleshow/136484620.cms",
+            "title": "Who is Maureen McKee? Seattle judge who blocked girls' sports measure with a record of leniency for criminals",
+            "summary": "A King County Superior Court judge has issued a preliminary injunction blocking Initiative 638, a measure that had passed with nearly 56% public support in November. This legal halt prevents the implementation of the initiative's restrictions pending further judicial review of the case.",
+            "url": "https://www.foxnews.com/outkick-sports/maureen-mckee-seattle-judge-blocked-girls-sports-measure-record-leniency-criminals",
             "category": "National",
-            "date": "2026-12-05T15:35:14Z"
-        },
-        {
-            "title": "linuxcnc-grpc 1.1.0",
-            "summary": "The provided article text is incomplete and appears to be a website loading error message caused by network issues, browser settings, or ad blockers. No substantive news content is available for summarization regarding defence, national, international, or scientific developments.",
-            "url": "https://pypi.org/project/linuxcnc-grpc/1.1.0/",
-            "category": "National",
-            "date": "2026-12-05T15:09:42Z"
-        },
-        {
-            "title": "Eladio Carri\u00f3n Raises $190K for Puerto Rico With Charity Golf Tournament",
-            "summary": "Billboard's latest Latin music roundup highlights career milestones, new album releases, and major industry announcements from top artists, celebrating significant achievements and uplifting moments within the vibrant Latin music community.",
-            "url": "https://www.billboard.com/music/latin/eladio-carrion-raises-196000-puerto-rico-uplifting-moments-1236395438/",
-            "category": "National",
-            "date": "2026-12-05T15:00:00Z"
-        },
-        {
-            "title": "Week 13 Fantasy football sleepers include Joe Milton III eyeing an encore and Jaylen Waddle seeking revenge",
-            "summary": "In recent sports updates, quarterback Joe Milton III delivered an impressive performance against Dallas in Week 12, scoring 36.7 fantasy points, and is projected to maintain strong momentum in the upcoming Week 13 matchup against Arizona, drawing attention from fantasy analysts and sports enthusiasts alike.",
-            "url": "https://www.cbssports.com/fantasy/football/news/week-13-fantasy-football-sleepers-include-joe-milton-iii/",
-            "category": "International",
-            "date": "2026-12-05T14:45:32Z"
-        },
-        {
-            "title": "After 2 yrs, iconic 1971 Dhaka surrender painting returns to Army chief\u2019s office, installed at meeting lounge at new Shaurya Bhawan",
-            "summary": "An iconic painting depicting the 1971 Pakistan Army surrender in Dhaka has been restored to the Chief of the Army Staff's office in New Delhi. This historic artwork commemorates India's decisive military victory and the creation of Bangladesh, serving as a powerful symbol of military heritage and inspiring pride among defence personnel.",
-            "url": "https://timesofindia.indiatimes.com/defence/news/after-2-yrs-iconic-1971-dhaka-surrender-painting-returns-to-army-chiefs-office-installed-at-meeting-lounge-at-new-shaurya-bhawan/articleshow/136483024.cms",
-            "category": "Defence",
-            "date": "2026-12-05T14:12:54Z"
-        },
-        {
-            "title": "O dron\u0103 ruseasc\u0103 a explodat l\u00e2ng\u0103 un brad de Cr\u0103ciun, \u00eentr-o pia\u021b\u0103 public\u0103 din ora\u0219ul ucrainean Zaporijie, r\u0103nind trei adul\u021bi \u0219i doi copii. Volodimir Zelenski a reac\u021bionat imediat, cu o trimitere la Donald Trump: \u201cUnii \u00eei numesc pe ru\u0219i prieteni. Sunt terori\u0219ti!\u201d",
-            "summary": "A security camera in Zaporizhzhia captured a morning attack near a Christmas tree in Artists' Square, where six adults and two children were present. This incident highlights the ongoing security challenges and threats to civilian safety in conflict zones, serving as a critical reminder for SSB aspirants of the unpredictable nature of modern warfare and urban security.",
-            "url": "https://www.biziday.ro/378175-2/",
-            "category": "International",
-            "date": "2026-12-05T13:54:04Z"
-        },
-        {
-            "title": "scietex.hal.dmm 0.3.0",
-            "summary": "The provided news article text is incomplete due to a loading error, displaying only a generic website troubleshooting message. Consequently, no defense or current affairs updates are available for summary at this moment.",
-            "url": "https://pypi.org/project/scietex-hal-dmm/0.3.0/",
-            "category": "National",
-            "date": "2026-12-05T13:49:24Z"
-        },
-        {
-            "title": "scietex.hal.dmm 0.2.0",
-            "summary": "A new standardization framework has been introduced for digital multimeters, featuring a unified driver contract, a transport-independent capability model, and an entry-point registry for vendor drivers. This modular architecture simplifies integration, enhances interoperability, and streamlines maintenance for advanced technological and hardware testing equipment used in modern engineering environments.",
-            "url": "https://pypi.org/project/scietex.hal.dmm/",
-            "category": "Sci & Tech",
-            "date": "2026-12-05T12:58:23Z"
-        },
-        {
-            "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
-            "summary": "The head of the UK's foreign intelligence agency reported that over 600,000 Russian troops have been killed or wounded in Ukraine since the full-scale invasion began nearly five years ago. This staggering casualty figure highlights the immense human cost, strategic attrition, and fierce Ukrainian resistance, serving as a critical data point for military analysts assessing the ongoing protracted conflict.",
-            "url": "https://m.economictimes.com/news/defence/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-spy-agency-chief-says/articleshow/136479905.cms",
-            "category": "International",
-            "date": "2026-12-05T12:12:27Z"
+            "date": "2026-12-05T11:59:40Z"
         }
     ]
 }
