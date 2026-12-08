@@ -1,145 +1,166 @@
 {
-    "last_updated": "2026-12-07T05:43:31.974174+00:00",
+    "last_updated": "2026-12-08T01:05:35.871430+00:00",
     "articles": [
         {
-            "title": "Pioneer Head Unit Animations",
-            "summary": "A developer has created a playable, browser-based emulator for vintage Pioneer car stereo head units featuring classic blue Organic EL displays. This nostalgic project allows users to interact with retro custom animations and interfaces directly without installation, highlighting creative preservation of early 2000s automotive entertainment technology.",
-            "url": "https://github.com/youxufkhan/carozerra",
-            "category": "Sci & Tech",
-            "date": "2026-12-06T05:08:43Z"
+            "title": "189: Hitler\u2019s Yacht",
+            "summary": "A historical vessel famously known in post-WWII America as 'Hitler's Yacht' actually lacks concrete evidence linking it to the Nazi dictator. Despite this, the moniker gained popularity during the 1950s and has endured in maritime lore ever since, highlighting the fascinating ways historical myths can persist in public memory.",
+            "url": "https://www.thisamericanlife.org/189/hitlers-yacht",
+            "category": "International",
+            "date": "2026-12-07T01:00:00Z"
         },
         {
-            "title": "Omar Abdullah accuses AIMIM's Owaisi of using delimitation abstention to split UP votes",
-            "summary": "Jammu and Kashmir Chief Minister Omar Abdullah stated that Asaduddin Owaisi\u2019s abstention on the delimitation bill reveals the AIMIM's intention to spread influence into Jammu and Kashmir. Abdullah accused the party of aligning with opposing political narratives rather than focusing on regional development, highlighting shifting political dynamics in the newly formed union territory.",
-            "url": "https://m.economictimes.com/news/politics-and-nation/omar-abdullah-accuses-aimims-owaisi-of-using-delimitation-abstention-to-split-up-votes/articleshow/136492894.cms",
+            "title": "Why AUKUS critics can\u2019t land a punch on Pillar II",
+            "summary": "Australian Deputy Prime Minister Richard Marles has strongly reaffirmed the AUKUS security pact, assuring the public that the trilateral agreement is progressing steadily. Despite concerns regarding submarine availability, Marles highlighted that US production rates are increasing, bolstering allied defense capabilities in the Indo-Pacific region and ensuring long-term strategic stability against emerging geopolitical challenges.",
+            "url": "https://www.crikey.com.au/2026/12/07/aukus-pillar-2-public-opinion/",
+            "category": "International",
+            "date": "2026-12-07T00:57:19Z"
+        },
+        {
+            "title": "BO day 3: Salman's Maatrubhumi earns Rs 21.50 crore net",
+            "summary": "Bollywood film 'Maatrubhumi: May War Rest in Peace', starring Salman Khan, has maintained strong box office momentum, crossing the Rs 20 crore milestone by its third day with impressive collections in both domestic and international markets.",
+            "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-may-war-rest-in-peace-box-office-collection-day-3-salman-khans-war-drama-crosses-rs-20-crore-in-india/articleshow/136511666.cms",
             "category": "National",
-            "date": "2026-12-06T04:08:13Z"
+            "date": "2026-12-07T00:39:07Z"
         },
         {
-            "title": "Omega (2026)",
-            "summary": "Samehadaku is widely recognized in Indonesia as a leading online platform for streaming anime with Indonesian subtitles, offering a comprehensive and daily updated catalog that caters to the country's growing community of animation enthusiasts.",
-            "url": "https://lebensraum-jurte.com/omega-2026/",
+            "title": "Fanatics Promo Code: Claim $350 in Bonuses for NFL, NBA, and College Football This Week",
+            "summary": "A commercial advertisement detailing a Fanatics Sportsbook promotional offer involving FanCash rewards following a sports bet on an upcoming NFL game between the Pittsburgh Steelers and the Houston Texans.",
+            "url": "https://sports.yahoo.com/betting/promos/article/fanatics-promo-code-claim-350-in-bonuses-for-nfl-nba-and-college-football-this-week-000000816.html",
+            "category": "National",
+            "date": "2026-12-07T00:00:00Z"
+        },
+        {
+            "title": "Pneumonia on a chest X-ray: what a good AUC hides, and what the model actually learnt",
+            "summary": "The provided text is a boilerplate excerpt from an external data science blog aggregation site (Data Science Guts and R-bloggers) inviting content contributions. It contains no substantive news, policy updates, or defence-related information of relevance to SSB aspirants preparing for current affairs assessments.",
+            "url": "https://www.r-bloggers.com/2026/12/pneumonia-on-a-chest-x-ray-what-a-good-auc-hides-and-what-the-model-actually-learnt/",
             "category": "Sci & Tech",
-            "date": "2026-12-06T03:44:39Z"
+            "date": "2026-12-07T00:00:00Z"
         },
         {
-            "title": "Once More (2026)",
-            "summary": "Samehadaku is widely recognized in Indonesia as a leading online platform for streaming anime with Indonesian subtitles, offering a comprehensive and daily updated catalog that caters to the country's growing community of animation enthusiasts.",
-            "url": "https://lebensraum-jurte.com/once-more-2026/",
+            "title": "Avenue Q\u2019s Schadenfreude",
+            "summary": "A Senate Banking Committee public hearing recently drew significant public attention, highlighting intense discussions on financial regulations and policy matters. Such legislative proceedings are vital for SSB aspirants to follow, as they offer deep insights into national governance, economic stability, and the legislative processes that shape domestic policy.",
+            "url": "https://chinaarticles.substack.com/p/avenue-qs-schadenfreude",
+            "category": "National",
+            "date": "2026-12-07T00:00:00Z"
+        },
+        {
+            "title": "Inside Sen. Chuck Schumer\u2019s five decades in NY politics \u2014 including \u2018Assault Weapons Ban\u2019",
+            "summary": "US Senator Chuck Schumer announced he will retire at the conclusion of his fifth Senate term, marking the end of a notable five-decade political career that began in state government. His departure signifies a major upcoming shift in American legislative leadership, drawing significant national and international attention to the future of the Senate.",
+            "url": "https://nypost.com/2026/12/06/us-news/inside-sen-chuck-schumers-five-decades-in-ny-politics-including-assault-weapons-ban/",
+            "category": "International",
+            "date": "2026-12-06T23:21:13Z"
+        },
+        {
+            "title": "First desi spy satellite Risat-1 that helped plan surgical strikes falls back to Earth",
+            "summary": "India's pioneering indigenously-built all-weather radar imaging satellite, Risat-1, has successfully completed its mission life after 12 years of exceptional service. Launched in 2012, it significantly bolstered the nation's Earth observation, agriculture mapping, and disaster management capabilities by providing high-resolution ground images through dense cloud cover and in complete darkness.",
+            "url": "https://timesofindia.indiatimes.com/defence/news/first-desi-spy-satellite-risat-1-that-helped-plan-surgical-strikes-falls-back-to-earth/articleshow/136510350.cms",
             "category": "Sci & Tech",
-            "date": "2026-12-06T03:44:25Z"
+            "date": "2026-12-06T22:13:06Z"
         },
         {
-            "title": "Inside China's Type 055 warship: 112 missile cells, advanced radar and a role beyond coastal waters",
-            "summary": "China's PLA Navy is set to display its formidable Type 055 guided-missile destroyer to the general public for the first time at the upcoming Airshow China in Zhuhai. This unprecedented move highlights Beijing's growing confidence in showcasing its advanced naval capabilities and modern warships, providing observers a rare up-close look at one of its premier surface combatants.",
-            "url": "https://timesofindia.indiatimes.com/defence/international/inside-chinas-type-055-warship-112-missile-cells-advanced-radar-and-a-role-beyond-coastal-waters/articleshow/136492027.cms",
+            "title": "scietex.hal.voltage-amplifier 0.4.0",
+            "summary": "A Python library has been developed for voltage amplifiers, which are devices that scale input voltage with a selectable gain, filter signals, and invert output polarity. This package simplifies the programmatic control and simulation of voltage amplification processes, offering researchers and engineers an efficient software tool for signal processing and electronic circuit design applications.",
+            "url": "https://pypi.org/project/scietex.hal.voltage-amplifier/",
+            "category": "Sci & Tech",
+            "date": "2026-12-06T21:37:26Z"
+        },
+        {
+            "title": "Forget Barry Allen, This Is the Best Flash No Matter How Bad DC Has Tried to Destroy Him",
+            "summary": "DC Comics revolutionized its superhero lineup during the Silver Age by introducing Barry Allen as the new Flash, replacing the Golden Age's Jay Garrick. This pivotal relaunch revitalized the comic book industry, setting a new standard for superhero storytelling, character evolution, and establishing the foundation for the expansive DC multiverse that continues to influence popular culture today.",
+            "url": "https://comicbook.com/comics/feature/forget-barry-allen-this-is-the-best-flash-no-matter-how-bad-dc-has-tried-to-destroy-him/",
+            "category": "International",
+            "date": "2026-12-06T21:07:00Z"
+        },
+        {
+            "title": "ISTEC Wins 5-year Royal Navy Weapons Mount Support Contract",
+            "summary": "British SME ISTEC Services Limited is expanding its footprint in the Indian defense sector through strategic partnerships. Known for precision-engineered weapon integration solutions with decades of military experience, ISTEC aims to support India's 'Make in India' initiative by collaborating with local defense manufacturers to deliver robust, combat-proven equipment for the armed forces.",
+            "url": "https://soldiersystems.net/2026/12/06/istec-wins-5-year-royal-navy-weapons-mount-support-contract/",
             "category": "Defence",
-            "date": "2026-12-06T03:10:31Z"
+            "date": "2026-12-06T20:00:00Z"
         },
         {
-            "title": "Ultimate Fans: Pressure by the defense, patience from the offense get Broncos back on track",
-            "summary": "The past week brought mixed fortunes for the team following a disappointing Black Friday defeat. While the lows involved defensive line concerns, the highs featured positive roster developments, notably former undrafted free agent cornerback Ja'Quan McMillian securing a well-earned contract extension, highlighting resilience and individual growth amidst team setbacks.",
-            "url": "https://www.milehighreport.com/denver-broncos-news/194410/ultimate-fans-pressure-by-the-defense-patience-from-the-offense-get-broncos-back-on-track",
-            "category": "National",
-            "date": "2026-12-06T02:17:46Z"
-        },
-        {
-            "title": "This Top Gun Fighter Jet Miniature Has a Connection to One of the Movie\u2019s Saddest Moments",
-            "summary": "Model airplane collecting is a popular hobby celebrating aviation history, ranging from classic warbirds like the Submarine Spitfire to modern jets like the F-16. This engaging pastime not only fosters a deep appreciation for aerospace engineering and military aviation heritage among enthusiasts but also sharpens attention to detail, making it a delightful pursuit for aviation and defense aficionados alike.",
-            "url": "https://comicbook.com/collectibles/news/this-top-gun-fighter-jet-miniature-has-a-connection-to-one-of-the-movies-saddest-moments/",
-            "category": "Defence",
-            "date": "2026-12-06T00:31:00Z"
-        },
-        {
-            "title": "The tragedy in Afghanistan: Imperatives for Nepal",
-            "summary": "Reflecting on the September 11, 2001, World Trade Center attacks, this piece examines the profound geopolitical and security transformations that followed. For defense aspirants, it highlights the evolution of global counter-terrorism strategies, intelligence sharing, and homeland security measures over the past two decades in an increasingly unpredictable international security landscape.",
-            "url": "https://english.khabarhub.com/2026/06/578092/",
-            "category": "International",
-            "date": "2026-12-06T00:15:48Z"
-        },
-        {
-            "title": "Articles On: Pacific Security, Australia\u2013Solomon Islands Ties, Nuclear Submarines, Military Readiness, Wartime Infrastructure, European Defense Supply Chains, and Aerospace Restrictions",
-            "summary": "Australia is recalibrating its Pacific strategy by effectively countering Chinese influence in the Solomon Islands, a move experts view as rectifying a major post-WWII foreign policy misstep. Amid escalating regional tensions and Beijing's expanding naval capabilities, this strategic shift highlights Australia's renewed commitment to safeguarding Indo-Pacific security and curbing adversarial geopolitical expansion in its immediate maritime neighborhood.",
-            "url": "https://www.hoover.org/research/articles-pacific-security-australia-solomon-islands-ties-nuclear-submarines-military",
-            "category": "International",
-            "date": "2026-12-06T00:00:00Z"
-        },
-        {
-            "title": "Are You Future-Proofing Your Business With AI or Just Past-Proofing It?",
-            "summary": "Modern leadership requires unlocking human potential and driving continuous value creation in rapidly evolving technological landscapes. Industry experts emphasize that adaptive strategies, fostering innovation, and empowering teams are critical for organizational success and strategic resilience in competitive global markets.",
-            "url": "https://briansolis.com/2026/12/are-you-future-proofing-your-business-with-ai-or-just-past-proofing-it/",
-            "category": "National",
-            "date": "2026-12-05T23:02:44Z"
-        },
-        {
-            "title": "'We come unseen\u2019: The obscure history of this stretch of the Brisbane River",
-            "summary": "Brisbane's iconic Brisbane River, central to the city's 2032 Olympic and Paralympic Games preparations, is undergoing major waterfront transformations. Planners are focusing on sustainable urban development, enhanced public transport integration, and creating vibrant celebration hubs along its banks, aiming to showcase the Australian city's modern infrastructure and boost global tourism ahead of the global sporting event.",
-            "url": "https://www.abc.net.au/news/2026-12-06/american-submarines-wwii-brisbane-river/107455960",
-            "category": "International",
-            "date": "2026-12-05T21:17:34Z"
-        },
-        {
-            "title": "New Releases on Netflix This Week and Top 10 Movies & Series: December 5, 2026",
-            "summary": "This article provides the weekly update of new movies and television series added to the Netflix catalog in the United States as the month of December begins, highlighting a massive influx of over 120 new entertainment titles for viewers.",
-            "url": "https://www.whats-on-netflix.com/whats-new/new-releases-on-netflix-this-week-and-top-10-movies-series-december-5-2026/",
-            "category": "National",
-            "date": "2026-12-05T21:01:22Z"
-        },
-        {
-            "title": "Nancy Mace calls for impeachment as Washington GOP urges judge\u2019s removal over girls\u2019 sports ruling",
-            "summary": "Rep. Nancy Mace has called for the impeachment of a Washington state judge who temporarily blocked a voter-approved measure prohibiting biological males from participating in girls' school sports. This legal and political battle highlights intensifying debates over gender identity, Title IX protections, and state-level legislation regarding fairness and safety in women's athletics across the United States.",
-            "url": "https://www.foxnews.com/outkick-sports/nancy-mace-calls-impeachment-washington-gop-urges-judges-removal-girls-sports-ruling",
-            "category": "National",
-            "date": "2026-12-05T20:24:58Z"
-        },
-        {
-            "title": "DC\u2019s New Justice League Lineup Is Suspiciously Missing One Member",
-            "summary": "DC Comics has introduced its newly formed Justice League lineup, but the conspicuous absence of one key member has sparked widespread speculation among fans regarding the team's future dynamics and roster completeness. This significant shift in the multiversal narrative sets the stage for upcoming storylines across the franchise.",
-            "url": "https://screenrant.com/dc-new-justice-league-missing-member/",
-            "category": "International",
-            "date": "2026-12-05T20:00:18Z"
-        },
-        {
-            "title": "St Andrew\u2019s Orthodox Valiyapally marks platinum jubilee with landmark visit by supreme head of the Malankara Orthodox Syrian Church",
-            "summary": "St Andrew\u2019s Orthodox Valiyapally in West Marredpally, Hyderabad, is celebrating its platinum jubilee, marking 75 years of rich heritage and spiritual service as a vital focal point for the Malayali Christian community in the twin cities.",
-            "url": "https://timesofindia.indiatimes.com/city/hyderabad/st-andrews-orthodox-valiyapally-marks-platinum-jubilee-with-landmark-visit-by-supreme-head-of-the-malankara-orthodox-syrian-church/articleshow/136488166.cms",
-            "category": "National",
-            "date": "2026-12-05T18:34:03Z"
-        },
-        {
-            "title": "27 years after soldier\u2019s death, 16 Jat Regiment performs kanyadaan at daughter\u2019s wedding",
-            "summary": "Nearly 27 years after Sepoy Bhup Singh made the ultimate sacrifice in the line of duty, his parent regiment visited his native village in Rewari to support his family. Demonstrating the unbreakable bonds of military brotherhood and ethos, regiment personnel proudly stood by his daughter on her wedding day and performed the traditional kanyadaan.",
-            "url": "https://timesofindia.indiatimes.com/city/chandigarh/27-years-after-soldiers-death-16-jat-regiment-performs-kanyadaan-at-daughters-wedding/articleshow/136487728.cms",
-            "category": "Defence",
-            "date": "2026-12-05T18:18:01Z"
-        },
-        {
-            "title": "How \u2018The Invite,\u2019 \u2018Digger,\u2019 \u2018Wicker\u2019 and \u2018The Odyssey\u2019 Scores Broke the Rules and Found Unique Sounds",
-            "summary": "This article discusses innovative music composition in recent cinema, highlighting how modern composers utilize minimalist and unconventional soundscapes rather than traditional orchestras to create compelling scores for films like Olivia Wilde's comedy-drama \"The Invite,\" showcasing evolving artistic trends in the entertainment industry.",
-            "url": "https://variety.com/2026/artisans/focus/unusual-film-scores-invite-digger-wicker-odyssey-1236962823/",
-            "category": "National",
-            "date": "2026-12-05T18:15:00Z"
-        },
-        {
-            "title": "neuroverse added to PyPI",
-            "summary": "NEUROVERSE has been introduced as an offline-first, AI-free Python library designed for advanced software repository intelligence, static code analysis, architecture discovery, and complex relationship analysis. This tool empowers developers to thoroughly inspect and comprehend code structures and connections securely without relying on cloud-based artificial intelligence.",
-            "url": "https://pypi.org/project/neuroverse/",
+            "title": "Startup Generates Electricity From Deep Sea Volcano for the First Time",
+            "summary": "A Seattle-based startup, Endura, has achieved a groundbreaking net-positive energy return by harnessing volcanic heat from the bottom of the Pacific Ocean. This milestone opens up revolutionary possibilities for tapping into deep-ocean geothermal resources to generate clean, sustainable power, marking a significant leap forward in alternative energy innovation and high-tech engineering applications.",
+            "url": "https://futurism.com/science-energy/startup-generates-elecricity-deep-sea-volcano",
             "category": "Sci & Tech",
-            "date": "2026-12-05T17:36:14Z"
+            "date": "2026-12-06T19:50:00Z"
         },
         {
-            "title": "oscar-winning production designer patrice vermette on dune: part three, carlo scarpa, and ornithopters",
-            "summary": "This article features a conversation with production designer Patrice Vermette regarding the behind-the-scenes visuals of Denis Villeneuve's acclaimed sci-fi film adaptation, Dune. It highlights the intricate creative process and design aesthetics that brought Frank Herbert's iconic universe to life on the big screen, offering valuable insights into modern cinematic world-building and filmmaking art direction.",
-            "url": "https://www.designboom.com/design/oscar-winning-production-designer-patrice-vermette-dune-part-three/",
-            "category": "Sci & Tech",
-            "date": "2026-12-05T15:45:02Z"
-        },
-        {
-            "title": "Who is Maureen McKee? Seattle judge who blocked girls' sports measure with a record of leniency for criminals",
-            "summary": "A King County Superior Court judge has issued a preliminary injunction blocking Initiative 638, a measure that had passed with nearly 56% public support in November. This legal halt prevents the implementation of the initiative's restrictions pending further judicial review of the case.",
-            "url": "https://www.foxnews.com/outkick-sports/maureen-mckee-seattle-judge-blocked-girls-sports-measure-record-leniency-criminals",
+            "title": "Fanatics Sportsbook Promo Code: Bet $20 on Bills-Patriots, Get $350 in FanCash",
+            "summary": "Fanatics Sportsbook is offering a promotional deal where users receive $50 in FanCash daily for seven days following a $20 initial wager. This promotion coincides with upcoming NFL matchups, such as the Patriots versus Bills game, highlighting promotional strategies within the commercial sports betting and entertainment sector.",
+            "url": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-bet-20-on-bills-patriots-get-350-in-fancash-194900518.html",
             "category": "National",
-            "date": "2026-12-05T11:59:40Z"
+            "date": "2026-12-06T19:49:00Z"
+        },
+        {
+            "title": "Euro 2028 qualifying draw pits Italy against Bosnians again",
+            "summary": "Italy has been drawn against Bosnia and Herzegovina in their Euro 2028 qualifying group, reviving a rivalry from the previous World Cup play-offs. The 2021 European champions are aiming to secure a strong campaign following recent qualification struggles.",
+            "url": "https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261206-930-106172/",
+            "category": "International",
+            "date": "2026-12-06T19:18:31Z"
+        },
+        {
+            "title": "Cheap drones, costly warships: how maritime drones are rewriting the rules of naval warfare",
+            "summary": "Ukraine's 'Sea Baby' maritime drones are transforming naval warfare by inflicting heavy losses on Russian operations using cost-effective technology. This asymmetric warfare highlights the growing dominance of unmanned systems in modern conflicts, offering critical strategic insights into costal defense and asymmetric tactics relevant for modern military aspirants.",
+            "url": "https://theconversation.com/cheap-drones-costly-warships-how-maritime-drones-are-rewriting-the-rules-of-naval-warfare-297851",
+            "category": "Defence",
+            "date": "2026-12-06T19:11:07Z"
+        },
+        {
+            "title": "Army\u2019s 878-km hot air balloon expedition to end in Bengaluru today after 36 hours of flying through Deccan Plateau",
+            "summary": "The Indian Army's 878-km hot air balloon expedition is concluding in Bengaluru today. Spanning 36 hours of flight across the Deccan Plateau, this adventurous military endeavor highlights the perseverance, endurance, and navigation skills of Army personnel, serving as a great motivational example of physical and mental resilience for SSB aspirants.",
+            "url": "https://timesofindia.indiatimes.com/city/pune/armys-878-km-hot-air-balloon-expedition-to-end-in-bengaluru-today-after-36-hours-of-flying-through-deccan-plateau/articleshow/136508349.cms",
+            "category": "Defence",
+            "date": "2026-12-06T18:57:46Z"
+        },
+        {
+            "title": "Telangana guns for \u20b96.3 lakh crore investments with 13 new policies in 2027-31",
+            "summary": "Telangana is set to unveil 13 new sectoral policies for 2027\u20132031 at the Invest Telangana Global Summit in Bharat Future City. This initiative aims to accelerate regional industrial growth and attract massive investments. For SSB aspirants, such economic developments highlight India's sub-national governance, industrial infrastructure growth, and the strategic push toward decentralized economic self-reliance.",
+            "url": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-guns-for-6-3-lakh-crore-investments-with-13-new-policies-in-2027-31/articleshow/136508306.cms",
+            "category": "National",
+            "date": "2026-12-06T18:55:03Z"
+        },
+        {
+            "title": "From garden to garment: NIFT Shillong promotes eco-friendly fashion",
+            "summary": "NIFT Shillong is developing its 21-acre Umsawli campus into a specialized hub for eco-friendly fashion research, experimentation, and training. The initiative aims to promote sustainable textile practices, leverage traditional regional craftsmanship, and integrate environmental consciousness into modern apparel design, fostering innovation and skill development in the Northeast region.",
+            "url": "https://timesofindia.indiatimes.com/city/guwahati/from-garden-to-garment-nift-shillong-promotes-eco-friendly-fashion/articleshow/136507352.cms",
+            "category": "Sci & Tech",
+            "date": "2026-12-06T18:07:52Z"
+        },
+        {
+            "title": "Fotbal. Rom\u00e2nia va juca cu Anglia sau Norvegia, Suedia \u0219i Belarus, \u00een preliminarile Campionatului European. Primele meciuri vor avea loc \u00een septembrie 2027.",
+            "summary": "Romania's national football team was drawn into Group E from Pot 3 during the draw held in Belfast. They will face the winner of the playoff between England and Norway, alongside other group opponents, in an upcoming competitive fixture.",
+            "url": "https://www.biziday.ro/378232-2/",
+            "category": "International",
+            "date": "2026-12-06T17:50:51Z"
+        },
+        {
+            "title": "Sangli to get Chess Bhavan worth Rs7 crore within two years",
+            "summary": "Prime Minister Narendra Modi recently acknowledged the DMK's support while simultaneously criticizing the Congress party regarding the contentious issue of constituency delimitation. This political development highlights shifting dynamics in national politics, holding significance for SSB aspirants following contemporary Indian governance, federal relations, and electoral policy debates.",
+            "url": "https://timesofindia.indiatimes.com/city/kolhapur/sangli-to-get-chess-bhavan-worth-rs7-crore-within-two-years/articleshow/136505386.cms",
+            "category": "National",
+            "date": "2026-12-06T16:54:14Z"
+        },
+        {
+            "title": "Take civil defence mechanisms down to panchayat level: Samrat",
+            "summary": "Iran has issued a stark war warning to the US amidst a naval blockade, while simultaneously revealing a diplomatic offer. Meanwhile, Russian President Vladimir Putin dismissed Western sanctions, declaring that Russia will never fall and criticizing Western warmongers. These developments highlight escalating geopolitical tensions in West Asia and Eastern Europe, crucial for strategic awareness.",
+            "url": "https://timesofindia.indiatimes.com/city/patna/take-civil-defence-mechanisms-down-to-panchayat-level-samrat/articleshow/136504915.cms",
+            "category": "International",
+            "date": "2026-12-06T16:29:20Z"
+        },
+        {
+            "title": "New task force seizes hydro ganja worth Rs 15L, youth booked",
+            "summary": "Amid escalating geopolitical tensions, Iran issued a stern war warning to the US over an ongoing naval blockade while revealing a surprising diplomatic offer. Meanwhile, Russian President Vladimir Putin defied Western pressure, asserting that Russia will withstand the ongoing sanctions blitz and criticizing Western warmongers.",
+            "url": "https://timesofindia.indiatimes.com/city/bengaluru/new-task-force-seizes-hydro-ganja-worth-rs-15l-youth-booked/articleshow/136504669.cms",
+            "category": "International",
+            "date": "2026-12-06T16:20:11Z"
+        },
+        {
+            "title": "10 Samajwadi Chatra Sabha activists detained outside UPPSC",
+            "summary": "Iran has issued a stark warning to the US amidst a naval blockade, while revealing a significant diplomatic offer. Concurrently, Russian President Vladimir Putin dismissed Western sanctions, declaring that Russia will never fall to warmongers. These geopolitical tensions highlight escalating friction between Western powers and the Russia-Iran axis, carrying crucial implications for global security dynamics and international relations.",
+            "url": "https://timesofindia.indiatimes.com/city/allahabad/10-samajwadi-chatra-sabha-activists-detained-outside-uppsc/articleshow/136504567.cms",
+            "category": "International",
+            "date": "2026-12-06T16:16:45Z"
         }
     ]
 }
