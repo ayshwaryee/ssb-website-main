@@ -1,117 +1,166 @@
 {
-    "last_updated": "2026-12-17T17:32:06.090122+00:00",
+    "last_updated": "2026-12-18T03:37:02.401480+00:00",
     "articles": [
         {
-            "title": "India-EU FTA will strengthen integration into global value chain: India Inc",
-            "summary": "The upcoming India-EU Free Trade Agreement is poised to unlock vast opportunities for Indian sectors like manufacturing, engineering, textiles, and pharmaceuticals. Expected to boost economic cooperation, enhance market access, and drive bilateral trade, the pact holds strategic importance for India's export growth and industrial expansion, directly aligning with national economic and global integration objectives.",
-            "url": "https://www.business-standard.com/economy/news/india-eu-fta-will-strengthen-integration-into-global-value-chain-india-inc-126121601605_1.html",
-            "category": "International",
-            "date": "2026-12-16T17:00:07Z"
+            "title": "9 flights cancelled at Srinagar airport due to adverse weather",
+            "summary": "Heavy snowfall in the Kashmir valley led to the cancellation of nine flights at Srinagar airport on Thursday, disrupting air traffic. Meanwhile, the Indian Air Force continued vital airlift operations to sustain logistics and support stranded passengers in the adverse weather, highlighting military readiness and disaster response capabilities in challenging terrain.",
+            "url": "https://m.economictimes.com/industry/transportation/airlines-/-aviation/9-flights-cancelled-at-srinagar-airport-due-to-adverse-weather/articleshow/136808199.cms",
+            "category": "National",
+            "date": "2026-12-17T03:32:20Z"
         },
         {
-            "title": "Von der Leyen outlines three-pronged approach to deepen India-EU ties",
-            "summary": "European Commission President Ursula von der Leyen has urged the swift implementation of the India-EU trade pact, emphasizing the need for enhanced joint industrial capacities and deeper research cooperation. This strategic push aims to bolster bilateral economic ties, foster technological innovation, and strengthen geopolitical partnerships between India and European Union nations, presenting key talking points for SSB aspirants regarding international relations.",
-            "url": "https://www.business-standard.com/economy/news/von-der-leyen-outlines-three-pronged-approach-to-deepen-india-eu-ties-126121601589_1.html",
-            "category": "International",
-            "date": "2026-12-16T16:53:04Z"
-        },
-        {
-            "title": "America's data center boom is opening up career paths for workers outside tech",
-            "summary": "Transitioning military veterans, like former Navy personnel after decades of service, are increasingly finding successful second careers in managing high-tech data centers. This trend highlights the valuable technical, leadership, and operational skills ex-servicemen bring to the booming digital infrastructure sector, bridging the gap between military service and civilian technological industries.",
-            "url": "https://www.businessinsider.com/google-and-aws-look-beyond-tech-for-data-center-managers-2026-12",
+            "title": "India, EU maritime pact focuses on better coordination in West Indian Ocean: MEA",
+            "summary": "India and the European Union have signed a significant maritime pact to enhance naval coordination between the Indian Navy and EU's Operation Atalanta in the West Indian Ocean. This agreement aims to boost regional security, ensure maritime domain awareness, and protect critical sea lines of communication against emerging threats in the strategically vital Indo-Pacific region.",
+            "url": "https://www.thehindubusinessline.com/economy/logistics/india-eu-maritime-pact-focuses-on-better-coordination-in-west-indian-ocean-mea/article71825497.ece",
             "category": "Defence",
-            "date": "2026-12-16T16:34:50Z"
+            "date": "2026-12-17T03:28:59Z"
+        },
+        {
+            "title": "At the Defence HQ Conclave: India faces a more complex two-front China-Pak security challenge",
+            "summary": "At the Times of India's Defence HQ Conclave, military leaders and experts are discussing critical national security challenges, notably the growing military convergence between China and Pakistan. The deliberations focus on evolving strategic threats, border dynamics, joint preparedness, and the modernization roadmap required to counter the two-front war scenario effectively, offering vital insights for defense aspirants.",
+            "url": "https://timesofindia.indiatimes.com/defence/news/at-the-defence-hq-conclave-india-faces-a-more-complex-two-front-china-pak-security-challenge/articleshow/136808049.cms",
+            "category": "Defence",
+            "date": "2026-12-17T03:25:39Z"
+        },
+        {
+            "title": "Bangladesh expresses condolences to India after tragic Asansol mine blast",
+            "summary": "Bangladesh State Minister for Foreign Affairs Humaiun Kobir has expressed deep sorrow and conveyed heartfelt condolences to India following the tragic coal mine blast in Asansol, West Bengal. This diplomatic outreach highlights the strong bilateral ties and mutual solidarity between the two neighboring nations during times of crisis, a vital aspect of regional international relations relevant for SSB aspirants.",
+            "url": "https://m.economictimes.com/news/india/bangladesh-expresses-condolences-to-india-after-tragic-asansol-mine-blast/articleshow/136808037.cms",
+            "category": "International",
+            "date": "2026-12-17T03:18:56Z"
+        },
+        {
+            "title": "Ukraine, Russia exchange hundreds of POWs as US envoys watch",
+            "summary": "Russia and Ukraine exchanged hundreds of prisoners of war near the Belarusian-Ukrainian border, facilitated by high-level diplomatic presence including US envoys Steve Witkoff and Jared Kushner. This significant swap highlights ongoing humanitarian negotiations amidst the protracted conflict, offering a crucial lesson for SSB aspirants on international diplomacy, conflict resolution, and geopolitical negotiation dynamics.",
+            "url": "https://www.channelnewsasia.com/world/ukraine-russia-exchange-hundreds-pows-us-envoys-watch-6721971",
+            "category": "International",
+            "date": "2026-12-17T02:44:49Z"
+        },
+        {
+            "title": "After deals, R&D",
+            "summary": "A young Indian engineering firm specializing in fans and motors witnessed a stellar Initial Public Offering (IPO), with market demand exceeding supply by an astounding 133 times. This unprecedented investor enthusiasm highlights the immense growth potential of indigenous manufacturing startups, reflecting positively on India's expanding industrial and economic landscape.",
+            "url": "https://timesofindia.indiatimes.com/toi-blogs/from-toi-print/after-deals-rd/articleshow/136807335.cms",
+            "category": "National",
+            "date": "2026-12-17T02:44:28Z"
+        },
+        {
+            "title": "Promo GOCOCO Makassar Coco Shake Cuma Rp5.000",
+            "summary": "GOCOCO Makassar has announced a special promotional offer featuring its Coco Shake for Rp5,000 for the first 50 daily customers. The limited-period discount runs from December 18 to 20, 2026, exclusively at Trans Studio Mall, attracting local consumers with affordable pricing.",
+            "url": "https://katalogpromosi.com/promo-gococo-makassar-coco-shake-cuma-rp5-000/",
+            "category": "National",
+            "date": "2026-12-17T02:00:35Z"
+        },
+        {
+            "title": "Stocks to Watch: Hindalco, Nippon Life, Jio Financial, Atlanta Electricals, Unichem Lab",
+            "summary": "Bank of America is advancing its international expansion by securing regulatory approval from the Competition Commission of India to invest in the nation's lending market. This strategic move highlights India's growing financial sector attractiveness for major global banking institutions, presenting significant opportunities for cross-border financial collaboration and economic growth.",
+            "url": "https://www.thehindubusinessline.com/markets/stock-markets/stocks-to-watch-hindalco-nippon-life-jio-financial-atlanta-electricals-unichem-lab/article71825417.ece",
+            "category": "International",
+            "date": "2026-12-17T01:57:32Z"
+        },
+        {
+            "title": "Outpaced the Stock Market Today",
+            "summary": "In recent trading, Halliburton (HAL) stock closed at $27.65, registering a positive gain of 2.52% and outperforming the S&P 500's daily increase of 1.17%. Financial market fluctuations like these are crucial for SSB aspirants to monitor, as they reflect broader economic trends impacting industrial sectors, corporate valuations, and global market stability.",
+            "url": "https://biztoc.com/x/0b04c2e0412c5277",
+            "category": "Sci & Tech",
+            "date": "2026-12-17T00:07:21Z"
+        },
+        {
+            "title": "John Prescott had the power to fire nuclear weapons, declassified files reveal",
+            "summary": "Declassified documents reveal that former UK Deputy Prime Minister John Prescott, known for his volatile temperament, held temporary authority over the nation's nuclear deterrent during Tony Blair's premiership. This revelation highlights the critical delegation of strategic command in British governance and offers SSB aspirants a notable case study in political responsibility and crisis leadership.",
+            "url": "https://www.dailymail.com/news/article-16373375/John-Prescott-power-fire-nuclear-weapons-declassified-files-reveal.html",
+            "category": "International",
+            "date": "2026-12-17T00:01:46Z"
+        },
+        {
+            "title": "Broncos are a team no one wants to face in January",
+            "summary": "Modern sports media is distinctly divided between analytical pundits and former professional players, each offering contrasting perspectives on national athletic events. While pundits focus on strategic debate and entertainment, former players bring firsthand locker-room experience. For SSB aspirants, understanding diverse viewpoints and critical media analysis is essential for developing well-rounded opinions during group discussions and interviews.",
+            "url": "https://www.milehighreport.com/denver-broncos-nfl-playoffs/196003/broncos-are-a-team-no-one-wants-to-face-in-january",
+            "category": "National",
+            "date": "2026-12-17T00:00:00Z"
+        },
+        {
+            "title": "NFL Fantasy Football Week 15 2026 Start \u2018Em Sit \u2018Em: D/ST",
+            "summary": "This article discusses fantasy football strategies for Week 15 of the 2026 NFL season, focusing specifically on Defense and Special Teams (D/ST) selections. It advises fantasy managers on which defensive units to start and sit by analyzing recent performances, such as shutouts, alongside upcoming matchups to help players optimize their lineups for success.",
+            "url": "https://clutchpoints.com/fantasy-sports/nfl-fantasy-football-week-15-2026-start-em-sit-em-d-st",
+            "category": "Sci & Tech",
+            "date": "2026-12-16T23:10:37Z"
+        },
+        {
+            "title": "Harrowing photos reveal pale, emaciated Ukrainian POWs during exchange \u2014 in stark contrast to Russians",
+            "summary": "A massive prisoner-of-war exchange between Ukraine and Russia revealed stark physical contrasts. Freed Ukrainian soldiers appeared pale, shaven, and emaciated, highlighting the harsh conditions of their captivity, while returning Russian counterparts appeared noticeably healthier. This event underscores the ongoing humanitarian concerns and severe treatment of detainees in the protracted conflict.",
+            "url": "https://nypost.com/2026/12/16/world-news/freed-ukraine-pows-return-pale-emaciated-in-1000-troop-exchange-with-russia/",
+            "category": "International",
+            "date": "2026-12-16T21:40:07Z"
+        },
+        {
+            "title": "GES exhibition to focus on biodiversity conservation",
+            "summary": "Gujarat is spearheading 26 innovative environmental projects, spanning crocodile conservation, AI-powered early warning systems to mitigate human-wildlife conflicts, and climate-resilient mangrove restoration in Kutch. These initiatives highlight the integration of advanced technology and ecological preservation, showcasing critical technological interventions in wildlife management and regional climate resilience crucial for environmental security.",
+            "url": "https://timesofindia.indiatimes.com/city/vadodara/ges-exhibition-to-focus-on-biodiversity-conservation/articleshow/136802149.cms",
+            "category": "Sci & Tech",
+            "date": "2026-12-16T21:02:09Z"
+        },
+        {
+            "title": "Philco's 1958 Predicta TV Popped Its Picture Tube Free and Tethered One Model to a 25-Foot Umbilical Cable",
+            "summary": "Between 1958 and 1960, Philco introduced the Philco Predicta, an innovative black-and-white television featuring a distinctive design. It mounted a shorter, greenish-tinted cathode-ray tube (CRT) outside the main cabinet on a swivel stand or a 25-foot extension cord, marking a unique milestone in vintage consumer electronics and industrial design evolution.",
+            "url": "https://lockergnome.com/philco-predicta-detached-crt-tv-umbilical-cable/",
+            "category": "Sci & Tech",
+            "date": "2026-12-16T19:53:00Z"
+        },
+        {
+            "title": "Afterlife with Archie: Disney+ Adapt Casts 12 as Recurring Guest Stars",
+            "summary": "Disney+ has announced the casting of 12 actors for its upcoming series adaptation of the popular comic 'Afterlife with Archie', spearheaded by showrunner Roberto Aguirre-Sacasa and artist Francesco Francavilla. This horror-themed comic adaptation promises a fresh, supernatural take on the classic Archie universe, expanding Disney+'s growing portfolio of dark comic book adaptations.",
+            "url": "https://bleedingcool.com/tv/afterlife-with-archie-disney-adapt-casts-12-as-recurring-guest-stars/",
+            "category": "International",
+            "date": "2026-12-16T19:20:09Z"
+        },
+        {
+            "title": "Emmanuel Macron declar\u0103 c\u0103 Ucraina este cea care dore\u0219te pacea, \u00een ceea ce pare a fi o replic\u0103 pentru Donald Trump. Dup\u0103 summitul G20, pre\u0219edintele american a sus\u021binut c\u0103 Vladimir Putin dore\u0219te un acord, iar Volodimir Zelenski nu.",
+            "summary": "French President Emmanuel Macron reaffirmed steadfast support for Ukraine and President Volodymyr Zelenskyy during a high-level meeting in Paris. The discussions focused on bolstering European defense initiatives, accelerating military aid, and strengthening strategic cooperation to counter ongoing aggression and ensure long-term regional stability in Eastern Europe.",
+            "url": "https://www.biziday.ro/379384-2/",
+            "category": "International",
+            "date": "2026-12-16T19:15:37Z"
+        },
+        {
+            "title": "There\u2019s been a 30% jump in Australians with jobs getting help for homelessness. Why is this happening?",
+            "summary": "A recent study reveals that homelessness in Australia has significantly increased during the 2020s, now impacting a much broader demographic compared to the previous decade. This socio-economic challenge highlights growing housing insecurity and economic pressures affecting diverse segments of the Australian population, demanding urgent policy interventions and comprehensive welfare strategies from the government.",
+            "url": "https://theconversation.com/theres-been-a-30-jump-in-australians-with-jobs-getting-help-for-homelessness-why-is-this-happening-298492",
+            "category": "International",
+            "date": "2026-12-16T19:09:35Z"
+        },
+        {
+            "title": "Disney+\u2019s \u2018Afterlife With Archie\u2019 Casts 12 Recurring Guest Stars",
+            "summary": "Disney+ has announced a recurring guest star cast of 12 actors, including Kristen Connolly, for its upcoming series adaptation of the popular comic book 'Afterlife with Archie'. Developed by Roberto Aguirre-Sacasa and Francesco Francavilla, the project brings the thrilling horror-themed comic universe to the streaming platform with an expanded ensemble cast.",
+            "url": "https://deadline.com/2026/12/afterlife-with-archie-cast-recurring-guest-stars-1237252179/",
+            "category": "International",
+            "date": "2026-12-16T19:00:00Z"
+        },
+        {
+            "title": "Best Clutch Players of the 2026-27 NBA Season: Austin Reaves, Jalen Brunson, and more",
+            "summary": "Discussions surrounding the most 'clutch' players in sports frequently dominate sports media and fan debates. Analysts and enthusiasts spend countless hours evaluating athletes who consistently deliver under pressure, performing crucial plays, hitting game-winning shots, and making the most significant impacts when their teams need them the most across various professional sports leagues.",
+            "url": "https://www.nbcsports.com/nba/news/best-clutch-players-of-the-2026-27-nba-season-austin-reaves-jalen-brunson-and-more",
+            "category": "National",
+            "date": "2026-12-16T18:52:48Z"
+        },
+        {
+            "title": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships",
+            "summary": "The upcoming India-EU Free Trade Agreement is set to create massive economic opportunities for Indian sectors like manufacturing, engineering, textiles, and pharmaceuticals. This landmark pact aims to boost bilateral trade, enhance supply chain resilience, and deepen strategic and economic ties between India and European Union nations, fostering mutual growth and industrial collaboration.",
+            "url": "https://www.business-standard.com/economy/news/india-eu-fta-to-boost-exports-manufacturing-jobs-tech-partnerships-126121601605_1.html",
+            "category": "International",
+            "date": "2026-12-16T17:00:05Z"
         },
         {
             "title": "Boost for India\u2019s underwater diving capabilities as Navy gets delivery of 3rd diving support craft",
-            "summary": "In a major boost to India's underwater capabilities, the Indian Navy has inducted the indigenously built Diving Support Craft (DSC A22), constructed by Kolkata-based Titagarh Rail Systems. This addition enhances the Navy's operational readiness for submarine rescue, salvage, and maintenance missions, underscoring India's growing self-reliance in defense manufacturing and naval infrastructure.",
+            "summary": "The Indian Navy boosted its underwater diving capabilities by receiving the indigenously built Diving Support Craft, DSC A22, from Kolkata-based Titagarh Rail Systems. This vessel is designed to undertake complex diving operations, search and rescue missions, and underwater maintenance, aligning with the nation's vision of 'Atmanirbhar Bharat' in defense manufacturing.",
             "url": "https://timesofindia.indiatimes.com/defence/news/boost-for-indias-underwater-diving-capabilities-as-navy-gets-delivery-of-3rd-diving-support-craft/articleshow/136797739.cms",
             "category": "Defence",
             "date": "2026-12-16T16:33:35Z"
         },
         {
-            "title": "Jodi Picoult, Sleuths, & More",
-            "summary": "This is a promotional notice regarding the novel 'Leaving Time' by Jodi Picoult, currently available on sale for $1.99. The story is a women's fiction mystery focusing on a determined daughter's quest to find her missing scientist mother, whom she believes is still alive.",
-            "url": "https://smartbitchestrashybooks.com/2026/12/sleuths-pippa-grant-more/",
-            "category": "National",
-            "date": "2026-12-16T16:30:49Z"
-        },
-        {
-            "title": "Canada's Ericsson wins gold at Para alpine World Cup downhill event in Italy",
-            "summary": "Canadian Para alpine skiers triumphed at the World Cup season opener in Santa Catarina, Italy, clinching three medals. Kalle Eriksson led the charge by securing gold in the men's downhill event, showcasing exceptional skill and resilience. Such international sports achievements highlight the dedication, physical conditioning, and mental toughness required to excel in extreme competitive environments.",
-            "url": "https://www.cbc.ca/sports/paralympics/para-alpine-world-cup-eriksson-guimond-gosselin-medals-december-16-9.7463855",
-            "category": "International",
-            "date": "2026-12-16T16:28:20Z"
-        },
-        {
-            "title": "Fond du Lac County Closed Its 16-Bed Psychiatric Unit Weeks Early, Leaving Patients to Travel for Care",
-            "summary": "Fond du Lac County in Wisconsin has prematurely shut down all operations at its Acute Psychiatric Unit on December 5, weeks ahead of the officially approved January 1 closure date. This early closure by the County Board impacts local behavioral health services, prompting administrative adjustments and drawing attention to ongoing challenges in regional psychiatric care management.",
-            "url": "https://www.medicaldaily.com/fond-du-lac-psychiatric-unit-closes-early-482436",
-            "category": "National",
-            "date": "2026-12-16T16:22:00Z"
-        },
-        {
-            "title": "India and EU sign \u2018mother of all deals\u2019",
-            "summary": "India and the European Union have signed a landmark free trade agreement, creating a massive economic zone encompassing two billion people. Spearheaded by Indian Commerce Minister Piyush Goyal, this comprehensive pact aims to significantly boost bilateral trade, enhance market access, and deepen strategic and economic cooperation between India and European nations, fostering robust global supply chains and mutual growth.",
-            "url": "https://rt-english.com/india/650246-india-eu-sign-fta/",
-            "category": "International",
-            "date": "2026-12-16T16:20:52Z"
-        },
-        {
             "title": "Meta, OpenAI \u0219i Anthropic dezv\u0103luie c\u0103 Rusia folose\u0219te AI pentru a derula o campanie \u00een\u0219el\u0103toare de recrutare \u00een armat\u0103, fiind c\u0103uta\u021bi \u00een special b\u0103rba\u021bi din zone s\u0103race din Africa, Asia \u0219i America de Sud. Acestora le sunt promise locuri de munc\u0103 civile, dar c\u00e2nd ajung \u00een Rusia sunt trimi\u0219i for\u021bat pe front, f\u0103r\u0103 a fi pl\u0103ti\u021bi.",
-            "summary": "Major tech firms Anthropic, OpenAI, and Meta have confirmed that Russian software company Skala Technolog utilized their artificial intelligence models. This highlights growing cross-border security concerns regarding the misuse of advanced generative AI and large language models for potentially malicious operations, underscoring the critical need for robust cyber vigilance and strategic technological countermeasures.",
+            "summary": "Major tech firms Anthropic, OpenAI, and Meta confirmed that a Russian software company, Skala Technolog, utilized their artificial intelligence models. This incident highlights ongoing concerns regarding the malicious exploitation of advanced generative AI technologies by foreign actors, posing significant security and intelligence challenges for cybersecurity and defense frameworks.",
             "url": "https://www.biziday.ro/379376-2/",
             "category": "Sci & Tech",
             "date": "2026-12-16T16:16:09Z"
-        },
-        {
-            "title": "Quote of the Day From the Bhagavad Gita, December 17, 2026: Why Being Gentle Does Not Mean Being Weak",
-            "summary": "A primary school headteacher, often underestimated by parents and contractors due to her gentle demeanor and approachable style, successfully demonstrates strong leadership and resilience when managing school operations and conflicts, proving that effective authority relies on capability rather than intimidation\u2014an essential trait for future military leaders.",
-            "url": "https://timesofindia.indiatimes.com/astrology/horoscope/quote-of-the-day-from-the-bhagavad-gita-december-17-2026-why-being-gentle-does-not-mean-being-weak/articleshow/136728430.cms",
-            "category": "National",
-            "date": "2026-12-16T15:57:50Z"
-        },
-        {
-            "title": "Alamo Drafthouse Celebrates 30th Anniversary With 1997 Ticket Prices, Retrospective Screenings (EXCLUSIVE)",
-            "summary": "Popular cinema chain Alamo Drafthouse is celebrating its 30th anniversary by launching a yearlong program called 'Alamo30' starting in 2027. The initiative will feature special throwback screenings, exclusive events, and unique cinematic experiences for moviegoers, highlighting the company's three decades of growth and dedication to the film-watching community since its founding.",
-            "url": "https://variety.com/2026/film/news/alamo-drafthouse-30th-anniversary-retro-ticket-pricing-1236976084/",
-            "category": "National",
-            "date": "2026-12-16T15:45:00Z"
-        },
-        {
-            "title": "Children of a Lesser God",
-            "summary": "Nobel laureate V.S. Naipaul\u2019s seminal 1964 travelogue, 'An Area of Darkness,' captured his complex, often disillusioned first pilgrimage to India in 1962. For SSB aspirants, this literary work offers deep psychological insights into post-independence Indian society, identity, and the nuanced perspective of the diaspora, reflecting on the historical and cultural realities of the subcontinent during a transformative era.",
-            "url": "https://www.nplusonemag.com/issue-55/reviews/children-of-a-lesser-god/",
-            "category": "National",
-            "date": "2026-12-16T15:19:27Z"
-        },
-        {
-            "title": "Show HN: AgentShelf a local RAG app that you can connect with any agent via MCP",
-            "summary": "AgentShelf is a cross-platform desktop application available for macOS and Windows that makes local documents searchable by AI agents. As software development progresses without official digital signatures yet from Apple or Microsoft, such AI-driven productivity tools highlight the rapid integration of artificial intelligence into everyday local file management and operating systems.",
-            "url": "https://github.com/tejasghutukade/agentshelf",
-            "category": "Sci & Tech",
-            "date": "2026-12-16T15:07:40Z"
-        },
-        {
-            "title": "Broncos will remain No. 2 seed in AFC even if they win and Bills lose",
-            "summary": "The Denver Broncos must maintain their winning momentum against the Las Vegas Raiders in Week 15 to secure the AFC's top playoff seed and control their postseason destiny. With high stakes in the crucial matchup, consistency remains vital for their championship aspirations.",
-            "url": "https://www.milehighreport.com/denver-broncos-nfl-playoffs/195965/broncos-will-remain-2-seed-afc-even-if-win-and-bills-lose",
-            "category": "National",
-            "date": "2026-12-16T15:00:00Z"
-        },
-        {
-            "title": "Jenna Bush Hager, 45, Reveals She Still Sucks Her Thumb",
-            "summary": "Jenna Bush Hager recently discussed her childhood comfort item, a blanket named \"Silky,\" while critiquing a specific self-soothing technique on the Today show. Such personal anecdotes highlight the psychological aspects of coping mechanisms and emotional security from childhood, topics often evaluated in psychological assessments during SSB interviews.",
-            "url": "https://www.eonline.com/news/1438875/jenna-bush-hager-45-reveals-she-still-sucks-her-thumb",
-            "category": "National",
-            "date": "2026-12-16T14:57:47Z"
-        },
-        {
-            "title": "Took \u2018donkey route\u2019 to the US in 2016, stopped at Nepal border 10 years later on look out circular: Punjab man booked in Bahraich for allegedly violating India\u2019s new immigration rules on travel via Nepal",
-            "summary": "A Punjab resident who illegally migrated to the US in 2016 via the 'donkey route' and worked as a truck driver was apprehended along the India-Nepal border. His arrest highlights ongoing concerns regarding transnational illegal migration networks, cross-border security challenges, and the enforcement of immigration laws by intelligence and security agencies.",
-            "url": "https://timesofindia.indiatimes.com/city/lucknow/took-donkey-route-to-the-us-in-2016-stopped-at-nepal-border-10-years-later-on-look-out-circular-punjab-man-booked-in-bahraich-for-allegedly-violating-indias-new-immigration-rules-on-travel-via-nepal/articleshow/136795097.cms",
-            "category": "National",
-            "date": "2026-12-16T14:56:20Z"
         }
     ]
 }
