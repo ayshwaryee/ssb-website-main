@@ -1,250 +1,173 @@
 {
-    "last_updated": "2026-12-18T17:15:22.991284+00:00",
+    "last_updated": "2026-12-19T03:30:53.871495+00:00",
     "articles": [
         {
+            "title": "PM Modi chairs meeting on Asansol coal mine rescue after landing in Delhi",
+            "summary": "Prime Minister Narendra Modi, upon returning from his four-nation tour, convened a high-level meeting to assess the rescue operations following the tragic Asansol coal mine accident in West Bengal. Union Home Minister and other senior officials are collaborating to monitor the situation, deploy necessary disaster response forces, and ensure swift relief efforts for the trapped miners.",
+            "url": "https://www.thehindubusinessline.com/news/pm-modi-chairs-meeting-on-asansol-coal-mine-rescue-after-landing-in-delhi/article71829705.ece",
+            "category": "National",
+            "date": "2026-12-18T03:30:08Z"
+        },
+        {
+            "title": "PM Modi chairs meeting on Asansol coal mine rescue after landing in Delhi",
+            "summary": "Prime Minister Narendra Modi, following his four-nation tour, convened a high-level review meeting to assess ongoing rescue operations at the tragic Asansol coal mine accident site in West Bengal. Union Home Minister Amit Shah and other top officials are coordinating relief efforts, prioritizing the safety and swift evacuation of trapped miners.",
+            "url": "https://m.economictimes.com/news/politics-and-nation/pm-modi-chairs-meeting-on-asansol-coal-mine-rescue-after-landing-in-delhi/articleshow/136838109.cms",
+            "category": "National",
+            "date": "2026-12-18T03:02:27Z"
+        },
+        {
+            "title": "Seven missing after fire breaks out on tanker off Djibouti\u2019s coast",
+            "summary": "A fire aboard a Saudi-linked, Dominica-flagged oil tanker off the coast of Djibouti has left seven crew members missing, while 19 others were successfully rescued. Local authorities, including Finance Minister Ilyas Dawaleh, confirmed ongoing search and rescue operations to locate the missing sailors as investigations into the maritime incident continue.",
+            "url": "https://punchng.com/seven-missing-after-fire-breaks-out-on-tanker-off-djiboutis-coast/",
+            "category": "International",
+            "date": "2026-12-18T02:39:03Z"
+        },
+        {
+            "title": "U. Minnesota Approves Return of 3,400 Acres to Local Tribe, Restoring \u2018Rightful Ownership\u2019",
+            "summary": "The University of Minnesota Board of Regents approved the largest university land return in U.S. history, restoring ownership of a historic tract to its Indigenous stewards. This landmark decision reflects growing recognition of tribal sovereignty and indigenous rights, setting a significant precedent for institutional land reparations across the nation.",
+            "url": "https://legalinsurrection.com/2026/12/u-minnesota-approves-return-of-3400-acres-to-local-tribe-restoring-rightful-ownership/",
+            "category": "National",
+            "date": "2026-12-18T02:00:42Z"
+        },
+        {
+            "title": "\u2018He Did It to Himself,\u2019 \u2018He Chose to Leave\u2019 \u2014 Fans Rip Barstool Founder Dave Portnoy\u2019s Defense of Michigan Head Coach Jake Dickert",
+            "summary": "Barstool Sports founder Dave Portnoy defended new Michigan head coach Jake Dickert, criticizing Wake Forest athletic director John Currie for allegedly preventing Dickert from coaching the Demon Deacons. This sports administration controversy highlights the intense pressures, contractual disputes, and leadership dynamics within collegiate athletics, serving as a notable case study in sports management and institutional politics.",
+            "url": "https://www.profootballnetwork.com/cfb/he-did-it-himself-he-chose-121726/",
+            "category": "National",
+            "date": "2026-12-18T01:53:57Z"
+        },
+        {
+            "title": "arkond 1.0.7",
+            "summary": "The provided news text appears to be an error message regarding a failed site load, potentially caused by network issues, browser extensions, or ad blockers. No substantive defence, national, or technical news is available in this excerpt for SSB aspirants to analyze.",
+            "url": "https://pypi.org/project/arkond/1.0.7/",
+            "category": "National",
+            "date": "2026-12-18T00:34:55Z"
+        },
+        {
+            "title": "MLIR Visualization Tool",
+            "summary": "A new browser-based visual tool has been introduced for MLIR (Multi-Level Intermediate Representation) compiler developers. It features a pass timeline that allows engineers to step through compiler pass pipelines and visually inspect the exact modifications made to the Intermediate Representation (IR), significantly enhancing developer efficiency.",
+            "url": "https://github.com/sriramster/MLIRViz",
+            "category": "Sci & Tech",
+            "date": "2026-12-18T00:08:00Z"
+        },
+        {
+            "title": "From Lydda to Mar-a-Lago",
+            "summary": "In Tel Aviv, supporters of former Israeli Prime Minister Benjamin Netanyahu chanted slogans like 'Death to Arabs' during street demonstrations. Such incidents highlight ongoing regional tensions and polarized domestic politics in Israel, serving as a reminder of the complex socio-political dynamics in the Middle East that defense and international relations aspirants must closely monitor.",
+            "url": "https://original.antiwar.com/richard_edain/2026/12/17/from-lydda-to-mar-a-lago/",
+            "category": "International",
+            "date": "2026-12-18T00:00:16Z"
+        },
+        {
+            "title": "Join the Ski Patrol With the Dogs and Rescuers Keeping the French Alps Safe",
+            "summary": "This National Geographic Traveller article features a journey aboard the high-speed Point de la Masse gondola in Les Menuires, France, alongside local ski patrollers. It highlights breathtaking alpine landscapes and the unique daily commute experienced by winter sports professionals in the French Alps, offering travel enthusiasts a glimpse into world-class ski resort operations.",
+            "url": "https://www.nationalgeographic.com/travel/article/join-the-ski-patrol-with-the-dogs-and-rescuers-of-les-menuires-french-alps",
+            "category": "International",
+            "date": "2026-12-18T00:00:00Z"
+        },
+        {
+            "title": "Fantasy Football 2026: Week 15 preview \u2014 Start/sit and more",
+            "summary": "As the NFL season enters Week 15, the fantasy football playoffs officially commence alongside the crucial regular-season stretch run. Teams that successfully secured playoff berths are now competing for the championship, while those in the losers' bracket continue their campaigns. This period marks high-stakes competition for both real-world franchises and fantasy managers alike.",
+            "url": "https://www.bigblueview.com/new-york-giants-roster/184272/fantasy-football-2026-week-15-preview-start-sit-and-more",
+            "category": "International",
+            "date": "2026-12-17T23:00:00Z"
+        },
+        {
+            "title": "What channel is 49ers-Chargers Thursday Night Football on tonight? Time, TV, NFL schedule",
+            "summary": "Brock Purdy and the San Francisco 49ers travel to face Justin Herbert and the Los Angeles Chargers, kicking off Week 15 of the 2026 NFL season on Thursday Night Football. This high-profile matchup highlights top-tier quarterback play and strategic execution between two competitive teams, capturing significant attention from sports enthusiasts and analysts alike as the regular season enters its crucial final stretch.",
+            "url": "https://www.oklahoman.com/story/sports/nfl/2026/12/17/when-thursday-night-football-49ers-chargers-live-today-time-tv-tnf-streaming-nfl-schedule/93285852007/",
+            "category": "International",
+            "date": "2026-12-17T22:44:35Z"
+        },
+        {
+            "title": "Jake Dickert casts vision for Michigan while imploring Wake Forest to 'stay in the submarine'",
+            "summary": "At his introductory press conference, new Michigan coach Jake Dickert addressed his former Wake Forest players, urging them to remain focused and committed to completing their ongoing athletic goals. Dickert emphasized team unity and mental resilience as they navigate the transition and prepare for future competitive challenges in the upcoming season.",
+            "url": "https://www.cbssports.com/college-football/news/jake-dickert-michigan-press-conference-wake-forest-cfp/",
+            "category": "National",
+            "date": "2026-12-17T22:42:23Z"
+        },
+        {
+            "title": "Labor needs a new leader to accept reality about Trump",
+            "summary": "Australian Prime Minister Anthony Albanese faced an embarrassing diplomatic blunder during a press interaction, highlighting a slip-up in his administration's messaging regarding the AUKUS security pact and strategic relations. For SSB aspirants, this incident underscores the vital importance of diplomatic tact, situational awareness, and precision in international communications for leaders and defense personnel alike.",
+            "url": "https://www.crikey.com.au/2026/12/18/donald-trump-labor-anthony-albanese-aukus-g20-us-alliance/",
+            "category": "International",
+            "date": "2026-12-17T21:51:35Z"
+        },
+        {
+            "title": "10 Best Sci-Fi TV Shows Of 2026",
+            "summary": "Although the provided article excerpt discusses science fiction television trends from recent years, it does not contain information relevant to defence, national security, international relations, or strategic science and technology updates crucial for SSB aspirants.",
+            "url": "https://screenrant.com/10-best-sci-fi-tv-shows-of-2026/",
+            "category": "Sci & Tech",
+            "date": "2026-12-17T21:50:14Z"
+        },
+        {
+            "title": "2 Indian sailors missing after attack on vessel off Djibouti coast",
+            "summary": "Two Indian sailors are missing following a hostile attack on a commercial vessel off the coast of Djibouti. The incident highlights ongoing maritime security challenges in critical global shipping lanes. Indian authorities and naval forces are likely monitoring the situation closely to ensure the safety and rescue of the stranded nationals, underscoring the vital role of maritime security.",
+            "url": "https://timesofindia.indiatimes.com/india/2-indian-sailors-missing-after-attack-on-vessel-off-djibouti-coast/articleshow/136833045.cms",
+            "category": "Defence",
+            "date": "2026-12-17T21:15:18Z"
+        },
+        {
+            "title": "5 Unforgettable Justice League Vs. Suicide Squad One-On-One Fights",
+            "summary": "An analysis of DC Comics highlights the contrasting yet vital roles of the Justice League and the Suicide Squad. While the Justice League represents a global symbol of heroism defending Earth, the Suicide Squad comprises anti-heroes undertaking covert, high-risk operations, showcasing the diverse moral spectrum within the DC universe.",
+            "url": "https://comicbook.com/comics/list/5-unforgettable-justice-league-vs-suicide-squad-one-on-one-fights/",
+            "category": "International",
+            "date": "2026-12-17T21:11:00Z"
+        },
+        {
+            "title": "Maxis's Lost SimCopter 64 Demo Lets Your Chopper Fly Straight Through Buildings in Thick Nintendo 64 Fog",
+            "summary": "A recently surfaced pre-alpha demo of SimCopter 64 for the Nintendo 64, dated June 16, showcases early gameplay mechanics. Developed by Maxis K.K., the vintage build allows players to pilot emergency helicopters, use a megaphone against speeders, and navigate through early 3D rendering bugs like clipping through skyscrapers, offering a fascinating glimpse into retro game development history.",
+            "url": "https://lockergnome.com/maxis-simcopter-64-lost-n64-demo/",
+            "category": "Sci & Tech",
+            "date": "2026-12-17T20:20:31Z"
+        },
+        {
+            "title": "Timi\u0219. Incendiu la un depozit de mase plastice \u015fi material lemnos din Ghiroda, l\u00e2ng\u0103 Timi\u0219oara. Din cauza degaj\u0103rilor mari de fum, a fost emis un mesaj prin Ro-Alert.",
+            "summary": "A major fire broke out at a warehouse storing plastics and lumber in Ghiroda, engulfing a 1,000-square-meter hall and a nearby residential building. Emergency response teams rushed to the scene to contain the massive blaze and prevent further spread, highlighting the critical importance of swift disaster management and industrial safety protocols.",
+            "url": "https://www.biziday.ro/379553-2/",
+            "category": "National",
+            "date": "2026-12-17T20:11:08Z"
+        },
+        {
+            "title": "2027: Abure-led LP faction endorses Tinubu, targets six million votes",
+            "summary": "The Julius Abure-led faction of the Labour Party has declared its support for President Bola Tinubu's re-election bid. The faction aims to mobilize between three and six million votes for him in the upcoming elections, marking a significant political realignment that is crucial for SSB aspirants to note regarding domestic political dynamics and shifting alliances.",
+            "url": "https://punchng.com/2027-abure-led-lp-faction-endorses-tinubu-targets-six-million-votes/",
+            "category": "National",
+            "date": "2026-12-17T18:53:32Z"
+        },
+        {
+            "title": "EU wines, spirits may get 10% cheaper; Indian makers seek safeguards",
+            "summary": "Retail prices of European wines and spirits in India are projected to fall by 7-10% due to initial import duty reductions under the proposed India-EU Free Trade Agreement (FTA). While this trade pact aims to boost bilateral commerce and offer consumers greater access to premium foreign beverages, it also sparks discussions regarding its impact on the domestic alcohol industry.",
+            "url": "https://timesofindia.indiatimes.com/business/india-business/eu-wines-spirits-may-get-10-cheaper-indian-makers-seek-safeguards/articleshow/136831688.cms",
+            "category": "International",
+            "date": "2026-12-17T18:46:05Z"
+        },
+        {
+            "title": "Israel advances approval for 3,000 West Bank settler home",
+            "summary": "Israel's defense ministry has advanced plans for over 3,000 settler homes in the occupied West Bank. This move contrasts with the new government's earlier commitments to improve international standing and could escalate regional tensions, impacting geopolitical stability in the Middle East.",
+            "url": "https://www.rte.ie/news/middle-east/2026/1217/1603287-west-bank/",
+            "category": "International",
+            "date": "2026-12-17T17:24:34Z"
+        },
+        {
+            "title": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti",
+            "summary": "The Indian Navy has joined search and rescue operations following a recent militant attack on the oil tanker Lilac off the coast of Djibouti. Two Indian crew members are currently feared missing. Indian authorities and naval assets are coordinating closely with international agencies to locate the missing nationals and ensure maritime security in the region.",
+            "url": "https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti/",
+            "category": "Defence",
+            "date": "2026-12-17T16:40:10Z"
+        },
+        {
             "title": "Hannah Einbinder & Justin Theroux Comedy \u2018Seekers Of Infinite Love\u2019 Gets North American Deal & Release Date",
-            "summary": "Quiver Distribution has acquired the North American rights to the upcoming comedy film Seekers Of Infinite Love. The feature boasts a star-studded cast including Hannah Einbinder, Justin Theroux, John Reynolds, Griffin Gluck, Justine Lupe, and Oscar nominee. This acquisition highlights current trends in independent film distribution and entertainment industry acquisitions.",
+            "summary": "Quiver Distribution has secured the North American rights for the upcoming comedy film Seekers Of Infinite Love. The star-studded cast features prominent actors including Hannah Einbinder, Justin Theroux, John Reynolds, Griffin Gluck, Justine Lupe, and others. This acquisition marks a significant development in the entertainment industry regarding upcoming North American theatrical and digital distribution releases.",
             "url": "https://deadline.com/2026/12/hannah-einbinder-justin-theroux-film-us-release-date-1237253015/",
             "category": "International",
             "date": "2026-12-17T16:05:00Z"
         },
         {
             "title": "When a leather jacket moves up the quality chain",
-            "summary": "The Quality Council of India (QCI), in collaboration with the Department for Promotion of Industry and Internal Trade (DPIIT), assessed domestic leather clusters ahead of the National Quality Conclave. The initiative focuses on enhancing manufacturing standards, boosting global competitiveness, and implementing rigorous quality control measures across India's traditional leather industry to drive sustainable economic growth and export excellence.",
+            "summary": "The Quality Council of India (QCI), in collaboration with the Department for Promotion of Industry and Internal Trade (DPIIT), is actively assessing and upgrading standards across national leather clusters. This initiative aims to enhance manufacturing quality, boost global competitiveness, and drive sustainable growth in India's traditional leather manufacturing sector.",
             "url": "https://www.thehindubusinessline.com/opinion/when-a-leather-jacket-moves-up-the-quality-chain/article71828172.ece",
             "category": "National",
             "date": "2026-12-17T15:54:47Z"
-        },
-        {
-            "title": "USB Lidar",
-            "summary": "A compact, low-cost hardware node has been developed, integrating STMicroelectronics' advanced VL53L9 direct Time-of-Flight matrix LiDAR with a 6-axis Inertial Measurement Unit (IMU) via a USB interface. This precision sensor combination enhances spatial awareness, navigation, and motion tracking capabilities, offering significant utility for modern robotics, autonomous systems, and advanced technological applications.",
-            "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-            "category": "Sci & Tech",
-            "date": "2026-12-17T15:17:25Z"
-        },
-        {
-            "title": "Who are Sweden's new ministers?",
-            "summary": "Sweden's executive government is structured around a cabinet of 25 ministers, each handling distinct portfolios and areas of responsibility. Following months of political negotiations, the nation has successfully established a fully functioning government to oversee its legislative and administrative affairs.",
-            "url": "https://www.thelocal.se/20261217/who-are-swedens-new-ministers",
-            "category": "International",
-            "date": "2026-12-17T14:55:29Z"
-        },
-        {
-            "title": "Banca Central\u0103 European\u0103 a majorat dob\u00e2nda de referin\u021b\u0103 cu 0,25%, p\u00e2n\u0103 la 2,75% pe an, \u0219i a sugerat c\u0103 ar putea lua decizii similare anul viitor. Anali\u0219tii anticipau acest lucru, \u00een condi\u021biile \u00een care infla\u021bia este de aproape dou\u0103 ori c\u00e2t \u021binta b\u0103ncii.",
-            "summary": "Amid rising inflation driven by the Middle East energy crisis, policymakers have implemented a new wage increase to protect employees from escalating living costs. Such economic disruptions and their geopolitical triggers remain critical study areas for SSB aspirants, particularly regarding global stability, resource security, and national economic resilience.",
-            "url": "https://www.biziday.ro/379488-2/",
-            "category": "International",
-            "date": "2026-12-17T14:45:45Z"
-        },
-        {
-            "title": "Rajnath revises delegation rules on financial powers to facilitate def procurements exceeding Rs 1.25L cr",
-            "summary": "Defence Minister Rajnath Singh has released the revised delegation of financial powers for Competent Financial Authorities (CFAs) to accelerate military procurements. This policy reform aims to decentralize decision-making, empower frontline commanders, and streamline capital and revenue acquisitions, ensuring enhanced operational preparedness and modernization of India's armed forces in alignment with 'Aatmanirbhar Bharat'.",
-            "url": "https://timesofindia.indiatimes.com/defence/news/rajnath-revises-delegation-rules-on-financial-powers-to-facilitate-def-procurements-exceeding-rs-1-25l-cr/articleshow/136825412.cms",
-            "category": "Defence",
-            "date": "2026-12-17T14:38:42Z"
-        },
-        {
-            "title": "AFCAT 01/2027 registration: Applications close tomorrow for 284 vacancies; direct link to apply here",
-            "summary": "The Indian Air Force is set to close the application window for AFCAT 01/2027, the NCC Special Entry, and the Graduate Aptitude Test in Engineering schemes. Eligible aspirants aiming to join the IAF as commissioned officers in flying and ground duty branches must complete their online registration and fee payment on the official portal before the deadline.",
-            "url": "https://timesofindia.indiatimes.com/education/news/afcat-01/2027-registration-applications-close-tomorrow-for-284-vacancies-direct-link-to-apply-here/articleshow/136823983.cms",
-            "category": "Defence",
-            "date": "2026-12-17T14:30:31Z"
-        },
-        {
-            "title": "Fantasy football Week 15 WR start-sit features Bryant, Concepcion, Meyers, Tucker",
-            "summary": "While sports updates like NFL fantasy picks are engaging, they hold no relevance for SSB aspirants preparing for defence interviews. Candidates must focus their current affairs preparation on national security, defence acquisitions, international relations, and significant science and technology advancements rather than routine sports statistics or entertainment news.",
-            "url": "https://www.thebiglead.com/fantasy-football-week-15-wr-start-sit-pat-bryant-kc-concepcion-jakobi-meyers-tre-tucker/",
-            "category": "National",
-            "date": "2026-12-17T14:18:16Z"
-        },
-        {
-            "title": "\u2018Different faces, same policies\u2019: How Israel approved 3,000 West Bank units",
-            "summary": "Israel has advanced plans to construct over 3,000 new housing units in occupied West Bank settlements. This move marks the first major settlement expansion under the newly appointed leadership, drawing international attention and intensifying geopolitical debates regarding regional stability and peace efforts in the Middle East.",
-            "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units",
-            "category": "International",
-            "date": "2026-12-17T14:13:23Z"
-        },
-        {
-            "title": "Danish intelligence warns of rising Baltic tensions with Russia",
-            "summary": "According to Denmark's Defence Intelligence Service annual assessment, the Baltic Sea region is the most likely area for potential Russian military action against NATO. Amidst steadily growing regional tensions, the assessment highlights critical security vulnerabilities and strategic challenges in the European sector, demanding heightened vigilance from allied defense forces.",
-            "url": "https://yle.fi/a/74-20263003",
-            "category": "Defence",
-            "date": "2026-12-17T14:09:27Z"
-        },
-        {
-            "title": "CIABC says tariff concessions must be accompanied with safeguards for India\u2019s alcobev industry",
-            "summary": "The Confederation of Indian Alcoholic Beverage Companies (CIABC) stated that the proposed India-EU Free Trade Agreement (FTA) presents significant bilateral trade and investment opportunities, particularly in the beverage sector. However, domestic stakeholders have urged for careful tariff negotiations to protect local industries from potential market imbalances and ensure a level playing field.",
-            "url": "https://www.thehindubusinessline.com/economy/ciabc-says-tariff-concessions-must-be-accompanied-with-safeguards-for-indias-alcobev-industry/article71827464.ece",
-            "category": "National",
-            "date": "2026-12-17T14:02:06Z"
-        },
-        {
-            "title": "Some Lac-M\u00e9gantic, Que., residents oppose new railway bypass route, cite environmental concerns",
-            "summary": "Residents of Lac-M\u00e9gantic, Quebec, opposing a controversial railway bypass route have accused the government of unfairly excluding crucial risk-evaluation evidence published by its own federal agencies. This dispute highlights ongoing tensions between local safety concerns and national infrastructure planning, underscoring the critical balance between public welfare and strategic transportation projects relevant to national development.",
-            "url": "https://www.cbc.ca/news/canada/montreal/lac-megantic-que-residents-oppose-railway-bypass-environmental-concerns-9.7465171",
-            "category": "National",
-            "date": "2026-12-17T13:55:48Z"
-        },
-        {
-            "title": "From Commitment to Capability: AUKUS progress in 2026",
-            "summary": "AUKUS operates under two core pillars: Pillar 1 focuses on equipping Australia with conventionally armed, nuclear-powered submarines, while Pillar 2 centers on jointly developing and sharing advanced military capabilities like quantum computing, AI, and hypersonic technologies among the Australia, UK, and US trilateral alliance to counter regional security challenges.",
-            "url": "https://www.gov.uk/government/news/from-commitment-to-capability-aukus-progress-in-2026",
-            "category": "International",
-            "date": "2026-12-17T13:49:45Z"
-        },
-        {
-            "title": "FLEX Finder Week 15: Banking on some Bucs",
-            "summary": "This week's sports column shifts its primary focus to the Tampa Bay Buccaneers as fantasy football leagues and competitive fantasy playoffs reach their crucial stages. The update offers tactical lineup advice and strategic insights tailored for managers navigating high-stakes postseason matchups during the critical final stretch of the football season.",
-            "url": "https://www.nbcsports.com/fantasy/football/news/flex-finder-week-15-banking-on-some-bucs",
-            "category": "National",
-            "date": "2026-12-17T13:18:12Z"
-        },
-        {
-            "title": "Futures Surge On AI Deal Blitz Ahead Of Lutnick Grilling And Micron Earnings; BOE Surprises With Hold",
-            "summary": "US stock futures rose for a second consecutive day, driven by a surge in artificial intelligence and chip-related business deals. Meanwhile, markets await US Commerce Secretary Howard Lutnick's Senate testimony regarding Nvidia's semiconductor policies. For SSB aspirants, technological advancements and global economic shifts are vital areas of awareness in international relations and current affairs.",
-            "url": "https://www.zerohedge.com/markets/futures-surge-ai-deal-blitz-ahead-lutnick-grilling-and-micron-earnings-boe-surprises-hold",
-            "category": "International",
-            "date": "2026-12-17T13:17:53Z"
-        },
-        {
-            "title": "Woman Who Killed Her Rapist Freed From Prison By Kansas Governor",
-            "summary": "Sarah Gonzales-McLinn has been granted freedom nearly 13 years after killing Hal Sasko, who had held her captive and subjected her to repeated abuse at a Lawrence residence. The case, which concluded in December 2026 after a lengthy legal and parole process, highlights complex issues surrounding victims of captivity, self-defense, and the evolving decisions of the justice system regarding long-term rehabilitation.",
-            "url": "https://crooksandliars.com/2026/12/woman-who-killed-her-rapist-freed-prison",
-            "category": "National",
-            "date": "2026-12-17T12:57:23Z"
-        },
-        {
-            "title": "How the Government of India\u2019s top 10 stock holdings performed in 2026 so far",
-            "summary": "The President of India holds shares in 77 listed companies, boasting a massive combined portfolio valued at over Rs 40.6 lakh crore. This diverse investment is heavily dominated by major sectors crucial to the nation's economy, specifically banking, defence, power, and energy enterprises.",
-            "url": "https://m.economictimes.com/markets/stocks/news/how-the-government-of-indias-top-10-stock-holdings-performed-in-2026-so-far/govt-of-india-portfolio/slideshow/136822504.cms",
-            "category": "National",
-            "date": "2026-12-17T12:47:06Z"
-        },
-        {
-            "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-            "summary": "Recent Russian airstrikes targeting Ukraine's northeastern Kharkiv and southeastern Zaporizhia regions have resulted in at least eight deaths and over 70 injuries within the past 24 hours. Local authorities reported widespread damage to civilian infrastructure, further escalating humanitarian concerns and highlighting the ongoing intensity of the conflict for defense and strategic analysis.",
-            "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions",
-            "category": "International",
-            "date": "2026-12-17T12:30:24Z"
-        },
-        {
-            "title": "Madrid. Descinderi ale Parchetului European la sediul partidului extremist Vox, \u00eentr-un dosar de deturnare de fonduri. Din primele informa\u021bii, procurorii verific\u0103 dac\u0103 banii aloca\u021bi pentru plata asisten\u021bilor europarlamentarilor Vox au fost folosi\u021bi corespunz\u0103tor.",
-            "summary": "The European Public Prosecutor's Office (EPPO) is conducting searches at the headquarters of Spain's far-right Vox party in Madrid. This action is part of an ongoing investigation into potential EU fund fraud and the misuse of public funds, highlighting stringent oversight on the financial integrity of political entities within member states.",
-            "url": "https://www.biziday.ro/379446-2/",
-            "category": "International",
-            "date": "2026-12-17T12:04:03Z"
-        },
-        {
-            "title": "Take Out the Rubbish",
-            "summary": "A leadership reflection emphasizes the importance of mental decluttering and positive affirmation. For SSB aspirants, effective leadership requires recognizing the hidden strengths of team members\u2014such as resilience and courage\u2014while discarding negative thoughts. This mindset fosters a supportive and high-performing environment, crucial for prospective officers evaluated on leadership and effective intelligence.",
-            "url": "https://leadershipfreak.blog/2026/12/17/take-out-the-rubbish/",
-            "category": "National",
-            "date": "2026-12-17T11:31:00Z"
-        },
-        {
-            "title": "India-EU FTA: Domestic alcobev industry seeks safeguards for winemakers",
-            "summary": "During the ongoing India-EU Free Trade Agreement negotiations, the domestic alcoholic beverage industry has urged the government to secure safeguards for local wine producers. They are also pushing for reciprocal market access in European nations to ensure a level playing field for Indian spirits and wines globally.",
-            "url": "https://www.business-standard.com/industry/news/india-eu-fta-domestic-alcobev-industry-seeks-safeguards-for-winemakers-126121700662_1.html",
-            "category": "National",
-            "date": "2026-12-17T10:08:11Z"
-        },
-        {
-            "title": "BEML likely to partner Austrian firm to manufacture tunnel boring machines amid China export curbs",
-            "summary": "State-run BEML is reportedly partnering with Austria's Flora Tunneling GmbH as a design consultant to manufacture 6-metre-diameter tunnel boring machines (TBMs) for metro rail projects. This strategic collaboration aims to boost indigenous heavy manufacturing capabilities, reduce import dependency in critical urban infrastructure, and support the government's 'Make in India' initiative in heavy engineering and advanced machinery sectors.",
-            "url": "https://www.moneycontrol.com/news/business/beml-likely-to-partner-austrian-firm-to-manufacture-tunnel-boring-machines-amid-china-export-curbs-14106074.html",
-            "category": "Sci & Tech",
-            "date": "2026-12-17T10:00:40Z"
-        },
-        {
-            "title": "Electronic Christmas bauble with a CH32V003 and 30 LEDs",
-            "summary": "Maker Fabio Souza has designed a festive electronic tree ornament featuring 30 LEDs arranged on a circular printed circuit board. Powered by the affordable CH32V003 RISC-V microcontroller, the DIY project highlights the growing versatility of open-source RISC-V architecture in creative embedded systems and hobbyist electronics applications.",
-            "url": "https://www.open-electronics.org/electronic-christmas-bauble-with-a-ch32v003-and-30-leds/",
-            "category": "Sci & Tech",
-            "date": "2026-12-17T10:00:00Z"
-        },
-        {
-            "title": "Make in India needs strong logistics infrastructure and skilled workforce: Adarsh Hegde",
-            "summary": "Industry experts at a Pune conclave emphasized that a robust logistics infrastructure and skilled workforce are vital to propel the 'Make in India' initiative and expand the manufacturing sector. For SSB aspirants, this highlights the intersection of industrial growth, supply chain management, and economic self-reliance\u2014key pillars of national development and strategic preparedness.",
-            "url": "https://timesofindia.indiatimes.com/education/news/make-in-india-needs-strong-logistics-infrastructure-and-skilled-workforce-adarsh-hegde/articleshow/136816835.cms",
-            "category": "National",
-            "date": "2026-12-17T09:55:20Z"
-        },
-        {
-            "title": "Military Readiness in an Age of Contractor-Managed Infrastructure",
-            "summary": "In November, severe technology failures disrupted major systems at Microsoft, JPMorgan Chase, Apple, and the National Security Agency\u2019s classified internal communication network within just six days. This unprecedented wave of critical outages highlights vulnerable infrastructure, posing significant cybersecurity concerns for both corporate giants and high-level national defense networks.",
-            "url": "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure/",
-            "category": "Sci & Tech",
-            "date": "2026-12-17T09:00:12Z"
-        },
-        {
-            "title": "GOP Sen. Cornyn Wants Foreign Workers for U.S. Navy Shipyards",
-            "summary": "Outgoing Senator John Cornyn convened a hearing advocating for a specialized visa program to recruit foreign labor for critical submarine construction roles. While proponents argue this addresses severe domestic workforce shortages in shipyards, critics contend these high-paying technical jobs should be prioritized and trained for young American citizens, balancing national security needs with domestic employment.",
-            "url": "https://www.breitbart.com/economy/2026/12/17/gop-sen-cornyn-wants-foreign-workers-for-navy-shipyards/",
-            "category": "Defence",
-            "date": "2026-12-17T08:52:14Z"
-        },
-        {
-            "title": "Bengal mine rescue advances, but expert warns against rushing operation",
-            "summary": "Geologist and mining expert Arnold Dix announced significant progress in the Asansol coal mine rescue operations, though he cautioned that the situation remains technically serious. The ongoing mission requires precision and extreme caution. For SSB aspirants, this highlights the critical role of specialized expertise, crisis management, and inter-agency coordination in handling complex disaster response scenarios.",
-            "url": "https://www.business-standard.com/india-news/bengal-mine-rescue-advances-but-expert-warns-against-rushing-operation-126121700479_1.html",
-            "category": "National",
-            "date": "2026-12-17T07:54:58Z"
-        },
-        {
-            "title": "\u2018A historic agreement\u2019: Macron, Meloni and other EU leaders welcome India trade pact",
-            "summary": "European leaders have welcomed the historic India-European Union free trade agreement, hailing it as a landmark pact designed to significantly deepen economic ties. The deal is expected to unlock vast opportunities for businesses and enhance strategic cooperation, fostering stronger bilateral trade and mutual growth between India and European nations.",
-            "url": "https://timesofindia.indiatimes.com/world/europe/a-historic-agreement-macron-meloni-and-other-eu-leaders-welcome-india-trade-pact/articleshow/136813668.cms",
-            "category": "International",
-            "date": "2026-12-17T07:53:51Z"
-        },
-        {
-            "title": "Rajnath revises financial delegation rules to facilitate procurements of worth Rs 1.25L cr",
-            "summary": "Defence Minister Rajnath Singh has released revised financial powers for competent authorities within the ministry to expedite decision-making processes and enhance operational preparedness. This reform aims to decentralize authority, reduce bureaucratic delays, and ensure faster procurement and execution of critical defence projects, aligning with the forces' strategic requirements and the government's push for self-reliance in the sector.",
-            "url": "https://timesofindia.indiatimes.com/defence/news/rajnath-revises-financial-delegation-rules-to-facilitate-procurements-of-worth-rs-1-25l-cr/articleshow/136813399.cms",
-            "category": "Defence",
-            "date": "2026-12-17T07:36:42Z"
-        },
-        {
-            "title": "An Indian-origin man arrived in Britain at 19 and started a beer business despite \u00a320,000 in student debt; he became the first Zoroastrian Parsi in the House of Lords and has now marked 20 years in Parliament",
-            "summary": "Lord Karan Bilimoria, who journeyed from India to Britain as a student, chartered accountant, and Cambridge law graduate, founded Cobra Beer in 1989. His remarkable entrepreneurial success highlights the strong ties between India and the UK, serving as an inspiring example of global leadership and perseverance for aspiring candidates.",
-            "url": "https://timesofindia.indiatimes.com/world/uk/an-indian-origin-man-arrived-in-britain-at-19-and-started-a-beer-business-despite-20000-in-student-debt-he-became-the-first-zoroastrian-parsi-in-the-house-of-lords-and-has-now-marked-20-years-in-parliament/articleshow/136798211.cms",
-            "category": "International",
-            "date": "2026-12-17T06:36:14Z"
-        },
-        {
-            "title": "The Outlook - Week 15 (SF-LAC, SEA-PHI, CHI-BUF, MIA-GB, IND-TEN)",
-            "summary": "As the NFL season enters Week 15, teams face crucial matchups as playoff races heat up. With bye weeks officially concluded, franchises are in \"crunch time,\" needing strong performances to secure postseason berths. Aspirants should note that this period highlights the critical importance of high-pressure decision-making, resilience, and peak performance under intense competitive stress.",
-            "url": "https://www.thehuddle.com/story/sports/fantasy/football/inseason-advice/2026/12/17/the-outlook-week-15-matchups-page-1/93274518007/",
-            "category": "International",
-            "date": "2026-12-17T06:29:37Z"
-        },
-        {
-            "title": "Trump Kicks Off Golf Games With an Embarrassing Coin Toss",
-            "summary": "US President Donald Trump faced social media mockery for an awkward coin toss during a golf tournament at his Palm Beach property. While the incident is primarily a viral cultural moment rather than a strategic development, such media scrutiny highlights how public figures remain under constant observation, a relevant perspective for situational awareness in SSB interviews.",
-            "url": "https://www.thedailybeast.com/trump-kicks-off-golf-games-with-an-embarrassing-coin-toss/",
-            "category": "International",
-            "date": "2026-12-17T06:02:49Z"
-        },
-        {
-            "title": "Walter Grace And The Submarine 2024 1080p WEB H264-OTPHJ",
-            "summary": "Although the provided text describes a fictional romance and drama plot rather than a traditional news event, it highlights themes of personal vulnerability and shared experiences. In an SSB context, such narratives can be analyzed for understanding human psychology, emotional intelligence, and interpersonal dynamics during psychological and interview assessments.",
-            "url": "https://post.rlsbb.cc/walter-grace-and-the-submarine-2024-1080p-web-h264-otphj/",
-            "category": "National",
-            "date": "2026-12-17T05:59:15Z"
-        },
-        {
-            "title": "Promo 4Fingers Gratis Hand Fan Coca-Cola V",
-            "summary": "A commercial promotion by 4Fingers and Coca-Cola offers a free hand fan with specific combo meal purchases in Jakarta, valid through December 2026. While not a core defence or national security update, aspirants should remain observant of commercial trends and consumer market activities during daily news analysis for general awareness.",
-            "url": "https://katalogpromosi.com/promo-4fingers-gratis-hand-fan-coca-cola-v/",
-            "category": "National",
-            "date": "2026-12-17T05:45:10Z"
-        },
-        {
-            "title": "Israel voices regret after forces kill 4 UN peacekeepers in Syria",
-            "summary": "Four Nepalese UNIFIL peacekeepers were tragically killed by Israeli forces near the Israeli border in southern Lebanon. This alarming incident highlights the escalating violence in the region and poses significant concerns regarding the safety and security of international peacekeeping forces operating in active conflict zones in the Middle East.",
-            "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/israel-voices-regret-after-forces-kill-4-un-peacekeepers-in-syria",
-            "category": "International",
-            "date": "2026-12-17T05:33:00Z"
         }
     ]
 }
