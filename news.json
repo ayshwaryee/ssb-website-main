@@ -1,138 +1,103 @@
 {
-    "last_updated": "2026-12-22T05:08:49.822462+00:00",
+    "last_updated": "2026-12-22T18:37:56.003104+00:00",
     "articles": [
         {
-            "title": "Show HN: Run any FFmpeg operation in WASM / the browser, now on FFmpeg 9",
-            "summary": "A major software update has been released, featuring an upgrade from FFmpeg 5 to FFmpeg 9. This significant update introduces approximately 120 new codecs, formats, and filters, alongside crucial bug fixes resolving around 90 GitHub issues to enhance overall system performance and correctness for developers and users.",
-            "url": "https://github.com/ffmpegwasm/ffmpeg.wasm/releases/tag/v0.13.0",
-            "category": "Sci & Tech",
-            "date": "2026-12-21T04:57:48Z"
-        },
-        {
-            "title": "HAL shares jump 7% to fresh high amid reports of Tejas Mk1A's IAF induction",
-            "summary": "Financial analysts have reacted positively to recent developments regarding Hindustan Aeronautics Limited (HAL), prompting Emkay Global to raise its target price for the defence stock. This upward revision highlights strengthening market confidence in India's premier aerospace and defence public sector undertaking, reflecting robust growth potential within the domestic defence manufacturing sector.",
-            "url": "https://www.business-standard.com/markets/news/hal-shares-jump-7-to-fresh-high-amid-reports-of-tejas-mk1a-s-iaf-induction-126122100132_1.html",
-            "category": "Defence",
-            "date": "2026-12-21T04:13:18Z"
-        },
-        {
-            "title": "Promo Song Fa Dongzhi Festival FREE Tangyuan",
-            "summary": "A promotional event celebrating the Dongzhi Festival offers free Tangyuan (glutinous rice balls) to families in Jakarta and Tangerang on December 22, 2026. This cultural festival emphasizes warmth and familial togetherness, providing an opportunity for communities to bond over traditional culinary practices and shared heritage.",
-            "url": "https://katalogpromosi.com/promo-song-fa-dongzhi-festival-free-tangyuan/",
+            "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+            "summary": "Aspirants must stay updated with official reports and primary sources rather than relying solely on surface-level information. In the context of SSB preparation, developing a habit of thorough reading and critical analysis of current affairs and defence reports is essential for excelling in the Personal Interview and Group Discussion stages.",
+            "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
             "category": "National",
-            "date": "2026-12-21T03:47:39Z"
+            "date": "2026-12-21T18:27:13Z"
         },
         {
-            "title": "Lance Henriksen, Star of Aliens and Near Dark, Dies at 86",
-            "summary": "Renowned character actor Lance Henriksen, iconic for his memorable roles in sci-fi and horror classics such as *Aliens*, *Near Dark*, and *Hard Target*, has passed away at the age of 86. Over a decades-long career, he cemented his legacy as a versatile and formidable screen presence, leaving behind a lasting impact on modern cinema.",
-            "url": "https://www.vulture.com/article/lance-henriksen-death-aliens-millennium.html",
+            "title": "Frankie Valli Reflects on His Life in an Unpublished Interview: From Landing on His Signature Falsetto \u2018by Mistake\u2019 to Putting \u2018Jersey Boys\u2019 in the American Firmament",
+            "summary": "Frankie Valli, the iconic frontman of The Four Seasons known for his soaring falsetto and timeless hits, passed away at the age of 92. He maintained a remarkably active career spanning decades, leaving behind a profound legacy in the music industry that influenced generations of artists and fans worldwide.",
+            "url": "https://variety.com/2026/music/news/frankie-valli-died-lost-interview-1236981386/",
             "category": "International",
-            "date": "2026-12-21T03:31:39Z"
+            "date": "2026-12-21T18:21:36Z"
         },
         {
-            "title": "Lance Henriksen, Star of \u2018Aliens,\u2019 \u2018Millennium,\u2019 Dies at 86",
-            "summary": "Lance Henriksen, renowned for his iconic roles as the android Bishop in the \"Alien\" franchise, FBI profiler Frank Black in Fox's \"Millennium,\" and a police detective in the original \"The Terminator,\" passed away on December 17. A versatile and prolific character actor, Henriksen left a lasting legacy across science fiction and cult-classic television and film.",
-            "url": "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/",
+            "title": "Stock Market Closing Today: \u0938\u094b\u092e\u0935\u093e\u0930 \u0915\u0947 \u0915\u093e\u0930\u094b\u092c\u093e\u0930\u0940 \u0938\u0924\u094d\u0930 \u092e\u0947\u0902 BSE",
+            "summary": "The Indian stock market closed on a positive note, with the BSE Sensex advancing by 376.58 points to settle at 83,277.82, and the NSE Nifty 50 gaining 166 points to close at 25,562.55. This upward momentum was largely driven by a strong 4.3% surge in PSU stocks, reflecting steady investor confidence.",
+            "url": "https://www.liveindia.org/business/stock-market-closing-today-sensex-nifty-fall-21-december-2026-18423.html",
+            "category": "National",
+            "date": "2026-12-21T18:13:02Z"
+        },
+        {
+            "title": "Centre seeks Rs 1.1 lakh crore additional spend; renewable energy to get biggest share",
+            "summary": "The Centre has sought Parliament's approval for an additional net spending of Rs 1.10 lakh crore for the current fiscal year. This supplementary financial outlay includes significant allocations of approximately Rs 27,800 crore dedicated to renewable energy projects and Rs 21,700 crore for fertilizer subsidies, aimed at boosting green initiatives and supporting essential domestic sectors.",
+            "url": "https://m.economictimes.com/news/economy/finance/centre-seeks-rs-1-1-lakh-crore-additional-spend-renewable-energy-to-get-biggest-share/articleshow/136931249.cms",
+            "category": "National",
+            "date": "2026-12-21T18:07:17Z"
+        },
+        {
+            "title": "Cindy Sherman, Wes Anderson Exhibits Are Coming to Fondazione Prada in\u00a0Milan",
+            "summary": "Fondazione Prada in Milan has announced two major upcoming exhibitions for the spring and fall seasons, dedicated to the acclaimed works of American photographer Cindy Sherman and visionary filmmaker Wes Anderson, respectively. These cultural events are expected to draw significant international art enthusiasts and tourists to the city, highlighting contemporary visual arts and cinema.",
+            "url": "https://wwd.com/eye/lifestyle/fondazione-prada-milan-wes-anderson-cindy-sherman-exhibits-1239508301/",
             "category": "International",
-            "date": "2026-12-21T03:07:35Z"
+            "date": "2026-12-21T17:45:30Z"
         },
         {
-            "title": "Lance Henriksen Dead: 'Aliens,' 'Millennium' Actor Was 86",
-            "summary": "Lance Henriksen, a prolific Hollywood actor renowned for iconic roles in films like Aliens and Dog Day Afternoon, has passed away. Overcoming severe illiteracy until age 30, he built a legendary cinematic career spanning decades, leaving an indelible mark on sci-fi, horror, and drama genres through his intense screen presence and memorable performances.",
-            "url": "https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165/",
-            "category": "International",
-            "date": "2026-12-21T02:35:07Z"
+            "title": "India must turn trade deals into fresh manufacturing investments",
+            "summary": "India's recent trade breakthroughs offer significant potential to boost exports. However, experts emphasize that for sustainable long-term growth and global competitiveness, India must strategically enhance its domestic productive capacity, streamline supply chains, and overcome infrastructure bottlenecks to fully capitalize on these new international market opportunities.",
+            "url": "https://m.economictimes.com/opinion/et-commentary/india-must-turn-trade-deals-into-fresh-manufacturing-investments/articleshow/136929559.cms",
+            "category": "National",
+            "date": "2026-12-21T17:12:29Z"
         },
         {
-            "title": "Who is AUKUS really for?",
-            "summary": "The AUKUS trilateral security pact faces significant developments as it turns five, highlighted by a massive $368 billion submarine agreement. Notably, recent updates reveal the US will no longer supply Australia with a brand-new Virginia-class nuclear-powered submarine as originally anticipated, posing strategic adjustments for the Indo-Pacific alliance and regional defence cooperation.",
-            "url": "https://www.crikey.com.au/2026/12/21/aukus-nuclear-submarine-pact-2026/",
+            "title": "Trouble with Hegseth's 'apex predator' threatens US power projection worldwide: report",
+            "summary": "A recent Government Accountability Office report reveals that one of the Pentagon's most anticipated weapon programs is facing multi-year delays. This setback at the shipyard highlights critical vulnerabilities in defense procurement and supply chain management, posing significant challenges to military readiness and strategic timeline execution for the armed forces.",
+            "url": "https://www.rawstory.com/pete-hegseth-2678805331/",
             "category": "Defence",
-            "date": "2026-12-21T00:54:26Z"
+            "date": "2026-12-21T16:59:20Z"
         },
         {
-            "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-            "summary": "Punjab's decades-old drug menace, rooted in cross-border heroin trafficking since the early 1980s, has turned the state into a major transit hub and consumption center. Addressing this critical internal security and socioeconomic challenge remains vital for border-state stability, requiring a coordinated approach by security and civil agencies\u2014a key theme for SSB aspirants.",
-            "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
+            "title": "Oshkosh, Fond du Lac Hoops Notebook | Ripon's Bradley hits milestone, games to watch",
+            "summary": "Local high school basketball teams in Oshkosh and Fond du Lac are entering a brief holiday recess. This period follows notable local sports events, including a special court dedication ceremony and standout individual athlete achievements, highlighting community engagement and youth sports development within the region ahead of the upcoming winter tournament schedules.",
+            "url": "https://www.thenorthwestern.com/story/sports/high-school/basketball/2026/12/21/oshkosh-fond-du-lac-high-school-basketball-top-scorers-games-ahead/93179317007/",
             "category": "National",
-            "date": "2026-12-21T00:12:22Z"
+            "date": "2026-12-21T16:55:15Z"
         },
         {
-            "title": "Au@Ag alloy containing interior hotspots galvanically prepared on an in-vitro diagnostic material for ultrasensitive and rapid detection of plasticizers",
-            "summary": "Indian researchers have developed an innovative Au@Ag/CFNPs strategy to enhance Surface-Enhanced Raman Scattering (SERS) for sensitive detection of plasticizers. By optimizing plasmonic hotspots in terms of scale, density, and occupancy rate, this nanotechnology breakthrough significantly improves chemical detection accuracy, holding promising applications for environmental monitoring, food safety, and advanced material sciences.",
-            "url": "https://www.nature.com/articles/s41598-026-84741-3",
-            "category": "Sci & Tech",
-            "date": "2026-12-21T00:00:00Z"
-        },
-        {
-            "title": "10 Best Crime Dramas Of 2026 (#1 Is Groundbreaking)",
-            "summary": "The year 2026 marked a phenomenal period for the crime drama genre, delivering some of the most compelling storytelling and critically acclaimed series seen in recent years. Unlike other genres tied to specific platforms, crime dramas flourished across diverse networks and streaming services, offering viewers a rich and varied landscape of high-stakes investigative narratives.",
-            "url": "https://screenrant.com/best-crime-drama-shows-2026-ranked/",
+            "title": "Everlean Thompson and Beloved Black Stars We Lost in 2026",
+            "summary": "As 2026 comes to a close, society reflects on the passing of another wave of prominent cultural and historical figures. This loss of influential icons follows a similarly difficult preceding year, highlighting a profound generational transition and prompting widespread tributes across communities worldwide for their enduring legacies.",
+            "url": "https://www.theroot.com/everlean-thompson-and-beloved-black-stars-we-lost-in-20-2000083991",
             "category": "National",
-            "date": "2026-12-20T23:30:17Z"
+            "date": "2026-12-21T16:40:15Z"
         },
         {
-            "title": "Anthropic's Rattle Language Architecture Systematically Bricks ML Work",
-            "summary": "Rattle's security framework enhances software verification by utilizing function contracts that translate into proof obligations checked by AnTT, supported by a formally verified MIR-to-x86 backend. This approach significantly strengthens system reliability and software auditing, which is crucial for modern high-assurance digital and defense infrastructure.",
-            "url": "https://macintog.github.io/rattle-ml-audit/",
-            "category": "Sci & Tech",
-            "date": "2026-12-20T22:38:49Z"
-        },
-        {
-            "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-            "summary": "Indian Army divers have joined rescue operations in eastern India following a coal mine explosion that claimed 50 lives. Authorities are assisting families of the missing while recovery efforts enter their final phase. Such domestic disaster-relief operations highlight the Indian Armed Forces' active involvement in humanitarian assistance and internal security crises, a key topic for SSB aspirants.",
-            "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase",
-            "category": "National",
-            "date": "2026-12-20T22:28:58Z"
-        },
-        {
-            "title": "2027 ZiPS Projections: Toronto Blue Jays",
-            "summary": "FanGraphs has launched the 23rd consecutive season of its ZiPS projection system, providing comprehensive statistical forecasts and prognostications for upcoming baseball games and player performances. This advanced analytical tool remains a vital resource for baseball analysts, fans, and teams tracking player metrics and season trajectories.",
-            "url": "https://blogs.fangraphs.com/2027-zips-projections-toronto-blue-jays/",
-            "category": "Sci & Tech",
-            "date": "2026-12-20T22:08:20Z"
-        },
-        {
-            "title": "15 Best Animated TV Shows That Were Canceled Way Too Soon",
-            "summary": "\"Green Lantern: The Animated Series\" exemplifies a beloved cult classic that gained immense appreciation only after its cancellation. Despite the 2011 live-action film bringing mainstream attention, this groundbreaking CGI show charmed viewers with rich storytelling and deep character development, leaving fans wishing for its continuation and highlighting the enduring impact of quality animation.",
-            "url": "https://www.tvline.com/2351540/best-animated-tv-shows-canceled-too-soon/",
-            "category": "Sci & Tech",
-            "date": "2026-12-20T22:02:00Z"
-        },
-        {
-            "title": "wager added to PyPI",
-            "summary": "A new framework-agnostic tool for Bayesian decision analysis and Value of Information in Python, named wager, has been introduced. It integrates seamlessly with popular probabilistic programming and forecasting stacks like PyMC, NumPyro, and Stan, enabling data-driven decision-making and uncertainty quantification for complex analytical models.",
-            "url": "https://pypi.org/project/wager/",
-            "category": "Sci & Tech",
-            "date": "2026-12-20T22:01:50Z"
-        },
-        {
-            "title": "Football Player Scouting Model in R: Complete Guide",
-            "summary": "Modern football analytics increasingly relies on statistical scouting and data-driven recruitment models to evaluate player performance. By utilizing metrics like player exposure and statistical shrinkage, clubs can transition from raw match events to defensible, role-specific shortlists, optimizing talent acquisition and squad building through advanced sports science and technology.",
-            "url": "https://www.r-bloggers.com/2026/12/football-player-scouting-model-in-r-complete-guide/",
-            "category": "Sci & Tech",
-            "date": "2026-12-20T21:34:51Z"
-        },
-        {
-            "title": "Delivering propellant in outer space",
-            "summary": "Indian space-tech startup OrbitAID Aerospace is developing innovative technology to refuel orbiting satellites, aiming to extend operational lifespans and significantly reduce the costs of replacement launches. This advancement highlights India's growing private space sector and holds strategic importance for sustainable space operations and satellite asset management, crucial for modern communication and reconnaissance.",
-            "url": "https://www.thehindubusinessline.com/specials/emerging-entrepreneurs/delivering-propellant-in-outer-space/article71839075.ece",
-            "category": "Sci & Tech",
-            "date": "2026-12-20T17:19:24Z"
-        },
-        {
-            "title": "Understanding India through battlefields",
-            "summary": "Col. DPK Pillay\u2019s new book on military history re-examines the profound role of warfare in shaping India\u2019s civilizational and national journey. Moving beyond a simple record of campaigns, the work offers SSB aspirants a deeper perspective on military ethos, strategic culture, and the enduring sacrifices made in India's defense history.",
-            "url": "https://www.thehindubusinessline.com/books/understanding-india-through-battlefields/article71644541.ece",
+            "title": "BEML bags Rs 284-crore order for all-terrain military vehicles",
+            "summary": "State-owned BEML has secured a Rs 284.17 crore contract from the Ministry of Defence to supply indigenously designed high-mobility vehicles. These specialized vehicles will significantly enhance the logistical capabilities, troop movement, and operational readiness of the Indian Armed Forces in challenging terrains, aligning with the nation's vision for Aatmanirbhar Bharat in defense manufacturing.",
+            "url": "https://www.thehindubusinessline.com/companies/beml-bags-rs-284-crore-order-for-all-terrain-military-vehicles/article71842137.ece",
             "category": "Defence",
-            "date": "2026-12-20T15:36:30Z"
+            "date": "2026-12-21T16:01:16Z"
         },
         {
-            "title": "Notre Dame\u2019s Logan Saldate arrested on multiple charges in Indiana",
-            "summary": "Notre Dame Fighting Irish junior wide receiver Logan Saldate was arrested in Indiana on three preliminary charges and booked into the Whitley County Jail. While this is a non-defence, civilian legal matter, SSB aspirants should note how individual conduct and integrity remain critical traits evaluated at every level of leadership and public responsibility.",
-            "url": "https://www.thebiglead.com/notre-dames-logan-saldate-arrested-multiple-charges-indiana/",
+            "title": "Dock Spiders release schedule and Souvenir 7 giveaway dates",
+            "summary": "The Fond du Lac Dock Spiders have announced their upcoming Northwoods League promotional lineup, which features a special Chandler Simpson jersey giveaway for every fan attending the July 1 game at Herr-Baker Field.",
+            "url": "https://www.fdlreporter.com/story/sports/baseball/2026/12/21/fond-du-lac-dock-spiders-chandler-simpson-jersey-giveaway-schedule/93283276007/",
             "category": "National",
-            "date": "2026-12-20T14:55:20Z"
+            "date": "2026-12-21T16:01:08Z"
+        },
+        {
+            "title": "De-Etiolasi Singkat",
+            "summary": "A recent agricultural study titled \u201cShort De-Etiolation Increases the Rooting of VC801 Avocado Rootstock\u201d explores innovative nursery techniques to enhance root development in avocado rootstocks. Researchers Duman et al. investigate how light exposure durations impact rooting success, offering valuable insights for improving agricultural yields and propagation efficiency in commercial fruit cultivation.",
+            "url": "https://fazlisyam.com/de-etiolasi-singkat/",
+            "category": "Sci & Tech",
+            "date": "2026-12-21T15:45:00Z"
+        },
+        {
+            "title": "Stock Market Today: Tech Stocks Look Poised to Extend Rally - WSJ",
+            "summary": "Acknowledging the foundational work of predecessors is essential for modern progress, much like technological advancements built upon historical achievements. SSB aspirants should value teamwork, humility, and the collective efforts of past leaders, recognizing that individual success often relies on the strength and support of a larger team.",
+            "url": "https://slashdot.org/firehose.pl?op=view&id=187121834",
+            "category": "National",
+            "date": "2026-12-21T13:13:40Z"
+        },
+        {
+            "title": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100",
+            "summary": "US market futures rose, driven by a strong AI sector rebound led by Alphabet following positive early reviews of Google's new Gemini Helium model. Investors maintained an optimistic outlook, shrugging off broader market uncertainties as the holiday-shortened trading week commenced, highlighting the growing economic influence of artificial intelligence advancements.",
+            "url": "https://www.zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100",
+            "category": "Sci & Tech",
+            "date": "2026-12-21T13:00:21Z"
         }
     ]
 }
