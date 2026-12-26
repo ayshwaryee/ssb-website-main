@@ -1,152 +1,187 @@
 {
-    "last_updated": "2026-12-26T04:10:08.950920+00:00",
+    "last_updated": "2026-12-26T17:13:48.632266+00:00",
     "articles": [
         {
+            "title": "DRDO conducts successful deep dive trials of underwater autopilot vehicle HEAUV in Arabian Sea",
+            "summary": "DRDO has developed the HEAUV (Heavyweight Autonomous Underwater Vehicle) to significantly enhance India's underwater surveillance capabilities for long maritime patrols. This indigenous autonomous system will boost the Indian Navy's anti-submarine warfare and seabed mapping operations, playing a crucial role in safeguarding national maritime security interests in the Indian Ocean Region.",
+            "url": "https://timesofindia.indiatimes.com/defence/news/drdo-conducts-successful-deep-dive-trials-of-underwater-autopilot-vehicle-heauv-in-arabian-sea/articleshow/137042981.cms",
+            "category": "Defence",
+            "date": "2026-12-25T15:07:14Z"
+        },
+        {
+            "title": "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicles",
+            "summary": "DRDO successfully conducted deep-dive trials of the High Endurance Autonomous Underwater Vehicle (HEAUV). This milestone significantly enhances India's indigenous underwater surveillance, anti-submarine warfare, and deep-sea reconnaissance capabilities, marking a crucial leap in autonomous naval defense technologies and strengthening the nation's maritime security posture.",
+            "url": "https://www.thehindubusinessline.com/economy/logistics/drdo-conducts-successful-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicles/article71856011.ece",
+            "category": "Defence",
+            "date": "2026-12-25T14:27:45Z"
+        },
+        {
+            "title": "Vodka, MiGs & models: A Screencaps reader recounts a Russian defense trade show that reads like a novel",
+            "summary": "This excerpt introduces 'Screencaps,' a daily digital column blending sports, pop culture, and reader correspondence. While not a conventional news piece, it emphasizes community engagement and diverse cultural commentary. For SSB aspirants, maintaining awareness of such media trends and public discourse is useful for developing well-rounded perspectives on contemporary societal interests during interviews and group discussions.",
+            "url": "https://www.foxnews.com/outkick-sports/vodka-migs-models-screencaps-reader-recounts-russian-defense-trade-show-reads-like-novel",
+            "category": "National",
+            "date": "2026-12-25T14:20:29Z"
+        },
+        {
+            "title": "Two ECL officials suspended over Chinakuri blast; rescue at crucial stage",
+            "summary": "Eastern Coalfields Limited (ECL) has suspended two officials following a tragic explosion at the Chinakuri mine. Meanwhile, rescue teams are launching crucial dewatering operations to access the flooded sections of the underground mine, where 36 bodies have been recovered so far. The incident highlights critical safety and disaster management protocols, key areas of interest for SSB aspirants.",
+            "url": "https://www.business-standard.com/india-news/two-ecl-officials-suspended-over-chinakuri-blast-rescue-at-crucial-stage-126122500669_1.html",
+            "category": "National",
+            "date": "2026-12-25T14:15:47Z"
+        },
+        {
+            "title": "Mets Morning News: Hey, Santa Claus",
+            "summary": "Brent Suter praised New York Mets president David Stearns as exceptionally intelligent. Meanwhile, baseball fans have been actively discussing their favorite video games in online forums, reflecting the enduring cultural impact and popularity of the sport beyond the physical field.",
+            "url": "https://www.amazinavenue.com/new-york-mets-news/103941/mets-news-christmas-lindor-holidays-stearns-new-york",
+            "category": "International",
+            "date": "2026-12-25T14:15:00Z"
+        },
+        {
+            "title": "DRDO asks Bharat Forge-led consortium to form SPV for \u20b915,000 cr AMCA prototype deal",
+            "summary": "DRDO has directed the Bharat Forge-led consortium to establish a Special Purpose Vehicle (SPV) with its public-cum-private partners. This strategic move aims to streamline production, enhance synergy, and accelerate the indigenous manufacturing of advanced defence systems, boosting India's self-reliance in critical military hardware and strengthening overall operational preparedness.",
+            "url": "https://www.thehindubusinessline.com/economy/logistics/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15000-cr-amca-prototype-deal/article71856587.ece",
+            "category": "Defence",
+            "date": "2026-12-25T13:44:48Z"
+        },
+        {
+            "title": "Russian attack kills two, threatening fragile truce with Ukraine",
+            "summary": "Russian attacks on Ukraine resulted in two deaths and six injuries on Christmas Eve, with both nations trading accusations of violating a US-brokered two-day holiday ceasefire. Despite diplomatic efforts, the ongoing conflict shows no signs of abating during the festive period, highlighting the persistent volatility and deep-seated hostilities in the Eastern European theater.",
+            "url": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200",
+            "category": "International",
+            "date": "2026-12-25T13:06:13Z"
+        },
+        {
+            "title": "The Christmas Truce of 1914: Here\u2019s what really happened",
+            "summary": "World War I introduced unprecedented brutality and misery through trench warfare, profoundly altering global military strategies. For SSB aspirants, understanding this historical conflict offers vital insights into the evolution of modern warfare, psychological resilience under extreme duress, and the catastrophic human cost of large-scale global engagements.",
+            "url": "https://www.ewtnnews.com/world/us/the-christmas-truce-of-1914-here-s-what-really-happened",
+            "category": "International",
+            "date": "2026-12-25T13:00:00Z"
+        },
+        {
+            "title": "Skyroot begins work on \u20b9400 crore rocket campus in Tirupati",
+            "summary": "Skyroot Aerospace has commenced construction of its sprawling 300-acre Xpanse Campus at Space City in Tirupati, strategically located near the Satish Dhawan Space Centre in Sriharikota. This state-of-the-art facility marks a significant milestone for India's private space sector, aiming to boost aerospace manufacturing, research, and development capabilities as the country rapidly expands its commercial space footprint.",
+            "url": "https://www.thehindubusinessline.com/info-tech/skyroot-begins-work-on-400-crore-rocket-campus-in-tirupati/article71856407.ece",
+            "category": "Sci & Tech",
+            "date": "2026-12-25T12:54:09Z"
+        },
+        {
+            "title": "Christmas Hili Dialogue starring Szaron",
+            "summary": "This snippet mentions Christmas Day on December 25, 2026, and the start of a personal celebration called Coynezaa running until December 30. The text appears to be from a personal journal or blog post and lacks substantial public news value for SSB aspirants.",
+            "url": "https://whyevolutionistrue.com/2026/12/25/christmas-hili-dialogue-starring-szaron/",
+            "category": "National",
+            "date": "2026-12-25T12:45:58Z"
+        },
+        {
+            "title": "COAS General Dhiraj Seth visits Centre of Excellence for Administrative and Financial Training in Morocco",
+            "summary": "Chief of Army Staff General Dhiraj Seth visited the Centre of Excellence for Administrative and Financial Training in Marrakech, Morocco, receiving briefings on professional military training. This high-level visit underscores India's ongoing efforts to strengthen bilateral defence cooperation, enhance strategic ties, and foster military diplomacy with North African nations.",
+            "url": "https://m.economictimes.com/news/defence/coas-general-dhiraj-seth-visits-centre-of-excellence-for-administrative-and-financial-training-in-morocco/articleshow/137040669.cms",
+            "category": "Defence",
+            "date": "2026-12-25T12:20:45Z"
+        },
+        {
+            "title": "New York Yankees' Competitive Advantage Was Already Long Gone",
+            "summary": "New York Yankees owner Hal Steinbrenner has emerged as a strong proponent for implementing an MLB salary cap. This is a notable shift given the franchise's historical reputation as one of baseball's highest-spending teams, highlighting ongoing debates regarding financial equity and competitive balance within Major League Baseball.",
+            "url": "https://roundtable.io/sports/mlb/yankees/news/new-york-yankees-competitive-advantage-was-already-long-gone",
+            "category": "National",
+            "date": "2026-12-25T12:00:42Z"
+        },
+        {
+            "title": "Japonia va aloca peste 10 miliarde de dolari \u00een urm\u0103torii cinci ani pentru a p\u0103stra trupele americane pe teritoriul s\u0103u. Este o majorare de 50% a contribu\u021biei, \u00eentr-un moment \u00een care guvernul japonez a decis \u0219i accelerarea programului de \u00eenarmare, pe fondul tensiunilor regionale.",
+            "summary": "Japan's government has announced a record-breaking financial contribution of $10.25 billion for the fiscal period 2027\u20132031, marking its largest commitment of this kind to date. This significant funding underscores Tokyo's commitment to bolstering regional stability and strategic partnerships, a critical development for defence and international relations aspirants to note.",
+            "url": "https://www.biziday.ro/380249-2/",
+            "category": "International",
+            "date": "2026-12-25T11:49:57Z"
+        },
+        {
+            "title": "DRDO's indigenous underwater vehicle completes deep-dive trials in Arabian Sea",
+            "summary": "DRDO successfully completed deep-dive trials of its indigenous High Endurance Autonomous Underwater Vehicle (HEAUV) in the Arabian Sea. This milestone significantly boosts the Indian Navy's underwater surveillance, anti-submarine warfare, and covert intelligence capabilities. Operating autonomously for extended periods, the HEAUV marks a major leap forward in India's defense self-reliance (Atmanirbhar Bharat) within critical underwater warfare domains.",
+            "url": "https://timesofindia.indiatimes.com/defence/news/drdos-indigenous-underwater-vehicle-completes-deep-dive-trials-in-arabian-sea/articleshow/137035829.cms",
+            "category": "Defence",
+            "date": "2026-12-25T08:14:52Z"
+        },
+        {
+            "title": "Flying to Srinagar? You can't as all flights cancelled",
+            "summary": "Fresh and heavy snowfall in Srinagar led to the complete cancellation of all incoming and outgoing flights at the Srinagar International Airport on Friday. The severe weather disrupted normal life across the Kashmir Valley, prompting the Indian Air Force to step in and assist with rescue, relief, and operational support amid the challenging winter conditions.",
+            "url": "https://m.economictimes.com/news/india/flying-to-srinagar-you-cant-as-all-flights-cancelled-due-to-fresh-snowfall/articleshow/137034700.cms",
+            "category": "National",
+            "date": "2026-12-25T06:59:16Z"
+        },
+        {
+            "title": "Bangladesh's J-10 jet deal with China puts India's eastern flank in focus: How prepared is the IAF?",
+            "summary": "Bangladesh has signed an agreement with China to procure advanced J-10CE fighter jets, significantly bolstering its air combat capabilities and military modernization efforts. This strategic defense deal highlights deepening defense ties between Dhaka and Beijing, a development with crucial geopolitical implications for India's immediate neighborhood and regional security dynamics, making it vital for SSB aspirants to note.",
+            "url": "https://timesofindia.indiatimes.com/defence/news/bangladeshs-j-10-jet-deal-with-china-puts-indias-eastern-flank-in-focus-how-prepared-is-the-iaf/articleshow/137034489.cms",
+            "category": "International",
+            "date": "2026-12-25T06:49:02Z"
+        },
+        {
+            "title": "India needs Rs 2.5 lakh crore annual investment in renewables from 2027 to meet 500-GW target",
+            "summary": "India's renewable energy sector is transitioning by 2027 from merely adding capacity to delivering reliable, round-the-clock clean power. This strategic shift necessitates massive investments in advanced storage technologies like battery systems and pumped storage, robust grid modernization, and innovative market designs to ensure grid stability and energy security amidst rising industrial demand.",
+            "url": "https://m.economictimes.com/industry/renewables/india-needs-rs-2-5-lakh-crore-annual-investment-in-renewables-from-2027-to-meet-500-gw-target/articleshow/137034083.cms",
+            "category": "Sci & Tech",
+            "date": "2026-12-25T06:41:22Z"
+        },
+        {
+            "title": "All flights at Srinagar airport cancelled due to fresh snowfall",
+            "summary": "All flights to and from Srinagar International Airport were cancelled following fresh snowfall across Kashmir. The disruption was compounded by the Indian Air Force issuing weather warnings, highlighting how harsh winter conditions in the valley severely impact critical transportation networks and aerial logistics in the region.",
+            "url": "https://www.thehindubusinessline.com/economy/logistics/all-flights-at-srinagar-airport-cancelled-due-to-fresh-snowfall/article71855741.ece",
+            "category": "National",
+            "date": "2026-12-25T06:38:21Z"
+        },
+        {
+            "title": "Band, baaja and big budgets: India's 2026 weddings dance past gold volatility and global woes",
+            "summary": "In 2026, wedding trends showcased a striking contrast between intimate, private ceremonies and massive, viral celebrations. Despite global economic and geopolitical uncertainties, couples continued to reinvent matrimonial traditions, reflecting evolving societal values, digital influence, and changing cultural dynamics in modern celebrations.",
+            "url": "https://m.economictimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/band-baaja-and-big-budgets-indias-2026-weddings-dance-past-gold-volatility-and-global-woes/articleshow/137034007.cms",
+            "category": "National",
+            "date": "2026-12-25T06:16:46Z"
+        },
+        {
+            "title": "Skyroot Aerospace\u2019s manufacturing facility takes root",
+            "summary": "Private space tech firm Skyroot Aerospace is establishing a major rocket manufacturing facility near Tirupati, close to the Satish Dhawan Space Centre in Sriharikota. This strategic location will streamline operations for their upcoming orbital launches, marking a significant milestone in India's growing private space sector and boosting indigenous technological capabilities.",
+            "url": "https://www.thehindubusinessline.com/info-tech/skyroot-aerospaces-manufacturing-facility-takes-root/article71855722.ece",
+            "category": "Sci & Tech",
+            "date": "2026-12-25T06:03:29Z"
+        },
+        {
+            "title": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+            "summary": "India's renewable energy sector is transitioning by 2027 from merely adding capacity to ensuring round-the-clock, reliable, and affordable clean electricity. This strategic shift demands massive investments in grid modernization, energy storage solutions, and advanced transmission infrastructure, crucial for sustaining the nation's long-term economic growth and fulfilling its international climate commitments.",
+            "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html",
+            "category": "Sci & Tech",
+            "date": "2026-12-25T06:00:59Z"
+        },
+        {
+            "title": "Bengal mine blast: Families receive remains of 34 workers after DNA tests",
+            "summary": "Authorities have confirmed the identities of 34 out of 36 workers recovered from the blast-affected Chinakuri no. 3 mine in West Bengal's Paschim Bardhaman district utilizing advanced DNA profiling. This tragic industrial disaster highlights ongoing safety challenges in the mining sector, emphasizing the critical need for strict regulatory compliance, effective disaster management, and enhanced safety protocols to protect the lives of personnel.",
+            "url": "https://www.business-standard.com/india-news/bengal-mine-blast-families-receive-remains-of-34-workers-after-dna-tests-126122500099_1.html",
+            "category": "National",
+            "date": "2026-12-25T06:00:30Z"
+        },
+        {
+            "title": "India needs \u20b92.5 lakh cr annual investment in renewables from 2027 to meet 500-GW target",
+            "summary": "By 2027, India's renewable energy sector is transitioning from mere capacity expansion to ensuring reliable, affordable, and round-the-clock clean power. This strategic shift emphasizes grid stability, advanced energy storage solutions, and optimal resource utilization, marking a crucial step towards the nation's long-term energy security and sustainable development goals.",
+            "url": "https://www.thehindubusinessline.com/economy/india-needs-25-lakh-cr-annual-investment-in-renewables-from-2027-to-meet-500-gw-target/article71855699.ece",
+            "category": "Sci & Tech",
+            "date": "2026-12-25T05:42:04Z"
+        },
+        {
+            "title": "Cea\u021b\u0103 dens\u0103 pe mai multe autostr\u0103zi, \u00een diminea\u021ba de Cr\u0103ciun. Vizibilitatea este sub 100 de metri pe alocuri. Un accident cu patru ma\u0219ini a avut loc pe autostrada Bucure\u0219ti-Pite\u0219ti, la oarja.",
+            "summary": "Traffic on the A1 Bucharest-Pitesti motorway has been restricted on the second lane towards Bucharest at kilometre 102, near Oarja in Arges county, due to a road incident. Commuters are advised to exercise caution, follow local police directions, and anticipate minor delays while authorities clear the affected section and ensure safe travel conditions.",
+            "url": "https://www.biziday.ro/ceata-densa-pe-mai-multe-autostrazi-in-dimineata-de-craciun-vizibilitatea-este-sub-100-de-metri-pe-alocuri-un-accident-cu-patru-masini-a-avut-loc-pe-autostrada-bucuresti-pitesti-la-oarja/",
+            "category": "National",
+            "date": "2026-12-25T05:39:34Z"
+        },
+        {
+            "title": "Gold rate on December 25, Christmas: How much does 22k gold cost at Tanishq, Malabar and Kalyan Jewellers across cities?",
+            "summary": "Gold prices sustained their high levels above the 1.25 lakh per 10 grams mark on Friday, December 25, despite bullion markets remaining closed for the Christmas holiday. Major jewellery retailers, such as Tanishq and Malabar Gold, maintained these prevailing rates amid steady market trends and ongoing festive demand across the country.",
+            "url": "https://www.livemint.com/money/personal-finance/gold-rate-on-december-25-christmas-how-much-does-22k-gold-cost-at-tanishq-malabar-and-kalyan-jewellers-across-cities-11798174088916.html",
+            "category": "National",
+            "date": "2026-12-25T05:29:32Z"
+        },
+        {
             "title": "5 Arrowverse Superheroes That DC Should Bring Back to TV",
-            "summary": "Fan demand for Grant Gustin and Melissa Benoist to reprise their iconic superhero roles as the Flash and Supergirl remains remarkably strong. This enduring affection highlights the lasting impact of the CW's Arrowverse on pop culture and superhero fandom, demonstrating how deeply these television portrayals resonate with audiences years after the shows' conclusions.",
+            "summary": "Fan demand for the return of actors Grant Gustin as the Flash and Melissa Benoist as Supergirl highlights the enduring legacy of DC's television universe. For SSB aspirants, this demonstrates the power of impactful leadership and memorable performance in media, resonating with principles of influencing others and maintaining lasting positive impressions.",
             "url": "https://comicbook.com/tv-shows/list/5-arrowverse-superheroes-that-dc-should-bring-back-to-tv/",
             "category": "International",
             "date": "2026-12-25T03:31:16Z"
-        },
-        {
-            "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-            "summary": "During a recent sermon at St Peter's Basilica, the Pope reflected on humanity's repeated helplessness in healing wounds inflicted by its own errors, injustices, and deceptions. This spiritual message highlights global moral challenges and the ongoing need for collective introspection, compassion, and reconciliation in addressing modern geopolitical and societal crises.",
-            "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-            "category": "International",
-            "date": "2026-12-25T03:16:22Z"
-        },
-        {
-            "title": "legacyforge added to PyPI",
-            "summary": "A newly introduced offline tool, Legacyforge, aims to analyze and audit legacy military and technological systems within minutes. By generating evidence-cited inventories, documentation, and characterization tests alongside modernization strategies, it offers SSB aspirants a glimpse into rapid technological assessment and capability enhancement, vital for modern defense logistics and tech evaluation.",
-            "url": "https://pypi.org/project/legacyforge/",
-            "category": "Sci & Tech",
-            "date": "2026-12-25T01:57:05Z"
-        },
-        {
-            "title": "turbonc added to PyPI",
-            "summary": "TurboNC is a newly introduced QtPyVCP virtual control panel designed for LinuxCNC. Built using PySide6, it delivers an advanced machine-control interface that seamlessly integrates with LinuxCNC through comprehensive status, position, and tool-table management features, enhancing precision and operational efficiency for CNC machining systems.",
-            "url": "https://pypi.org/project/turbonc/",
-            "category": "Sci & Tech",
-            "date": "2026-12-25T01:12:00Z"
-        },
-        {
-            "title": "The Justice League Is DC Comics\u2019 Greatest Team and These 5 Stories Redefined the Group (and One of Them Saved the Team)",
-            "summary": "DC Comics' Justice League has evolved into the publisher's premier superteam, succeeding the Justice Society and maintaining enduring cultural relevance through generations of storytelling. For SSB aspirants, this article highlights the importance of adaptability, legacy, and team synergy\u2014traits essential for effective leadership and collective success in dynamic environments.",
-            "url": "https://comicbook.com/comics/list/the-justice-league-is-dc-comics-greatest-team-and-these-5-stories-redefined-the-group-and-one-of-them-saved-the-team/",
-            "category": "National",
-            "date": "2026-12-25T00:38:00Z"
-        },
-        {
-            "title": "Hal Steinbrenner\u2019s curious salary cap call could hinder Yankees",
-            "summary": "Despite consistent regular-season success, the New York Yankees have not won a World Series title since 2009, marking a 17-year championship drought. For sports enthusiasts and SSB aspirants, this highlights the crucial difference between consistent performance and ultimate victory under pressure\u2014a vital leadership and team-building lesson relevant for tactical and strategic evaluations.",
-            "url": "https://nypost.com/2026/12/24/sports/hal-steinbrenners-curious-salary-cap-call-could-hinder-yankees/",
-            "category": "International",
-            "date": "2026-12-25T00:17:51Z"
-        },
-        {
-            "title": "Show HN: MegaHAL 2000 Press Release from Christmas 1999",
-            "summary": "In December 1999, the release of MegaHAL 2000 was announced in Perth, Western Australia, marking a significant advancement in conversation simulation technology by employing state-of-the-art methods for interactive dialogue generation.",
-            "url": "https://megahal.kranzky.com/press",
-            "category": "Sci & Tech",
-            "date": "2026-12-25T00:07:31Z"
-        },
-        {
-            "title": "opscryer added to PyPI",
-            "summary": "OpsCryer is a security-first, air-gap-verified spatial knowledge graph and operations cockpit designed for platform engineering teams. It effectively maps complex infrastructure topologies, service dependencies, and verification evidences, enhancing situational awareness and robust security management in critical digital environments.",
-            "url": "https://pypi.org/project/opscryer/",
-            "category": "Sci & Tech",
-            "date": "2026-12-24T23:24:44Z"
-        },
-        {
-            "title": "Show HN: Callix \u2013 a polyglot code graph built in Rust",
-            "summary": "A repository language adapter graph utilizes typed, deterministic nodes and directed relations to map functions, classes, modules, and their interconnections, including critical HTTP and gRPC communication boundaries. This tool enhances code analysis, structure visualization, and dependency tracking across complex software systems for developers and engineers.",
-            "url": "https://github.com/Callix-Tools/callix",
-            "category": "Sci & Tech",
-            "date": "2026-12-24T22:23:04Z"
-        },
-        {
-            "title": "NFL Week 16 predictions according to Madden 27",
-            "summary": "This article discusses video game simulations and predictions for NFL Week 16 matchups generated using the Madden franchise. While entertaining for sports enthusiasts and gamers, such content holds no direct relevance for defence aspirants preparing for SSB interviews, where awareness of national security, global geopolitics, and core current affairs remains paramount.",
-            "url": "https://clutchpoints.com/gaming/nfl-week-16-predictions-according-to-madden-27",
-            "category": "International",
-            "date": "2026-12-24T21:24:50Z"
-        },
-        {
-            "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-            "summary": "Russian President Vladimir Putin stated that Russian forces are advancing confidently and effectively in Ukraine's eastern Donetsk region. This highlights the ongoing intensity and strategic shifts in the protracted conflict, offering SSB aspirants critical insights into modern geopolitical warfare, state-sponsored aggression, and the persistent security challenges facing Eastern Europe.",
-            "url": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
-            "category": "International",
-            "date": "2026-12-24T21:19:00Z"
-        },
-        {
-            "title": "Reuters: Turkey\u2019s S-400 missile systems set for transfer to Indonesia within hours",
-            "summary": "Turkey is reportedly preparing to remove the Russian S-400 air defence systems from its territory. This strategic move aims to resolve a major diplomatic and military dispute with the United States, potentially paving the way for improved bilateral defense cooperation and the revival of Turkey's participation in the F-35 fighter jet program.",
-            "url": "https://en.protothema.gr/2026/12/24/reuters-turkeys-s-400-missile-systems-set-for-transfer-to-indonesia-within-hours/",
-            "category": "International",
-            "date": "2026-12-24T21:16:11Z"
-        },
-        {
-            "title": "Oswal Cables raises Rs 130.5 crore from Carnelian, Bandhan MF, Aditya Birla Sun Life AMC ahead of IPO",
-            "summary": "Jaipur-based conductor and cable manufacturer Oswal Cables has successfully raised Rs 130.5 crore from seven prominent institutional investors, including Carnelian. This significant financial injection is expected to bolster the company's manufacturing capabilities, expand its market reach, and drive infrastructural growth within the domestic industrial sector.",
-            "url": "https://www.moneycontrol.com/news/business/ipo/oswal-cables-raises-rs-130-5-crore-from-carnelian-bandhan-mf-aditya-birla-sun-life-amc-ahead-of-ipo-14111136.html",
-            "category": "National",
-            "date": "2026-12-24T20:44:57Z"
-        },
-        {
-            "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
-            "summary": "Ukraine and Russia have accused each other of violating a newly implemented holiday ceasefire shortly after it commenced. While no major combat assaults or airstrikes were officially reported on Thursday, Moscow rejected Kyiv's calls for a lasting truce, highlighting the persistent deep distrust and ongoing hostilities between the two warring nations.",
-            "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
-            "category": "International",
-            "date": "2026-12-24T18:55:23Z"
-        },
-        {
-            "title": "Gwalior telecom hub to create 20,000 jobs, attract \u20b95,000 crore investment",
-            "summary": "Union Home Minister Amit Shah laid the foundation for India's first telecommunications manufacturing zone (TMZ) in the Gwalior region. This strategic initiative is projected to generate approximately 20,000 direct jobs, significantly boosting local employment, industrial growth, and technological infrastructure, aligning with the nation's vision of becoming a self-reliant manufacturing hub in the telecom sector.",
-            "url": "https://www.business-standard.com/industry/news/gwalior-telecom-hub-to-create-20-000-jobs-attract-5-000-crore-investment-126122500016_1.html",
-            "category": "National",
-            "date": "2026-12-24T18:55:13Z"
-        },
-        {
-            "title": "whereisanything added to PyPI",
-            "summary": "A new zero-dependency Python library named 'whereisanything' has been released, enabling developers to query and retrieve geographic data\u2014such as addresses, trails, and business locations\u2014in GeoJSON format using plain language queries. Compatible with Python 3.9 and above, the tool simplifies spatial data retrieval for software applications.",
-            "url": "https://pypi.org/project/whereisanything/",
-            "category": "Sci & Tech",
-            "date": "2026-12-24T18:25:09Z"
-        },
-        {
-            "title": "Week 16 Fantasy Football Rankings: RB",
-            "summary": "The article previews upcoming performances of key American football running backs, including Kenneth Walker III, Sean Tucker, and Bhayshul Tuten, as they prepare for significant workloads in their respective upcoming matches, offering strategic insights for fantasy sports managers.",
-            "url": "https://www.nbcsports.com/fantasy/football/news/week-16-fantasy-football-rankings-rb",
-            "category": "National",
-            "date": "2026-12-24T17:09:26Z"
-        },
-        {
-            "title": "Ucraina acuz\u0103 Rusia c\u0103 a \u00eenc\u0103lcat armisti\u021biul intrat \u00een vigoare noaptea trecut\u0103, prin atacuri lansate pe linia frontului. Mai devreme, \u0219i ru\u0219ii i-au \u00eenvinuit pe ucraineni de nerespectarea condi\u021biilor.",
-            "summary": "The Ukrainian General Staff reported that while there were no major missile, aerial bomb, or drone swarm attacks, over a hundred ceasefire violations occurred along the contact line and in local settlements. For SSB aspirants, this highlights the persistent, low-intensity tactical friction and ongoing monitoring challenges in modern hybrid warfare zones.",
-            "url": "https://www.biziday.ro/380221-2/",
-            "category": "International",
-            "date": "2026-12-24T16:34:55Z"
-        },
-        {
-            "title": "Fantasy Football 2026: Week 16 preview \u2014 Start/sit and more",
-            "summary": "This article discusses the current status of the NFL season, specifically highlighting Week 16 and the second round of fantasy football playoffs. It also reflects on the unpredictable performances and outcomes seen across various teams and players during Week 15, impacting fantasy league standings and playoff trajectories for enthusiasts.",
-            "url": "https://www.bigblueview.com/new-york-giants-roster/185271/fantasy-football-2026-week-16-preview-start-sit-and-more",
-            "category": "International",
-            "date": "2026-12-24T15:36:08Z"
-        },
-        {
-            "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-            "summary": "US President Donald Trump announced that six F-35 stealth fighter jets, purchased by Turkiye years ago, are ready for delivery. This development marks a significant shift in US-Turkiye defense relations, especially after Turkiye\u2019s prior removal from the F-35 program over its acquisition of the Russian S-400 air defense system, impacting regional strategic dynamics.",
-            "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market",
-            "category": "Defence",
-            "date": "2026-12-24T14:39:19Z"
-        },
-        {
-            "title": "Fantasy football Week 16 WR start-sit features Addison, Allen, Ayomanor, Mitchell",
-            "summary": "Minnesota Vikings wide receiver Jordan Addison and Tennessee Titans receiver Elic Ayomanor have been recommended as top fantasy football starts for Week 16. Analysts highlight favorable matchups against the Washington Commanders and Las Vegas Raiders secondary defenses as key reasons for their potential high-scoring performances this week.",
-            "url": "https://www.thebiglead.com/fantasy-football-week-16-wr-start-sit-jordan-addison-keenan-allen-elic-ayomanor-adonai-mitchell/",
-            "category": "National",
-            "date": "2026-12-24T13:33:43Z"
         }
     ]
 }
