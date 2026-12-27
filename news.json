@@ -1,159 +1,124 @@
 {
-    "last_updated": "2026-12-27T03:52:01.623752+00:00",
+    "last_updated": "2026-12-27T17:42:03.073254+00:00",
     "articles": [
         {
-            "title": "20 Adorable Photos of Humphrey Bogart Posing With His Beloved Pet Dogs",
-            "summary": "While Humphrey Bogart was globally celebrated for his iconic on-screen persona as a cynical, hard-boiled tough guy, his personal life revealed a deeply affectionate side. He was a lifelong, devoted dog lover who rarely lived without a canine companion, reflecting a compassionate nature that sharply contrasted with his rugged cinematic characters.",
-            "url": "https://www.vintag.es/2026/12/humphrey-bogart-with-dogs.html",
-            "category": "National",
-            "date": "2026-12-26T03:23:55Z"
-        },
-        {
-            "title": "Bengal coal mine blast: Rescue ops enter 13th day; dewatering underway",
-            "summary": "Rescue operations are underway at the Chinakuri No. 3 mine as anxious families await news of trapped workers. Specialized teams have been deployed to expedite the search and ensure safety protocols are met. Such incidents highlight the critical need for stringent industrial safety measures and rapid disaster response mechanisms, key aspects for aspirants to understand regarding national disaster management.",
-            "url": "https://www.business-standard.com/india-news/bengal-coal-mine-blast-rescue-ops-enter-13th-day-dewatering-underway-126122600061_1.html",
-            "category": "National",
-            "date": "2026-12-26T03:11:37Z"
-        },
-        {
-            "title": "Show HN: LabWired is an open HW simulator. Design electronics in the browser",
-            "summary": "A cutting-edge technological development enables developers to run unmodified ARM, RISC-V, and Xtensa firmware against modeled silicon, circuits, and boards directly within browsers, terminals, or via AI agents. This innovation significantly streamlines hardware-software co-design, debugging, and continuous integration processes, marking a major leap forward in embedded systems development.",
-            "url": "https://github.com/w1ne/labwired-core",
-            "category": "Sci & Tech",
-            "date": "2026-12-26T03:06:47Z"
-        },
-        {
-            "title": "Russia-Ukraine Christmas ceasefire ends as Kyiv hit by missiles, says mayor",
-            "summary": "Fighting resumed between Russia and Ukraine shortly after a 48-hour holiday ceasefire expired, with both Moscow and Kyiv trading accusations of truce violations. The US military confirmed the breakdown in the pause. For SSB aspirants, this highlights the fragility of diplomatic agreements in active conflict zones and the constant unpredictability of modern geopolitical warfare.",
-            "url": "https://www.business-standard.com/world-news/russia-ukraine-christmas-ceasefire-ends-as-kyiv-hit-by-missiles-says-mayor-126122600056_1.html",
+            "title": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
+            "summary": "The prolonged Russia-Ukraine conflict, initiated in 2022, is projected to enter its sixth year by 2027 as Moscow maintains its maximalist demands. This ongoing war highlights critical geopolitical shifts, protracted attrition warfare, and the resilience of Eastern European security dynamics, offering key strategic insights for SSB aspirants analyzing modern conflict trends and international relations.",
+            "url": "https://www.channelnewsasia.com/world/zelenksyy-warn-russia-strike-new-year-6737736",
             "category": "International",
-            "date": "2026-12-26T02:39:26Z"
+            "date": "2026-12-26T17:40:57Z"
         },
         {
-            "title": "In-browser STM32 bare metal Arduino-like IDE",
-            "summary": "A developer working with extensive CMIS_core and h5 code trees highlighted the need for a global Find (Ctrl-F) feature to search files and content efficiently, avoiding the cumbersome process of downloading entire directories. For SSB aspirants, this emphasizes the importance of effective tool utilization, resource management, and problem-solving skills in technical operations.",
-            "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-            "category": "Sci & Tech",
-            "date": "2026-12-26T01:53:14Z"
-        },
-        {
-            "title": "Finland reports new suspected Russian plane violation",
-            "summary": "The provided article text is incomplete and appears to be a website loading error message rather than a news report. Therefore, no substantive current affairs or defense-related information is available to summarize for SSB aspirants at this moment.",
-            "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/finland-reports-new-suspected-russian-plane-violation",
-            "category": "National",
-            "date": "2026-12-26T00:19:24Z"
-        },
-        {
-            "title": "Russia-Ukraine Christmas truce ends after 48 hours",
-            "summary": "A 48-hour Christmas truce between Russia and Ukraine concluded at 2101 GMT on Friday, preceding two additional ceasefire periods agreed upon by Moscow and Kyiv for the upcoming fortnight. Despite diplomatic windows, the brief pause highlights the persistent challenges in achieving lasting peace amid ongoing hostilities in the Eastern European conflict zone.",
-            "url": "https://punchng.com/russia-ukraine-christmas-truce-ends-after-48-hours/",
-            "category": "International",
-            "date": "2026-12-25T22:20:23Z"
-        },
-        {
-            "title": "Finland reports new suspected Russian plane violation",
-            "summary": "Finland reported a suspected airspace violation by a Russian aircraft, just hours after identifying debris from a downed object as a Russian explosive-carrying missile. This incident heightens regional tensions in Northern Europe, testing Finnish security readiness and NATO's deterrence posture along its eastern flank.",
-            "url": "https://punchng.com/finland-reports-new-suspected-russian-plane-violation/",
+            "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
+            "summary": "Vice Admiral Sir Martin Connell, the Royal Navy's Second Sea Lord, highlighted a new vessel as a premier 'pure-bred Anti-Submarine Warfare platform.' He emphasized that this advanced warship sets a new, high standard for modern naval warfare, reflecting the UK's commitment to strengthening its maritime defense capabilities and technological edge against underwater threats.",
+            "url": "https://www.bbc.com/news/articles/cm79914yllelo",
             "category": "Defence",
-            "date": "2026-12-25T22:20:23Z"
+            "date": "2026-12-26T16:57:16Z"
         },
         {
-            "title": "Finland reports a suspected Russian plane violation after protest over downed missile",
-            "summary": "Finland has reported a new suspected airspace violation by a Russian aircraft, just hours after revealing that an object downed earlier in the week was likely a Russian explosive-carrying missile. This escalating tension highlights ongoing regional security concerns in Northern Europe, emphasizing the strategic importance of border vigilance and robust air defense systems for SSB aspirants analyzing current geopolitical affairs.",
-            "url": "https://www.yahoo.com/news/world/articles/finland-says-downed-object-highly-184031823.html",
+            "title": "Iraq puts nationwide security forces on highest alert after militia threat",
+            "summary": "Iraq has placed its security and military forces on the highest alert following threats from the Iran-backed militia Kataib Hezbollah, which urged residents near the U.S. embassy in Baghdad to evacuate. This escalation raises serious regional security concerns and highlights ongoing tensions between Iran-backed factions and U.S. diplomatic interests in the Middle East.",
+            "url": "https://www.channelnewsasia.com/world/iraq-nationwide-security-highest-alert-threat-6737711",
             "category": "International",
-            "date": "2026-12-25T21:50:14Z"
+            "date": "2026-12-26T16:40:53Z"
         },
         {
-            "title": "Ted Grossman Dies: Stuntman, Actor In \u2018Jaws,\u2019 Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
-            "summary": "Ted Grossman, a veteran Hollywood stuntman and actor who contributed to iconic blockbusters including Jaws, Indiana Jones, and Return of the Jedi across a prolific decades-long career, has passed away at the age of 95.",
-            "url": "https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/",
+            "title": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
+            "summary": "South Korea has allocated budget funds to develop a detailed blueprint for a nuclear-powered submarine, according to a statement by official Lee Jae Myung on X. While the planning phase is underway, Seoul must still resolve international and technical aspects regarding the procurement of enriched uranium to fuel the strategic naval vessel.",
+            "url": "https://biztoc.com/x/649389821c58affc",
+            "category": "Defence",
+            "date": "2026-12-26T16:38:30Z"
+        },
+        {
+            "title": "Iraq puts nationwide security forces on highest alert after militia threat",
+            "summary": "Iraq has placed its security and military forces on maximum alert following threats from the Iran-backed militia Kataib Hezbollah, which warned citizens near the U.S. Embassy in Baghdad to evacuate. This escalation raises serious regional security concerns in the Middle East, posing potential risks to diplomatic personnel and critical infrastructure.",
+            "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004",
             "category": "International",
-            "date": "2026-12-25T21:33:15Z"
+            "date": "2026-12-26T15:38:10Z"
         },
         {
-            "title": "NFL Playoff Picture, Bracket: AFC & NFC Seeds Amid Week 16 Battles",
-            "summary": "As the NFL regular season enters its final three weeks, playoff races intensify with teams securing their postseason berths. Notably, the Chicago Bears recently punched their ticket following a dominant 21-1 victory, showcasing peak performance as the championship race heads toward a thrilling conclusion.",
-            "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-bracket-afc-nfc-seeds-week-16",
+            "title": "Zelensky warns of massive Russian strike before New Year's as thousands lose heat",
+            "summary": "Following the conclusion of a temporary Christmas ceasefire, Russian forces launched intense missile and drone strikes across Ukraine. Ukrainian President Volodymyr Zelensky confirmed the renewed attacks and cautioned citizens to remain vigilant, warning of potential massive bombardments leading up to the New Year celebrations, highlighting the ongoing volatility of the conflict.",
+            "url": "https://www.yahoo.com/news/world/articles/ukraine-russia-report-violations-christmas-104642149.html",
             "category": "International",
-            "date": "2026-12-25T21:26:19Z"
+            "date": "2026-12-26T15:24:19Z"
         },
         {
-            "title": "Google's new $850 million Uruguay data center sports an all-new cooling system which could help with emission woes going forward",
-            "summary": "Google has inaugurated a new $850 million data center named Los Teros in Uruguay, marking its second major facility in Latin America. This strategic infrastructure investment will enhance regional computing resources, support Google's expanding digital services, and boost technological growth and cloud connectivity across the South American continent.",
-            "url": "https://www.techradar.com/pro/googles-new-usd850-million-uruguay-data-center-sports-an-all-new-cooling-system-which-could-help-with-emission-woes-going-forward",
+            "title": "Finland accuses Russian military plane of violating its airspace days after shooting down suspected cruise missile",
+            "summary": "Finland accused a Russian military plane of violating its airspace, marking the second such security incident within days following the interception of a suspected cruise missile. This escalation heightens regional tensions along NATO's newest eastern border, drawing sharp focus on Finland's airspace vigilance, strategic deterrence readiness, and evolving geopolitical security dynamics in Northern Europe.",
+            "url": "https://www.dailymail.com/news/article-16394795/Finland-Russian-military-plane-violating-airspac.html",
+            "category": "Defence",
+            "date": "2026-12-26T14:42:14Z"
+        },
+        {
+            "title": "Revisiting Kentucky\u2019s Music City Memories",
+            "summary": "The Kentucky football team concluded their 2026 regular season with an 8-4 record under first-year coach Will Stein. This successful campaign has secured the team's first bowl game appearance since 2023, marking a significant turnaround and boosting team morale as they prepare for their upcoming postseason matchup.",
+            "url": "https://sports.yahoo.com/college-football/articles/revisiting-kentucky-music-city-memories-140000510.html",
+            "category": "National",
+            "date": "2026-12-26T14:00:00Z"
+        },
+        {
+            "title": "12 James Bond Car Gadgets From Across Generations Of Film, Ranked From Most To Least Realistic",
+            "summary": "James Bond's iconic Aston Martin DB5 from the movie \"Goldfinger\" featured innovative spy modifications, notably the deployable tire-slasher. This legendary gadget showcased creative automotive engineering in cinema, blending high performance with tactical espionage tools that remain deeply etched in popular culture and espionage history.",
+            "url": "https://www.jalopnik.com/2352727/james-bond-car-gadgets-across-generations-actors-film-most-to-least-realistic/",
             "category": "Sci & Tech",
-            "date": "2026-12-25T21:20:00Z"
+            "date": "2026-12-26T13:45:00Z"
         },
         {
-            "title": "Baylor Players Who Could Be Postseason Difference-Makers",
-            "summary": "Following offensive coordinator Jake Spavital's departure for Arkansas, Baylor head coach Jeff Traylor and the football program face crucial coaching staff adjustments ahead of the upcoming season. Such strategic leadership transitions are vital for team synergy, mirroring the tactical adaptability and crisis management assessed in SSB group planning exercises.",
-            "url": "https://www.si.com/college/baylor/football/baylor-football-players-who-could-be-postseason-difference-makers-bowl-game",
-            "category": "National",
-            "date": "2026-12-25T20:12:58Z"
-        },
-        {
-            "title": "7-Eleven 7NOW App: $10 Off $20+ Orders + Free Pickup (12/25 Only)",
-            "summary": "Collaborative digital platforms empower users to share valuable insights, tips, and additional information, enhancing community-driven content. For SSB aspirants, this highlights the significance of collaborative learning and peer-to-peer knowledge sharing in problem-solving and strategic planning, essential traits for effective leadership and team dynamics during group tasks.",
-            "url": "https://slickdeals.net/f/20586444-7-eleven-7now-app-10-off-20-12-25-26-only-with-code-merry",
-            "category": "Sci & Tech",
-            "date": "2026-12-25T20:05:02Z"
-        },
-        {
-            "title": "LEGO Disney & Pixar WALL-E & EVE Building Set 43279 for $56 + free shipping",
-            "summary": "Amazon has announced limited-time Lightning Deals featuring discounts of up to 90% across various categories, including clothing, children's toys, and small appliances. Most of these promotional offers are scheduled to conclude by the end of the day, offering significant savings for online shoppers.",
-            "url": "https://www.dealnews.com/LEGO-Disney-Pixar-WALL-E-EVE-Building-Set-43279-for-56-free-shipping/22538073.html",
-            "category": "National",
-            "date": "2026-12-25T19:35:29Z"
-        },
-        {
-            "title": "It\u2019s official, Bharat Forge-led consortium confirms it has won Rs 15k cr AMCA project, will form new company",
-            "summary": "The Aeronautical Development Agency (ADA) has selected a Bharat Forge-led consortium, including BEML and Data Patterns, as the L1 bidder to manufacture the futuristic prototype of the Advanced Medium Combat Aircraft (AMCA). This significant development marks a major milestone in India's indigenous stealth fighter jet program, boosting private-public partnership in cutting-edge defence manufacturing and aerospace capabilities.",
-            "url": "https://timesofindia.indiatimes.com/defence/news/its-official-bharat-forge-led-consortium-confirms-it-has-won-rs-15k-cr-amca-project-will-form-new-co/articleshow/137046888.cms",
-            "category": "Defence",
-            "date": "2026-12-25T17:39:12Z"
-        },
-        {
-            "title": "Warren Millers Winter People 1972 1080p WEB H264-13",
-            "summary": "Join renowned filmmaker Warren Miller for one of his most classic ski films to date. The feature showcases an exceptional cast of talented skiers, including Scott Brooksbank, Phil Davis, Lane Monroe, and others, capturing thrilling descents and inspiring winter sports adventures for outdoor enthusiasts and adventure sports fans alike.",
-            "url": "https://post.rlsbb.cc/warren-millers-winter-people-1972-1080p-web-h264-13/",
-            "category": "National",
-            "date": "2026-12-25T17:31:51Z"
-        },
-        {
-            "title": "DRDO conducts successful deep dive trials of underwater autopilot vehicle HEAUV in Arabian Sea",
-            "summary": "DRDO has developed the HEAUV (Heavyweight Autonomous Underwater Vehicle) to significantly enhance India's underwater surveillance and long-range maritime warfare capabilities. This advanced autopilot drone will boost the Indian Navy's anti-submarine warfare and seabed mapping operations, playing a crucial role in securing maritime frontiers and countering regional security challenges in the Indo-Pacific.",
-            "url": "https://timesofindia.indiatimes.com/defence/news/drdo-conducts-successful-deep-dive-trials-of-underwater-autopilot-vehicle-heauv-in-arabian-sea/articleshow/137042981.cms",
-            "category": "Defence",
-            "date": "2026-12-25T15:07:14Z"
-        },
-        {
-            "title": "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicles",
-            "summary": "DRDO successfully conducted deep-dive trials of the High Endurance Autonomous Underwater Vehicle (HEAUV). This milestone boosts India's indigenous naval capabilities, enhancing underwater surveillance, anti-submarine warfare, and reconnaissance operations. Such technological advancements reflect self-reliance in defense production, a crucial topic for SSB aspirants focusing on national security and military modernization.",
-            "url": "https://www.thehindubusinessline.com/economy/logistics/drdo-conducts-successful-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicles/article71856011.ece",
-            "category": "Defence",
-            "date": "2026-12-25T14:27:45Z"
-        },
-        {
-            "title": "Two ECL officials suspended over Chinakuri blast; rescue at crucial stage",
-            "summary": "Eastern Coalfields Limited (ECL) has suspended two officials following a tragic explosion at the Chinakuri mine. Rescue teams are currently undertaking crucial dewatering operations to access the flooded sections of the mine. With the death toll reaching 36 bodies recovered so far, the incident highlights critical safety and operational management challenges in industrial mining sectors.",
-            "url": "https://www.business-standard.com/india-news/two-ecl-officials-suspended-over-chinakuri-blast-rescue-at-crucial-stage-126122500669_1.html",
-            "category": "National",
-            "date": "2026-12-25T14:15:47Z"
-        },
-        {
-            "title": "Christmas Hili Dialogue starring Szaron",
-            "summary": "The provided text appears to be a personal journal entry or blog post mentioning Christmas Day and a personal celebration called 'Coynezaa,' rather than a formal news article. Due to the lack of substantial current affairs or public interest content, no major national or international events are reported in this excerpt.",
-            "url": "https://whyevolutionistrue.com/2026/12/25/christmas-hili-dialogue-starring-szaron/",
-            "category": "National",
-            "date": "2026-12-25T12:45:58Z"
-        },
-        {
-            "title": "Japonia va aloca peste 10 miliarde de dolari \u00een urm\u0103torii cinci ani pentru a p\u0103stra trupele americane pe teritoriul s\u0103u. Este o majorare de 50% a contribu\u021biei, \u00eentr-un moment \u00een care guvernul japonez a decis \u0219i accelerarea programului de \u00eenarmare, pe fondul tensiunilor regionale.",
-            "summary": "Japan's government has announced a record-breaking financial contribution of $10.25 billion for the fiscal period 2027\u20132031, marking its largest commitment of this kind to date. This significant funding highlights Tokyo's expanding strategic commitments and regional security role, an important geopolitical development relevant for defense and international relations analysts.",
-            "url": "https://www.biziday.ro/380249-2/",
+            "title": "Tensiuni \u00een Caraibe. O nav\u0103 de r\u0103zboi american\u0103, cu numeroase elicoptere de lupt\u0103 la bord, a fost observat\u0103 de Cr\u0103ciun \u00een apropierea Cubei, aliment\u00e2nd specula\u021biile privind o posibil\u0103 interven\u021bie militar\u0103 a SUA pentru r\u0103sturnarea guvernului comunist cubanez. Armata american\u0103 sus\u021bine c\u0103 doar efectueaz\u0103 exerci\u021bii militare.",
+            "summary": "The US Navy expeditionary sea base USS Hershel 'Woody' Williams was recently spotted just 12 kilometers off the coast of northern Cuba, captured on video by cruise ship passengers. This rare sighting near Cuban waters highlights strategic US naval movements in the region, drawing significant attention to Caribbean geopolitical developments and maritime security dynamics.",
+            "url": "https://www.biziday.ro/380293-2/",
             "category": "International",
-            "date": "2026-12-25T11:49:57Z"
+            "date": "2026-12-26T13:30:19Z"
+        },
+        {
+            "title": "Where's The Value In American Nuclear Energy?",
+            "summary": "Venture funding for microreactor development companies has skyrocketed, pushing valuations to multi-billion dollar figures. This rapid financial growth highlights the surging global interest in advanced, scalable nuclear energy solutions. For SSB aspirants, this trend underscores the strategic shift towards innovative power technologies, critical for future national infrastructure, energy security, and technological self-reliance.",
+            "url": "https://www.zerohedge.com/energy/wheres-value-american-nuclear-energy",
+            "category": "Sci & Tech",
+            "date": "2026-12-26T13:30:00Z"
+        },
+        {
+            "title": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach",
+            "summary": "Russian missile strikes on Kyiv resulted in one fatality and multiple injuries following the conclusion of a Christmas ceasefire. Simultaneously, Finland reported an airspace violation by a Russian military aircraft. For SSB aspirants, this highlights the ongoing volatility of the Russia-Ukraine conflict, regional security challenges in Europe, and the critical importance of continuous intelligence, surveillance, and air defense readiness.",
+            "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971",
+            "category": "International",
+            "date": "2026-12-26T13:22:13Z"
+        },
+        {
+            "title": "Iraq Militia Warns Residents Near U.S. Embassy To Move Away, Security Tightened In Baghdad",
+            "summary": "Iraqi militia Kataib Hezbollah has warned civilians near the U.S. embassy in Baghdad to evacuate and threatened Washington's business partners, heightening regional security concerns. This escalation in Middle Eastern tensions highlights critical geopolitical dynamics and security threats relevant to ongoing strategic assessments and international relations.",
+            "url": "https://www.huffpost.com/entry/iraq-militia-us-embassy-baghdad_n_6b2fbd56e4b08783e2775c04",
+            "category": "International",
+            "date": "2026-12-26T13:17:49Z"
+        },
+        {
+            "title": "INFP precizeaz\u0103 c\u0103 cele 11 seisme de suprafa\u021b\u0103, produse vineri \u0219i s\u00e2mb\u0103t\u0103 \u00een zona R\u00e2mnicu S\u0103rat \u2013 Foc\u0219ani, nu sunt neobi\u0219nuite \u0219i nici nu \u00eenseamn\u0103 c\u0103 prevestesc un cutremur major, de intensitate mare.",
+            "summary": "Following a recent series of earthquakes in the R\u00e2mnicu S\u0103rat-Foc\u0219ani region, Romania's National Institute for Earth Physics (INFP) has urged the public to remain calm. Authorities clarified that these seismic activities are considered normal tectonic adjustments for the region and do not indicate an imminent major disaster, advising citizens to rely only on official updates.",
+            "url": "https://www.biziday.ro/380286-2/",
+            "category": "Sci & Tech",
+            "date": "2026-12-26T13:07:03Z"
+        },
+        {
+            "title": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved",
+            "summary": "South Korea has initiated preparations to construct its first nuclear-powered submarine, as announced by President Lee Jae Myung. However, securing reliable supplies of enriched uranium remains a critical challenge for the strategic defense project, requiring diplomatic coordination and technological advancements to bolster the nation's naval capabilities against evolving regional security threats.",
+            "url": "https://abcnews.com/US/wireStory/south-korean-president-nuclear-submarine-plan-advancing-us-139184446",
+            "category": "Defence",
+            "date": "2026-12-26T12:21:53Z"
+        },
+        {
+            "title": "Chinakuri mine rescue: Families confront police over delays in dewatering",
+            "summary": "Tense protests erupted outside the Chinakuri No. 3 mine as families of missing workers clashed with police over delayed rescue operations. Relatives demanded immediate action and transparency from authorities, highlighting safety concerns and crisis management lapses. For SSB aspirants, this incident underscores the critical importance of swift administrative response, leadership under pressure, and effective crowd control in disaster management scenarios.",
+            "url": "https://www.business-standard.com/india-news/chinakuri-mine-rescue-families-confront-police-over-delays-in-dewatering-126122600460_1.html",
+            "category": "National",
+            "date": "2026-12-26T11:25:28Z"
+        },
+        {
+            "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
+            "summary": "Russia launched missile and drone strikes on Ukraine's capital, Kyiv, resulting in one death and 13 injuries. The attacks occurred shortly after the conclusion of a brief 48-hour Christmas ceasefire. This escalation highlights the ongoing volatility of the conflict, serving as a critical reminder for SSB aspirants analyzing current geopolitical security dynamics and modern warfare tactics.",
+            "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256",
+            "category": "International",
+            "date": "2026-12-26T10:56:53Z"
         }
     ]
 }
