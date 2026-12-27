@@ -1,187 +1,159 @@
 {
-    "last_updated": "2026-12-26T17:13:48.632266+00:00",
+    "last_updated": "2026-12-27T03:52:01.623752+00:00",
     "articles": [
         {
+            "title": "20 Adorable Photos of Humphrey Bogart Posing With His Beloved Pet Dogs",
+            "summary": "While Humphrey Bogart was globally celebrated for his iconic on-screen persona as a cynical, hard-boiled tough guy, his personal life revealed a deeply affectionate side. He was a lifelong, devoted dog lover who rarely lived without a canine companion, reflecting a compassionate nature that sharply contrasted with his rugged cinematic characters.",
+            "url": "https://www.vintag.es/2026/12/humphrey-bogart-with-dogs.html",
+            "category": "National",
+            "date": "2026-12-26T03:23:55Z"
+        },
+        {
+            "title": "Bengal coal mine blast: Rescue ops enter 13th day; dewatering underway",
+            "summary": "Rescue operations are underway at the Chinakuri No. 3 mine as anxious families await news of trapped workers. Specialized teams have been deployed to expedite the search and ensure safety protocols are met. Such incidents highlight the critical need for stringent industrial safety measures and rapid disaster response mechanisms, key aspects for aspirants to understand regarding national disaster management.",
+            "url": "https://www.business-standard.com/india-news/bengal-coal-mine-blast-rescue-ops-enter-13th-day-dewatering-underway-126122600061_1.html",
+            "category": "National",
+            "date": "2026-12-26T03:11:37Z"
+        },
+        {
+            "title": "Show HN: LabWired is an open HW simulator. Design electronics in the browser",
+            "summary": "A cutting-edge technological development enables developers to run unmodified ARM, RISC-V, and Xtensa firmware against modeled silicon, circuits, and boards directly within browsers, terminals, or via AI agents. This innovation significantly streamlines hardware-software co-design, debugging, and continuous integration processes, marking a major leap forward in embedded systems development.",
+            "url": "https://github.com/w1ne/labwired-core",
+            "category": "Sci & Tech",
+            "date": "2026-12-26T03:06:47Z"
+        },
+        {
+            "title": "Russia-Ukraine Christmas ceasefire ends as Kyiv hit by missiles, says mayor",
+            "summary": "Fighting resumed between Russia and Ukraine shortly after a 48-hour holiday ceasefire expired, with both Moscow and Kyiv trading accusations of truce violations. The US military confirmed the breakdown in the pause. For SSB aspirants, this highlights the fragility of diplomatic agreements in active conflict zones and the constant unpredictability of modern geopolitical warfare.",
+            "url": "https://www.business-standard.com/world-news/russia-ukraine-christmas-ceasefire-ends-as-kyiv-hit-by-missiles-says-mayor-126122600056_1.html",
+            "category": "International",
+            "date": "2026-12-26T02:39:26Z"
+        },
+        {
+            "title": "In-browser STM32 bare metal Arduino-like IDE",
+            "summary": "A developer working with extensive CMIS_core and h5 code trees highlighted the need for a global Find (Ctrl-F) feature to search files and content efficiently, avoiding the cumbersome process of downloading entire directories. For SSB aspirants, this emphasizes the importance of effective tool utilization, resource management, and problem-solving skills in technical operations.",
+            "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+            "category": "Sci & Tech",
+            "date": "2026-12-26T01:53:14Z"
+        },
+        {
+            "title": "Finland reports new suspected Russian plane violation",
+            "summary": "The provided article text is incomplete and appears to be a website loading error message rather than a news report. Therefore, no substantive current affairs or defense-related information is available to summarize for SSB aspirants at this moment.",
+            "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/finland-reports-new-suspected-russian-plane-violation",
+            "category": "National",
+            "date": "2026-12-26T00:19:24Z"
+        },
+        {
+            "title": "Russia-Ukraine Christmas truce ends after 48 hours",
+            "summary": "A 48-hour Christmas truce between Russia and Ukraine concluded at 2101 GMT on Friday, preceding two additional ceasefire periods agreed upon by Moscow and Kyiv for the upcoming fortnight. Despite diplomatic windows, the brief pause highlights the persistent challenges in achieving lasting peace amid ongoing hostilities in the Eastern European conflict zone.",
+            "url": "https://punchng.com/russia-ukraine-christmas-truce-ends-after-48-hours/",
+            "category": "International",
+            "date": "2026-12-25T22:20:23Z"
+        },
+        {
+            "title": "Finland reports new suspected Russian plane violation",
+            "summary": "Finland reported a suspected airspace violation by a Russian aircraft, just hours after identifying debris from a downed object as a Russian explosive-carrying missile. This incident heightens regional tensions in Northern Europe, testing Finnish security readiness and NATO's deterrence posture along its eastern flank.",
+            "url": "https://punchng.com/finland-reports-new-suspected-russian-plane-violation/",
+            "category": "Defence",
+            "date": "2026-12-25T22:20:23Z"
+        },
+        {
+            "title": "Finland reports a suspected Russian plane violation after protest over downed missile",
+            "summary": "Finland has reported a new suspected airspace violation by a Russian aircraft, just hours after revealing that an object downed earlier in the week was likely a Russian explosive-carrying missile. This escalating tension highlights ongoing regional security concerns in Northern Europe, emphasizing the strategic importance of border vigilance and robust air defense systems for SSB aspirants analyzing current geopolitical affairs.",
+            "url": "https://www.yahoo.com/news/world/articles/finland-says-downed-object-highly-184031823.html",
+            "category": "International",
+            "date": "2026-12-25T21:50:14Z"
+        },
+        {
+            "title": "Ted Grossman Dies: Stuntman, Actor In \u2018Jaws,\u2019 Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
+            "summary": "Ted Grossman, a veteran Hollywood stuntman and actor who contributed to iconic blockbusters including Jaws, Indiana Jones, and Return of the Jedi across a prolific decades-long career, has passed away at the age of 95.",
+            "url": "https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/",
+            "category": "International",
+            "date": "2026-12-25T21:33:15Z"
+        },
+        {
+            "title": "NFL Playoff Picture, Bracket: AFC & NFC Seeds Amid Week 16 Battles",
+            "summary": "As the NFL regular season enters its final three weeks, playoff races intensify with teams securing their postseason berths. Notably, the Chicago Bears recently punched their ticket following a dominant 21-1 victory, showcasing peak performance as the championship race heads toward a thrilling conclusion.",
+            "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-bracket-afc-nfc-seeds-week-16",
+            "category": "International",
+            "date": "2026-12-25T21:26:19Z"
+        },
+        {
+            "title": "Google's new $850 million Uruguay data center sports an all-new cooling system which could help with emission woes going forward",
+            "summary": "Google has inaugurated a new $850 million data center named Los Teros in Uruguay, marking its second major facility in Latin America. This strategic infrastructure investment will enhance regional computing resources, support Google's expanding digital services, and boost technological growth and cloud connectivity across the South American continent.",
+            "url": "https://www.techradar.com/pro/googles-new-usd850-million-uruguay-data-center-sports-an-all-new-cooling-system-which-could-help-with-emission-woes-going-forward",
+            "category": "Sci & Tech",
+            "date": "2026-12-25T21:20:00Z"
+        },
+        {
+            "title": "Baylor Players Who Could Be Postseason Difference-Makers",
+            "summary": "Following offensive coordinator Jake Spavital's departure for Arkansas, Baylor head coach Jeff Traylor and the football program face crucial coaching staff adjustments ahead of the upcoming season. Such strategic leadership transitions are vital for team synergy, mirroring the tactical adaptability and crisis management assessed in SSB group planning exercises.",
+            "url": "https://www.si.com/college/baylor/football/baylor-football-players-who-could-be-postseason-difference-makers-bowl-game",
+            "category": "National",
+            "date": "2026-12-25T20:12:58Z"
+        },
+        {
+            "title": "7-Eleven 7NOW App: $10 Off $20+ Orders + Free Pickup (12/25 Only)",
+            "summary": "Collaborative digital platforms empower users to share valuable insights, tips, and additional information, enhancing community-driven content. For SSB aspirants, this highlights the significance of collaborative learning and peer-to-peer knowledge sharing in problem-solving and strategic planning, essential traits for effective leadership and team dynamics during group tasks.",
+            "url": "https://slickdeals.net/f/20586444-7-eleven-7now-app-10-off-20-12-25-26-only-with-code-merry",
+            "category": "Sci & Tech",
+            "date": "2026-12-25T20:05:02Z"
+        },
+        {
+            "title": "LEGO Disney & Pixar WALL-E & EVE Building Set 43279 for $56 + free shipping",
+            "summary": "Amazon has announced limited-time Lightning Deals featuring discounts of up to 90% across various categories, including clothing, children's toys, and small appliances. Most of these promotional offers are scheduled to conclude by the end of the day, offering significant savings for online shoppers.",
+            "url": "https://www.dealnews.com/LEGO-Disney-Pixar-WALL-E-EVE-Building-Set-43279-for-56-free-shipping/22538073.html",
+            "category": "National",
+            "date": "2026-12-25T19:35:29Z"
+        },
+        {
+            "title": "It\u2019s official, Bharat Forge-led consortium confirms it has won Rs 15k cr AMCA project, will form new company",
+            "summary": "The Aeronautical Development Agency (ADA) has selected a Bharat Forge-led consortium, including BEML and Data Patterns, as the L1 bidder to manufacture the futuristic prototype of the Advanced Medium Combat Aircraft (AMCA). This significant development marks a major milestone in India's indigenous stealth fighter jet program, boosting private-public partnership in cutting-edge defence manufacturing and aerospace capabilities.",
+            "url": "https://timesofindia.indiatimes.com/defence/news/its-official-bharat-forge-led-consortium-confirms-it-has-won-rs-15k-cr-amca-project-will-form-new-co/articleshow/137046888.cms",
+            "category": "Defence",
+            "date": "2026-12-25T17:39:12Z"
+        },
+        {
+            "title": "Warren Millers Winter People 1972 1080p WEB H264-13",
+            "summary": "Join renowned filmmaker Warren Miller for one of his most classic ski films to date. The feature showcases an exceptional cast of talented skiers, including Scott Brooksbank, Phil Davis, Lane Monroe, and others, capturing thrilling descents and inspiring winter sports adventures for outdoor enthusiasts and adventure sports fans alike.",
+            "url": "https://post.rlsbb.cc/warren-millers-winter-people-1972-1080p-web-h264-13/",
+            "category": "National",
+            "date": "2026-12-25T17:31:51Z"
+        },
+        {
             "title": "DRDO conducts successful deep dive trials of underwater autopilot vehicle HEAUV in Arabian Sea",
-            "summary": "DRDO has developed the HEAUV (Heavyweight Autonomous Underwater Vehicle) to significantly enhance India's underwater surveillance capabilities for long maritime patrols. This indigenous autonomous system will boost the Indian Navy's anti-submarine warfare and seabed mapping operations, playing a crucial role in safeguarding national maritime security interests in the Indian Ocean Region.",
+            "summary": "DRDO has developed the HEAUV (Heavyweight Autonomous Underwater Vehicle) to significantly enhance India's underwater surveillance and long-range maritime warfare capabilities. This advanced autopilot drone will boost the Indian Navy's anti-submarine warfare and seabed mapping operations, playing a crucial role in securing maritime frontiers and countering regional security challenges in the Indo-Pacific.",
             "url": "https://timesofindia.indiatimes.com/defence/news/drdo-conducts-successful-deep-dive-trials-of-underwater-autopilot-vehicle-heauv-in-arabian-sea/articleshow/137042981.cms",
             "category": "Defence",
             "date": "2026-12-25T15:07:14Z"
         },
         {
             "title": "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicles",
-            "summary": "DRDO successfully conducted deep-dive trials of the High Endurance Autonomous Underwater Vehicle (HEAUV). This milestone significantly enhances India's indigenous underwater surveillance, anti-submarine warfare, and deep-sea reconnaissance capabilities, marking a crucial leap in autonomous naval defense technologies and strengthening the nation's maritime security posture.",
+            "summary": "DRDO successfully conducted deep-dive trials of the High Endurance Autonomous Underwater Vehicle (HEAUV). This milestone boosts India's indigenous naval capabilities, enhancing underwater surveillance, anti-submarine warfare, and reconnaissance operations. Such technological advancements reflect self-reliance in defense production, a crucial topic for SSB aspirants focusing on national security and military modernization.",
             "url": "https://www.thehindubusinessline.com/economy/logistics/drdo-conducts-successful-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicles/article71856011.ece",
             "category": "Defence",
             "date": "2026-12-25T14:27:45Z"
         },
         {
-            "title": "Vodka, MiGs & models: A Screencaps reader recounts a Russian defense trade show that reads like a novel",
-            "summary": "This excerpt introduces 'Screencaps,' a daily digital column blending sports, pop culture, and reader correspondence. While not a conventional news piece, it emphasizes community engagement and diverse cultural commentary. For SSB aspirants, maintaining awareness of such media trends and public discourse is useful for developing well-rounded perspectives on contemporary societal interests during interviews and group discussions.",
-            "url": "https://www.foxnews.com/outkick-sports/vodka-migs-models-screencaps-reader-recounts-russian-defense-trade-show-reads-like-novel",
-            "category": "National",
-            "date": "2026-12-25T14:20:29Z"
-        },
-        {
             "title": "Two ECL officials suspended over Chinakuri blast; rescue at crucial stage",
-            "summary": "Eastern Coalfields Limited (ECL) has suspended two officials following a tragic explosion at the Chinakuri mine. Meanwhile, rescue teams are launching crucial dewatering operations to access the flooded sections of the underground mine, where 36 bodies have been recovered so far. The incident highlights critical safety and disaster management protocols, key areas of interest for SSB aspirants.",
+            "summary": "Eastern Coalfields Limited (ECL) has suspended two officials following a tragic explosion at the Chinakuri mine. Rescue teams are currently undertaking crucial dewatering operations to access the flooded sections of the mine. With the death toll reaching 36 bodies recovered so far, the incident highlights critical safety and operational management challenges in industrial mining sectors.",
             "url": "https://www.business-standard.com/india-news/two-ecl-officials-suspended-over-chinakuri-blast-rescue-at-crucial-stage-126122500669_1.html",
             "category": "National",
             "date": "2026-12-25T14:15:47Z"
         },
         {
-            "title": "Mets Morning News: Hey, Santa Claus",
-            "summary": "Brent Suter praised New York Mets president David Stearns as exceptionally intelligent. Meanwhile, baseball fans have been actively discussing their favorite video games in online forums, reflecting the enduring cultural impact and popularity of the sport beyond the physical field.",
-            "url": "https://www.amazinavenue.com/new-york-mets-news/103941/mets-news-christmas-lindor-holidays-stearns-new-york",
-            "category": "International",
-            "date": "2026-12-25T14:15:00Z"
-        },
-        {
-            "title": "DRDO asks Bharat Forge-led consortium to form SPV for \u20b915,000 cr AMCA prototype deal",
-            "summary": "DRDO has directed the Bharat Forge-led consortium to establish a Special Purpose Vehicle (SPV) with its public-cum-private partners. This strategic move aims to streamline production, enhance synergy, and accelerate the indigenous manufacturing of advanced defence systems, boosting India's self-reliance in critical military hardware and strengthening overall operational preparedness.",
-            "url": "https://www.thehindubusinessline.com/economy/logistics/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15000-cr-amca-prototype-deal/article71856587.ece",
-            "category": "Defence",
-            "date": "2026-12-25T13:44:48Z"
-        },
-        {
-            "title": "Russian attack kills two, threatening fragile truce with Ukraine",
-            "summary": "Russian attacks on Ukraine resulted in two deaths and six injuries on Christmas Eve, with both nations trading accusations of violating a US-brokered two-day holiday ceasefire. Despite diplomatic efforts, the ongoing conflict shows no signs of abating during the festive period, highlighting the persistent volatility and deep-seated hostilities in the Eastern European theater.",
-            "url": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200",
-            "category": "International",
-            "date": "2026-12-25T13:06:13Z"
-        },
-        {
-            "title": "The Christmas Truce of 1914: Here\u2019s what really happened",
-            "summary": "World War I introduced unprecedented brutality and misery through trench warfare, profoundly altering global military strategies. For SSB aspirants, understanding this historical conflict offers vital insights into the evolution of modern warfare, psychological resilience under extreme duress, and the catastrophic human cost of large-scale global engagements.",
-            "url": "https://www.ewtnnews.com/world/us/the-christmas-truce-of-1914-here-s-what-really-happened",
-            "category": "International",
-            "date": "2026-12-25T13:00:00Z"
-        },
-        {
-            "title": "Skyroot begins work on \u20b9400 crore rocket campus in Tirupati",
-            "summary": "Skyroot Aerospace has commenced construction of its sprawling 300-acre Xpanse Campus at Space City in Tirupati, strategically located near the Satish Dhawan Space Centre in Sriharikota. This state-of-the-art facility marks a significant milestone for India's private space sector, aiming to boost aerospace manufacturing, research, and development capabilities as the country rapidly expands its commercial space footprint.",
-            "url": "https://www.thehindubusinessline.com/info-tech/skyroot-begins-work-on-400-crore-rocket-campus-in-tirupati/article71856407.ece",
-            "category": "Sci & Tech",
-            "date": "2026-12-25T12:54:09Z"
-        },
-        {
             "title": "Christmas Hili Dialogue starring Szaron",
-            "summary": "This snippet mentions Christmas Day on December 25, 2026, and the start of a personal celebration called Coynezaa running until December 30. The text appears to be from a personal journal or blog post and lacks substantial public news value for SSB aspirants.",
+            "summary": "The provided text appears to be a personal journal entry or blog post mentioning Christmas Day and a personal celebration called 'Coynezaa,' rather than a formal news article. Due to the lack of substantial current affairs or public interest content, no major national or international events are reported in this excerpt.",
             "url": "https://whyevolutionistrue.com/2026/12/25/christmas-hili-dialogue-starring-szaron/",
             "category": "National",
             "date": "2026-12-25T12:45:58Z"
         },
         {
-            "title": "COAS General Dhiraj Seth visits Centre of Excellence for Administrative and Financial Training in Morocco",
-            "summary": "Chief of Army Staff General Dhiraj Seth visited the Centre of Excellence for Administrative and Financial Training in Marrakech, Morocco, receiving briefings on professional military training. This high-level visit underscores India's ongoing efforts to strengthen bilateral defence cooperation, enhance strategic ties, and foster military diplomacy with North African nations.",
-            "url": "https://m.economictimes.com/news/defence/coas-general-dhiraj-seth-visits-centre-of-excellence-for-administrative-and-financial-training-in-morocco/articleshow/137040669.cms",
-            "category": "Defence",
-            "date": "2026-12-25T12:20:45Z"
-        },
-        {
-            "title": "New York Yankees' Competitive Advantage Was Already Long Gone",
-            "summary": "New York Yankees owner Hal Steinbrenner has emerged as a strong proponent for implementing an MLB salary cap. This is a notable shift given the franchise's historical reputation as one of baseball's highest-spending teams, highlighting ongoing debates regarding financial equity and competitive balance within Major League Baseball.",
-            "url": "https://roundtable.io/sports/mlb/yankees/news/new-york-yankees-competitive-advantage-was-already-long-gone",
-            "category": "National",
-            "date": "2026-12-25T12:00:42Z"
-        },
-        {
             "title": "Japonia va aloca peste 10 miliarde de dolari \u00een urm\u0103torii cinci ani pentru a p\u0103stra trupele americane pe teritoriul s\u0103u. Este o majorare de 50% a contribu\u021biei, \u00eentr-un moment \u00een care guvernul japonez a decis \u0219i accelerarea programului de \u00eenarmare, pe fondul tensiunilor regionale.",
-            "summary": "Japan's government has announced a record-breaking financial contribution of $10.25 billion for the fiscal period 2027\u20132031, marking its largest commitment of this kind to date. This significant funding underscores Tokyo's commitment to bolstering regional stability and strategic partnerships, a critical development for defence and international relations aspirants to note.",
+            "summary": "Japan's government has announced a record-breaking financial contribution of $10.25 billion for the fiscal period 2027\u20132031, marking its largest commitment of this kind to date. This significant funding highlights Tokyo's expanding strategic commitments and regional security role, an important geopolitical development relevant for defense and international relations analysts.",
             "url": "https://www.biziday.ro/380249-2/",
             "category": "International",
             "date": "2026-12-25T11:49:57Z"
-        },
-        {
-            "title": "DRDO's indigenous underwater vehicle completes deep-dive trials in Arabian Sea",
-            "summary": "DRDO successfully completed deep-dive trials of its indigenous High Endurance Autonomous Underwater Vehicle (HEAUV) in the Arabian Sea. This milestone significantly boosts the Indian Navy's underwater surveillance, anti-submarine warfare, and covert intelligence capabilities. Operating autonomously for extended periods, the HEAUV marks a major leap forward in India's defense self-reliance (Atmanirbhar Bharat) within critical underwater warfare domains.",
-            "url": "https://timesofindia.indiatimes.com/defence/news/drdos-indigenous-underwater-vehicle-completes-deep-dive-trials-in-arabian-sea/articleshow/137035829.cms",
-            "category": "Defence",
-            "date": "2026-12-25T08:14:52Z"
-        },
-        {
-            "title": "Flying to Srinagar? You can't as all flights cancelled",
-            "summary": "Fresh and heavy snowfall in Srinagar led to the complete cancellation of all incoming and outgoing flights at the Srinagar International Airport on Friday. The severe weather disrupted normal life across the Kashmir Valley, prompting the Indian Air Force to step in and assist with rescue, relief, and operational support amid the challenging winter conditions.",
-            "url": "https://m.economictimes.com/news/india/flying-to-srinagar-you-cant-as-all-flights-cancelled-due-to-fresh-snowfall/articleshow/137034700.cms",
-            "category": "National",
-            "date": "2026-12-25T06:59:16Z"
-        },
-        {
-            "title": "Bangladesh's J-10 jet deal with China puts India's eastern flank in focus: How prepared is the IAF?",
-            "summary": "Bangladesh has signed an agreement with China to procure advanced J-10CE fighter jets, significantly bolstering its air combat capabilities and military modernization efforts. This strategic defense deal highlights deepening defense ties between Dhaka and Beijing, a development with crucial geopolitical implications for India's immediate neighborhood and regional security dynamics, making it vital for SSB aspirants to note.",
-            "url": "https://timesofindia.indiatimes.com/defence/news/bangladeshs-j-10-jet-deal-with-china-puts-indias-eastern-flank-in-focus-how-prepared-is-the-iaf/articleshow/137034489.cms",
-            "category": "International",
-            "date": "2026-12-25T06:49:02Z"
-        },
-        {
-            "title": "India needs Rs 2.5 lakh crore annual investment in renewables from 2027 to meet 500-GW target",
-            "summary": "India's renewable energy sector is transitioning by 2027 from merely adding capacity to delivering reliable, round-the-clock clean power. This strategic shift necessitates massive investments in advanced storage technologies like battery systems and pumped storage, robust grid modernization, and innovative market designs to ensure grid stability and energy security amidst rising industrial demand.",
-            "url": "https://m.economictimes.com/industry/renewables/india-needs-rs-2-5-lakh-crore-annual-investment-in-renewables-from-2027-to-meet-500-gw-target/articleshow/137034083.cms",
-            "category": "Sci & Tech",
-            "date": "2026-12-25T06:41:22Z"
-        },
-        {
-            "title": "All flights at Srinagar airport cancelled due to fresh snowfall",
-            "summary": "All flights to and from Srinagar International Airport were cancelled following fresh snowfall across Kashmir. The disruption was compounded by the Indian Air Force issuing weather warnings, highlighting how harsh winter conditions in the valley severely impact critical transportation networks and aerial logistics in the region.",
-            "url": "https://www.thehindubusinessline.com/economy/logistics/all-flights-at-srinagar-airport-cancelled-due-to-fresh-snowfall/article71855741.ece",
-            "category": "National",
-            "date": "2026-12-25T06:38:21Z"
-        },
-        {
-            "title": "Band, baaja and big budgets: India's 2026 weddings dance past gold volatility and global woes",
-            "summary": "In 2026, wedding trends showcased a striking contrast between intimate, private ceremonies and massive, viral celebrations. Despite global economic and geopolitical uncertainties, couples continued to reinvent matrimonial traditions, reflecting evolving societal values, digital influence, and changing cultural dynamics in modern celebrations.",
-            "url": "https://m.economictimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/band-baaja-and-big-budgets-indias-2026-weddings-dance-past-gold-volatility-and-global-woes/articleshow/137034007.cms",
-            "category": "National",
-            "date": "2026-12-25T06:16:46Z"
-        },
-        {
-            "title": "Skyroot Aerospace\u2019s manufacturing facility takes root",
-            "summary": "Private space tech firm Skyroot Aerospace is establishing a major rocket manufacturing facility near Tirupati, close to the Satish Dhawan Space Centre in Sriharikota. This strategic location will streamline operations for their upcoming orbital launches, marking a significant milestone in India's growing private space sector and boosting indigenous technological capabilities.",
-            "url": "https://www.thehindubusinessline.com/info-tech/skyroot-aerospaces-manufacturing-facility-takes-root/article71855722.ece",
-            "category": "Sci & Tech",
-            "date": "2026-12-25T06:03:29Z"
-        },
-        {
-            "title": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
-            "summary": "India's renewable energy sector is transitioning by 2027 from merely adding capacity to ensuring round-the-clock, reliable, and affordable clean electricity. This strategic shift demands massive investments in grid modernization, energy storage solutions, and advanced transmission infrastructure, crucial for sustaining the nation's long-term economic growth and fulfilling its international climate commitments.",
-            "url": "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html",
-            "category": "Sci & Tech",
-            "date": "2026-12-25T06:00:59Z"
-        },
-        {
-            "title": "Bengal mine blast: Families receive remains of 34 workers after DNA tests",
-            "summary": "Authorities have confirmed the identities of 34 out of 36 workers recovered from the blast-affected Chinakuri no. 3 mine in West Bengal's Paschim Bardhaman district utilizing advanced DNA profiling. This tragic industrial disaster highlights ongoing safety challenges in the mining sector, emphasizing the critical need for strict regulatory compliance, effective disaster management, and enhanced safety protocols to protect the lives of personnel.",
-            "url": "https://www.business-standard.com/india-news/bengal-mine-blast-families-receive-remains-of-34-workers-after-dna-tests-126122500099_1.html",
-            "category": "National",
-            "date": "2026-12-25T06:00:30Z"
-        },
-        {
-            "title": "India needs \u20b92.5 lakh cr annual investment in renewables from 2027 to meet 500-GW target",
-            "summary": "By 2027, India's renewable energy sector is transitioning from mere capacity expansion to ensuring reliable, affordable, and round-the-clock clean power. This strategic shift emphasizes grid stability, advanced energy storage solutions, and optimal resource utilization, marking a crucial step towards the nation's long-term energy security and sustainable development goals.",
-            "url": "https://www.thehindubusinessline.com/economy/india-needs-25-lakh-cr-annual-investment-in-renewables-from-2027-to-meet-500-gw-target/article71855699.ece",
-            "category": "Sci & Tech",
-            "date": "2026-12-25T05:42:04Z"
-        },
-        {
-            "title": "Cea\u021b\u0103 dens\u0103 pe mai multe autostr\u0103zi, \u00een diminea\u021ba de Cr\u0103ciun. Vizibilitatea este sub 100 de metri pe alocuri. Un accident cu patru ma\u0219ini a avut loc pe autostrada Bucure\u0219ti-Pite\u0219ti, la oarja.",
-            "summary": "Traffic on the A1 Bucharest-Pitesti motorway has been restricted on the second lane towards Bucharest at kilometre 102, near Oarja in Arges county, due to a road incident. Commuters are advised to exercise caution, follow local police directions, and anticipate minor delays while authorities clear the affected section and ensure safe travel conditions.",
-            "url": "https://www.biziday.ro/ceata-densa-pe-mai-multe-autostrazi-in-dimineata-de-craciun-vizibilitatea-este-sub-100-de-metri-pe-alocuri-un-accident-cu-patru-masini-a-avut-loc-pe-autostrada-bucuresti-pitesti-la-oarja/",
-            "category": "National",
-            "date": "2026-12-25T05:39:34Z"
-        },
-        {
-            "title": "Gold rate on December 25, Christmas: How much does 22k gold cost at Tanishq, Malabar and Kalyan Jewellers across cities?",
-            "summary": "Gold prices sustained their high levels above the 1.25 lakh per 10 grams mark on Friday, December 25, despite bullion markets remaining closed for the Christmas holiday. Major jewellery retailers, such as Tanishq and Malabar Gold, maintained these prevailing rates amid steady market trends and ongoing festive demand across the country.",
-            "url": "https://www.livemint.com/money/personal-finance/gold-rate-on-december-25-christmas-how-much-does-22k-gold-cost-at-tanishq-malabar-and-kalyan-jewellers-across-cities-11798174088916.html",
-            "category": "National",
-            "date": "2026-12-25T05:29:32Z"
-        },
-        {
-            "title": "5 Arrowverse Superheroes That DC Should Bring Back to TV",
-            "summary": "Fan demand for the return of actors Grant Gustin as the Flash and Melissa Benoist as Supergirl highlights the enduring legacy of DC's television universe. For SSB aspirants, this demonstrates the power of impactful leadership and memorable performance in media, resonating with principles of influencing others and maintaining lasting positive impressions.",
-            "url": "https://comicbook.com/tv-shows/list/5-arrowverse-superheroes-that-dc-should-bring-back-to-tv/",
-            "category": "International",
-            "date": "2026-12-25T03:31:16Z"
         }
     ]
 }
