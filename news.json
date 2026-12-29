@@ -1,208 +1,152 @@
 {
-    "last_updated": "2026-12-28T21:54:20.510507+00:00",
+    "last_updated": "2026-12-29T05:35:35.776340+00:00",
     "articles": [
         {
+            "title": "Hasina to return to Bangladesh after border address today",
+            "summary": "Former Bangladesh Prime Minister Sheikh Hasina, who has been residing in India following her ouster, is reportedly preparing for her return to Bangladesh. Indian media reports indicate she has been moved from New Delhi as political developments unfold, a situation holding significant diplomatic and strategic implications for South Asia and India's foreign policy.",
+            "url": "https://peoplesreview.com.np/2026/12/28/hasina-to-return-to-bangladesh-after-border-address-today/",
+            "category": "International",
+            "date": "2026-12-28T05:00:00Z"
+        },
+        {
+            "title": "Residential House Damaged Due to Heavy Snowfall in Thayan Kalaroos; Army Extends Assistance to Affected Family",
+            "summary": "Heavy snowfall in Thayan village, Kupwara district, caused significant damage to a residential house in Kalaroos, leaving the affected family in distress. Such extreme weather events in high-altitude regions like Jammu and Kashmir highlight the operational and humanitarian challenges faced by local residents and security forces during harsh winter months.",
+            "url": "https://kashmirnewsbureau.com/residential-house-damaged-due-to-heavy-snowfall-in-thayan-kalaroos-army-extends-assistance-to-affected-family/",
+            "category": "National",
+            "date": "2026-12-28T04:58:26Z"
+        },
+        {
+            "title": "Ayurvedic vs Unani vs Modern Herbal Remedies for Liver Health - Shahi Herbal",
+            "summary": "Traditional systems of medicine like Ayurveda and Unani have long utilized specific medicinal plants and herbal compounds to promote and maintain liver health. Recent scientific discussions continue to explore the pharmacological properties and therapeutic efficacy of these botanical formulations in treating various hepatic disorders, bridging ancient knowledge with modern medical research for better healthcare outcomes.",
+            "url": "https://shahiherbal.in/ayurvedic-vs-unani-vs-modern-herbal-remedies-for-liver-health/",
+            "category": "Sci & Tech",
+            "date": "2026-12-28T04:31:28Z"
+        },
+        {
+            "title": "Kevin Costner Thought the 1991 Robin Hood: Prince of Thieves NES Game Was Too Violent for His Face",
+            "summary": "When adapting the 1991 film 'Robin Hood: Prince of Thieves' for the NES, developer Virgin Interactive excluded Kevin Costner's face from the game's box art and dialogue portraits. This decision was primarily driven by high likeness costs and technical limitations of the era, reflecting early challenges in video game adaptations of cinematic properties.",
+            "url": "https://lockergnome.com/kevin-costner-robin-hood-prince-of-thieves-nes-face/",
+            "category": "Sci & Tech",
+            "date": "2026-12-28T04:09:13Z"
+        },
+        {
+            "title": "robots-sitemap-audit added to PyPI",
+            "summary": "A technical tool has been introduced to analyze 'robots.txt' files and XML sitemaps, verifying syntax correctness and parsing accuracy for both repository files and live websites. For SSB aspirants, understanding such digital infrastructure and web protocols is increasingly relevant in the modern era of cyber operations and technological advancements.",
+            "url": "https://pypi.org/project/robots-sitemap-audit/",
+            "category": "Sci & Tech",
+            "date": "2026-12-28T02:20:55Z"
+        },
+        {
+            "title": "Naval chiefs are left red-faced as \u00a312million drone boats can't cope in rough seas",
+            "summary": "The UK Royal Navy faces embarrassment after a \u00a312 million fleet of unmanned drone boats, purchased to protect Britain's coastline, was found unable to operate in high seas. This revelation highlights significant capability gaps and procurement challenges in modernizing naval defense systems against evolving maritime threats.",
+            "url": "https://www.dailymail.com/news/article-16396629/Naval-chiefs-drone-Royal-Navy-Britain-Russia.html",
+            "category": "Defence",
+            "date": "2026-12-27T23:45:38Z"
+        },
+        {
+            "title": "Manitoba anglers concerned, hopeful after provincial site, app down due to 'security incident'",
+            "summary": "Professional anglers in Manitoba are expressing frustration following a severe cybersecurity breach that forced the offline shutdown of a leading trophy fishing database and mobile application. While the sudden loss of this critical catch-recording and historical data infrastructure has disrupted the angling community, users and experts remain hopeful that the platform will eventually be restored and secured.",
+            "url": "https://www.cbc.ca/news/canada/manitoba/master-angler-security-incident-outage-9.7475410",
+            "category": "Sci & Tech",
+            "date": "2026-12-27T23:12:46Z"
+        },
+        {
+            "title": "Show HN: gpucc \u2013 A C compiler that runs on the GPU",
+            "summary": "Developers have introduced 'gpucc', an experimental C99/GNU-C compiler that executes its entire compilation pipeline on an NVIDIA GPU. This end-to-end tool manages architecture, benchmarks, Linux kernel booting, and daemon modes, showcasing significant advancements in leveraging GPU hardware for software development and compilation tasks.",
+            "url": "https://github.com/kklemon/gpucc",
+            "category": "Sci & Tech",
+            "date": "2026-12-27T22:56:12Z"
+        },
+        {
+            "title": "Firefighters pump water out of Royal Navy warship after it started to flood",
+            "summary": "Emergency services responded to Scotland's HMS Glasgow, a \u00a31 billion Royal Navy anti-submarine warship, after it began taking on water overnight. Firefighters and crew spent hours pumping out the water. This incident highlights critical safety and maintenance concerns for advanced naval assets, an important case study for defense aspirants regarding military logistics and damage control.",
+            "url": "https://www.dailymail.com/news/article-16394965/Firefighters-pump-water-Royal-Navy-warship-started-flood.html",
+            "category": "Defence",
+            "date": "2026-12-27T22:33:06Z"
+        },
+        {
+            "title": "EC-121 Lost: A Look at the Shootdown of \u2018Deep Sea 129\u2019",
+            "summary": "In January 1968, despite North Korea capturing the USS Pueblo, the U.S. Navy initially deemed the communist state's threat minimal and continued reconnaissance missions along its coast. This historical Cold War incident highlights naval intelligence assessments and operational risks, offering valuable strategic lessons in threat perception and crisis management relevant to military aspirants.",
+            "url": "https://theaviationist.com/2026/12/27/ec-121-lost-shoot-down-of-deep-sea-129/",
+            "category": "Defence",
+            "date": "2026-12-27T21:35:22Z"
+        },
+        {
             "title": "Show HN: Everyday Linux commands rewritten in Blood",
-            "summary": "A developer has introduced a suite of everyday command-line utilities for Linux\u2014such as bls and bhead\u2014rewritten entirely in the programming language 'Blood'. Packaged as a single binary, this project showcases alternative systems programming approaches and modern tool development in the open-source ecosystem, holding relevance for tech-savvy aspirants keeping abreast of software engineering innovations.",
+            "summary": "A developer has rewritten everyday command-line tools like 'ls' and 'cat' using a custom programming language called Blood, combining them into a single binary that operates on Linux systems. This innovation highlights ongoing experimental developments in systems programming and open-source command-line utilities.",
             "url": "https://github.com/arxhr007/blood-bank",
             "category": "Sci & Tech",
             "date": "2026-12-27T21:22:15Z"
         },
         {
             "title": "Don\u2019t Hold Your Breath for IRON LUNG 2, Markiplier Is Moving On",
-            "summary": "Popular YouTuber and filmmaker Markiplier has successfully transitioned from digital content creation to independent cinema with the adaptation of the horror video game 'Iron Lung'. Following this box office triumph, he is currently exploring new cinematic projects, demonstrating the growing potential of creator-led filmmaking in the modern entertainment industry.",
+            "summary": "Popular YouTuber and filmmaker Markiplier has successfully transitioned from digital content creation to independent cinema with the adaptation of the horror video game 'Iron Lung.' Following this box-office success, he is exploring new creative endeavors in filmmaking, showcasing the growing influence of digital creators in mainstream entertainment and media production.",
             "url": "https://geektyrant.com/news/dont-hold-your-breath-for-iron-lung-2-markiplier-is-moving-on",
             "category": "International",
             "date": "2026-12-27T21:03:00Z"
         },
         {
-            "title": "Kalshi Promo Code FOX55 Unlocks a $55 Bonus for Chiefs vs. 49ers or Any NFL Week 16 Matchup",
-            "summary": "This article discusses promotional offers from a sports prediction market partner, Kalshi, providing bonuses to new users who sign up or place wagers. While not directly related to defence or national security, awareness of financial markets and emerging prediction platforms is useful for candidates building general awareness.",
-            "url": "https://www.foxsports.com/stories/predictions/kalshi-promo-code-fox55-unlocks-55-bonus-chiefs-vs-49ers-any-nfl-week-16-matchup",
+            "title": "bet365 Bonus Code FOX365 Unlocks $200 in Bonuses for Chiefs vs. Bills During NFL Week 16",
+            "summary": "The provided text contains promotional content regarding affiliate links for legal sports betting partners associated with FOX Sports. As it lacks substantive news value, current affairs relevance, or information pertinent to defence, national affairs, international relations, or science and technology, no significant update is available for SSB aspirants.",
+            "url": "https://www.foxsports.com/stories/betting/bet365-bonus-code-fox365-unlocks-200-bonuses-chiefs-vs-bills-during-nfl-week-16",
             "category": "National",
+            "date": "2026-12-27T20:40:33Z"
+        },
+        {
+            "title": "Kalshi Promo Code FOX55 Unlocks a $55 Bonus for Chiefs vs. 49ers or Any NFL Week 16 Matchup",
+            "summary": "This article discusses a promotional offer by Kalshi providing a $55 bonus for new users, in partnership with sports prediction markets. Such commercial and financial market platforms highlight the growing intersection of digital finance and consumer engagement, reflecting trends relevant to modern economic and technological awareness for aspirants.",
+            "url": "https://www.foxsports.com/stories/predictions/kalshi-promo-code-fox55-unlocks-55-bonus-chiefs-vs-49ers-any-nfl-week-16-matchup",
+            "category": "Sci & Tech",
             "date": "2026-12-27T20:15:03Z"
         },
         {
-            "title": "Fanatics Sportsbook Promo Code YAHOO26: Up to $1,000 Bonus, Starting With Chiefs vs. 49ers Bet",
-            "summary": "A commercial promotion for Fanatics Sportsbook offering up to $1,000 in FanCash using the promo code YAHOO26, alongside a predictive analysis for an upcoming Kansas City Chiefs versus San Francisco 49ers game. This content pertains to sports betting and entertainment rather than military, national, or technological developments relevant to SSB aspirants.",
-            "url": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-yahoo26-up-to-1000-bonus-starting-with-chiefs-vs-49ers-bet-200600450.html",
-            "category": "National",
-            "date": "2026-12-27T20:06:00Z"
-        },
-        {
             "title": "AMC\u2019s 3-Part Dark Fantasy Masterpiece Is Perfect From Start to Finish",
-            "summary": "AMC's television adaptation of Anne Rice's iconic 'Interview with the Vampire' has successfully captured the dark, complex allure of the original 50-year-old novel. By modernizing elements while respecting the deep psychological and atmospheric core of the source material, the series has received critical acclaim, breathing new life into the beloved gothic franchise for contemporary audiences.",
+            "summary": "Anne Rice\u2019s iconic gothic novel 'Interview with the Vampire' marks its 50th anniversary. Over the decades, the beloved literary property has seen various adaptations, most notably the 1994 feature film and a recent critically acclaimed television series. These modern adaptations successfully reimagine the complex vampire chronicles for contemporary audiences while preserving the original story's dark, atmospheric charm.",
             "url": "https://collider.com/interview-with-the-vampire-amc-dark-fantasy-masterpiece-perfect/",
             "category": "International",
             "date": "2026-12-27T19:27:12Z"
         },
         {
-            "title": "Best Sportsbook Promo Codes for NFL Week 16: $2000+ Available for Blockbuster Games Like Chiefs vs 49ers",
-            "summary": "Week 16 of the NFL season features thrilling matchups, including the 13-1 49ers visiting Arrowhead, a crucial clash between eight-win Panthers and Steelers teams, and a high-stakes Jaguars-Cowboys Sunday Night Football game with a 55.5 total. Meanwhile, promotional sign-up offers are available for new sports betting users ahead of the action-packed weekend schedule.",
-            "url": "https://www.foxnews.com/outkick-betting/best-sportsbook-promo-codes-nfl-week-16-2000-available-blockbuster-games-like-chiefs-vs-49ers",
-            "category": "International",
-            "date": "2026-12-27T19:26:51Z"
-        },
-        {
-            "title": "Fanatics Sportsbook Promo Code FOXNEWS: Get $1000 in FanCash When Betting on NFL Sunday Including Chiefs-49ers",
-            "summary": "A commercial sports betting advertisement featuring a promotional code for Fanatics Sportsbook and highlighting an upcoming NFL matchup between the 49ers and Chiefs lacks relevance to national security, defence, or serious current affairs, serving purely as promotional entertainment content.",
-            "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-get-1000-fancash-when-betting-nfl-sunday-including-chiefs-49ers",
-            "category": "National",
-            "date": "2026-12-27T19:10:34Z"
-        },
-        {
-            "title": "The history of Kentucky coaches in first bowl appearances",
-            "summary": "In his debut season as head coach, Will Stein guided the Kentucky Wildcats to a successful 8-4 record. The impressive campaign featured notable victories against multiple ranked opponents and concluded with a decisive win over rival Louisville, marking a strong start for the football program under his leadership.",
-            "url": "https://ukwildcatswire.usatoday.com/story/sports/college/kentucky/football/2026/12/27/kentucky-football-coaches-history-first-bowl-games/93384580007/",
-            "category": "National",
-            "date": "2026-12-27T18:47:45Z"
-        },
-        {
-            "title": "DraftKings Promo Code: Bet $5, Get $150 on Your Choice of NFL Week 16 Matchup",
-            "summary": "Due to the incomplete and irrelevant text provided\u2014which appears to be a promotional disclaimer for sports betting partner DraftKings rather than a news article\u2014no meaningful defence or national news summary can be generated at this time.",
-            "url": "https://www.foxsports.com/stories/betting/draftkings-promo-code-bet-5-get-150-your-choice-nfl-week-16-matchup",
-            "category": "National",
-            "date": "2026-12-27T17:46:04Z"
-        },
-        {
-            "title": "Chargers\u2019 win means 98% no. 1 pick odds for Dolphins",
-            "summary": "In an upcoming NFL Week 16 matchup at Hard Rock Stadium, the 1-13 Miami Dolphins will host the 2-12 Los Angeles Chargers. Both struggling teams face a crucial encounter in South Florida, as the game's outcome holds significant implications for shaping their future trajectories in the league.",
-            "url": "https://www.thesportingtribune.com/2026/12/27/chargers-win-means-98-no-1-pick-odds-for-dolphins",
-            "category": "International",
-            "date": "2026-12-27T17:40:22Z"
-        },
-        {
             "title": "Fanatics Sportsbook Promo Code FOX2026 Unlocks $1000 FanCash for NFL Week 16",
-            "summary": "The provided text does not contain any substantive news related to defence, national affairs, international relations, or science and technology. Instead, it consists of promotional affiliate disclosures for legal sports betting partners associated with FOX Sports. Therefore, no relevant operational or current affairs update is available for SSB aspirants.",
+            "summary": "The provided text contains promotional content regarding legal sports betting partnerships and affiliate links for FOX Sports. It does not contain substantive news or current affairs relevant to defence, national security, international relations, or science and technology.",
             "url": "https://www.foxsports.com/stories/betting/fanatics-sportsbook-promo-code-fox2026-unlocks-1000-fancash-nfl-week-16",
             "category": "National",
             "date": "2026-12-27T17:32:24Z"
         },
         {
-            "title": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries",
-            "summary": "Recent Russian attacks across Ukraine resulted in 12 fatalities, with four deaths reported in the front-line Donetsk region alone. Simultaneously, neighbouring nations have reported concerning drone incursions and crashes, escalating regional tensions and highlighting the ongoing cross-border security risks associated with the protracted conflict in Eastern Europe.",
-            "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319",
-            "category": "International",
-            "date": "2026-12-27T17:21:07Z"
-        },
-        {
-            "title": "UH\u2019s new OC was June Jones disciple and shares Chang\u2019s viewpoints",
-            "summary": "The University of Hawaii football team successfully hired its new offensive coordinator and play-caller following a unique intervention, concluding a rigorous selection process to strengthen their coaching staff ahead of the upcoming collegiate sports season.",
-            "url": "https://www.staradvertiser.com/2026/12/27/sports/uhs-new-oc-was-june-jones-disciple-and-shares-changs-viewpoints/",
-            "category": "National",
-            "date": "2026-12-27T17:04:00Z"
-        },
-        {
             "title": "ratecenter added to PyPI",
-            "summary": "A new offline telecom intelligence service has been launched for US and Canadian phone numbers, providing critical data on subscriber assignments, carrier background, and regulatory details. Operating via localized infrastructure, this tool enhances offline data security and verification capabilities, which is vital for modern intelligence gathering and telecommunication analysis.",
+            "summary": "A new telecom intelligence tool provides offline data verification for US and Canadian phone numbers, detailing carrier ownership, historical assignments, and regulatory status. For SSB aspirants, understanding secure communication infrastructure, intelligence gathering, and technological self-reliance is vital for comprehending modern information warfare and strategic defense logistics.",
             "url": "https://pypi.org/project/ratecenter/",
             "category": "Sci & Tech",
             "date": "2026-12-27T16:34:11Z"
         },
         {
-            "title": "China Maps the Seabed Near U.S. Bases in Guam, Then Claims Waters Off Taiwan",
-            "summary": "Chinese research vessels have been conducting ocean floor surveys near Guam, raising strategic concerns for the US military. These operations by dual-use survey ships like the Xiang Yang Hong series are closely monitored by defence analysts, as such bathymetric data collection can potentially enhance submarine warfare capabilities and bolster China's naval presence in the Indo-Pacific region.",
-            "url": "https://www.thegatewaypundit.com/2026/12/china-maps-seabed-near-u-s-bases-guam/",
-            "category": "Defence",
-            "date": "2026-12-27T16:20:20Z"
-        },
-        {
             "title": "BetMGM Bonus Code FOXNEWS Unlocks $1500 First Bet Cover for This Sunday NFL Slate, Week 16",
-            "summary": "Despite holding an 8-6 record and staying strong in the NFL playoff race, the Cleveland Browns remain underdogs against the 4-9-1 Baltimore Ravens. Sportsbooks like BetMGM are actively offering promotional deals for the matchup, highlighting the high-stakes divisional rivalry as the regular season nears its critical conclusion.",
+            "summary": "Despite holding an 8-6 record and staying strong in the NFL playoff race, the Cleveland Browns remain underdogs against the 4-9-1 Baltimore Ravens. This matchup highlights the unpredictable nature of divisional rivalries in professional sports, where regular-season standings often take a back seat to intense head-to-head competition and team momentum heading into the season's final stretch.",
             "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-unlocks-1500-first-bet-cover-sunday-nfl-slate-week-16",
             "category": "International",
             "date": "2026-12-27T15:54:26Z"
         },
         {
-            "title": "theScore Bet promo code YAHOOBONUS: Bet Reset Up to $1,000 for Browns-Ravens",
-            "summary": "This article discusses a promotional offer for theScore Bet utilizing the code YAHOOBONUS, providing new users with a Bet Reset up to $1,000. It also touches upon an upcoming American Football Conference (AFC) North matchup between the Baltimore Ravens and the Cleveland Browns, offering betting predictions and guidance for sports enthusiasts.",
-            "url": "https://sports.yahoo.com/betting/promos/article/thescore-bet-promo-code-yahoobonus-bet-reset-up-to-1000-for-browns-ravens-154300705.html",
-            "category": "International",
-            "date": "2026-12-27T15:43:00Z"
-        },
-        {
-            "title": "2 dead after highway collision in Quebec City",
-            "summary": "A fatal head-on collision occurred on Highway 73 in Quebec City after a 50-year-old driver traveled in the wrong direction, resulting in the deaths of both drivers near du Lac Boulevard. While not a defence or national security matter, such tragic road accidents highlight the critical importance of situational awareness, prompt emergency response coordination, and strict adherence to traffic safety protocols.",
-            "url": "https://www.cbc.ca/news/canada/montreal/highway-collision-quebec-city-9.7475292",
-            "category": "International",
-            "date": "2026-12-27T15:34:51Z"
+            "title": "The happiest part of my marriage takes just 20 minutes a day and involves a martini and no phones",
+            "summary": "Maintaining strong interpersonal connections and daily communication rituals is vital for building resilience, emotional intelligence, and mutual support. For SSB aspirants, understanding human dynamics, empathy, and relationship management is crucial for effective leadership and clearing the psychological assessment tests.",
+            "url": "https://www.businessinsider.com/regular-sundowner-time-helps-wife-husband-truly-connect-ritual-2026-12",
+            "category": "National",
+            "date": "2026-12-27T15:12:01Z"
         },
         {
             "title": "10 Fun Facts About 'The Angry Birds Movie 3,' From a Sonic Cameo to a Surprise Kardashian Family Debut",
-            "summary": "Popular animated franchise 'The Angry Birds Movie 3' has officially returned to U.S. theaters after a seven-year hiatus. The latest installment follows the iconic lead character navigating a new and challenging role as a father, moving beyond traditional conflicts with pigs. The sequel aims to recapture global family audiences with its blend of humor and fresh storytelling.",
+            "summary": "Popular animated franchise \"The Angry Birds Movie 3\" has officially returned to U.S. theaters after a seven-year hiatus. The latest installment follows the iconic lead character navigating the challenges of fatherhood alongside his traditional adventures, appealing to both nostalgic audiences and new viewers alike.",
             "url": "https://www.ibtimes.com.au/angry-birds-movie-3-facts-cast-review-1882030",
-            "category": "Sci & Tech",
+            "category": "International",
             "date": "2026-12-27T14:43:35Z"
         },
         {
-            "title": "Two coal mine disasters, one agonising wait as rescue teams battle odds",
-            "summary": "Rescue operations in Meghalaya and West Bengal are facing severe hurdles due to flooded shafts at the Chinakuri colliery and debris in illegal rat-hole mines. National Disaster Response Force (NDRF) teams are deployed at the sites, working tirelessly amidst challenging conditions to locate missing miners as anxious families await updates.",
-            "url": "https://www.business-standard.com/india-news/two-coal-mine-disasters-one-agonising-wait-as-rescue-teams-battle-odds-126122700606_1.html",
-            "category": "National",
-            "date": "2026-12-27T14:20:58Z"
-        },
-        {
-            "title": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Buccaneers",
-            "summary": "The Week 16 NFL schedule features a competitive nine-matchup Sunday slate following six completed games. Notably, all remaining fixtures carry tight lines of under a touchdown, highlighting intense matchups ahead as teams vie for crucial positioning in the ongoing professional football season.",
-            "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-lines-spread-predictions-best-bets-today-for-week-16-2026/",
-            "category": "International",
-            "date": "2026-12-27T13:35:13Z"
-        },
-        {
-            "title": "jigspec added to PyPI",
-            "summary": "The article introduces jigspec, a contract-driven meta-framework designed for AI-assisted software development. By utilizing declarative .spec.yaml contracts, it aims to eliminate the inefficiency of relying on probabilistic Large Language Models (LLMs) to repeatedly regenerate deterministic infrastructure, streamlining the coding process for developers and technical aspirants.",
-            "url": "https://pypi.org/project/jigspec/",
-            "category": "Sci & Tech",
-            "date": "2026-12-27T13:17:41Z"
-        },
-        {
-            "title": "Faster trains, safer journeys and 7 new corridors: What changed for Indian Railways passengers in 2026?",
-            "summary": "In 2026, Indian Railways achieved significant advancements in passenger safety, station modernization, and the introduction of faster trains, driven by record financial backing. These large-scale infrastructure upgrades aim to enhance travel efficiency, improve commuter experiences, and transform the nation's rail network into a world-class transport system, reflecting India's rapid infrastructural growth.",
-            "url": "https://www.livemint.com/industry/infrastructure/faster-trains-safer-journeys-and-7-new-corridors-what-changed-for-indian-railways-passengers-in-2026-11798370014636.html",
-            "category": "National",
-            "date": "2026-12-27T11:35:37Z"
-        },
-        {
-            "title": "Zelensky warns of Russian strikes before New Year",
-            "summary": "Amid the ongoing Russian invasion, Ukraine faced heavy missile and drone bombardments by Russian forces, deeply impacting civilian life, as seen in Kharkiv where people navigate streets alongside war wreckage during the festive season. For SSB aspirants, this highlights the evolving nature of modern warfare, urban combat challenges, and the geopolitical complexities of Eastern European conflicts.",
-            "url": "https://www.hurriyetdailynews.com/zelensky-warns-of-russian-strikes-before-new-year-231065",
-            "category": "International",
-            "date": "2026-12-27T11:13:02Z"
-        },
-        {
-            "title": "We are working to support at least two players to build one-trillion parameter AI models: MeitY Secretary",
-            "summary": "The Indian Government is optimistic that at least two homegrown AI models, backed by the IndiaAI Mission, will emerge as globally competitive sovereign players. This initiative aims to bolster domestic technological capabilities, ensure data sovereignty, and foster indigenous innovation in artificial intelligence across critical sectors, aligning with the nation's vision of self-reliance in advanced technologies.",
-            "url": "https://www.thehindubusinessline.com/info-tech/we-are-working-to-support-at-least-two-players-to-build-one-trillion-parameter-ai-models-meity-secretary/article71861711.ece",
-            "category": "Sci & Tech",
-            "date": "2026-12-27T10:54:48Z"
-        },
-        {
-            "title": "Zelensky renews plea for air defence help after 'cynical' Russian blitzes kill four - and warns Moscow preparing 'new massive strikes'",
-            "summary": "Ukrainian President Volodymyr Zelensky has renewed urgent appeals to Western allies for advanced air defense systems, condemning recent Russian missile attacks targeting civilian infrastructure as cynical. This escalation underscores Ukraine's critical need for robust aerial protection to safeguard its population and vital infrastructure amidst ongoing relentless bombardments.",
-            "url": "https://www.dailymail.com/news/article-16395879/Zelensky-renews-plea-air-defence-help-cynical-Russian-blitzes-kill-four-warns-Moscow-preparing-new-massive-strikes.html",
-            "category": "International",
-            "date": "2026-12-27T10:42:08Z"
-        },
-        {
-            "title": "Investigation launched into how warship HMS Glasgow took on water",
-            "summary": "Vice Admiral Sir Martin Connell, the Royal Navy's Second Sea Lord, highlighted a newly unveiled vessel as a premier 'pure-bred Anti-Submarine Warfare platform.' He emphasized that the advanced ship establishes a new benchmark for modern naval warfare, significantly enhancing underwater defense capabilities and tactical dominance in maritime operations.",
-            "url": "https://www.bbc.com/news/articles/cvrllk3l9598o",
+            "title": "With 8 engines in Hand for AMCA prototypes, MoD moves to close delayed GE F414-INS6 deal",
+            "summary": "The Ministry of Defence has issued an Expression of Interest to a Bharat Forge-led consortium for the indigenous production of five prototypes of India's fifth-generation Advanced Medium Combat Aircraft (AMCA). This crucial step marks a major milestone in bolstering India's domestic defense manufacturing capabilities and cutting-edge stealth fighter program for the Indian Air Force.",
+            "url": "https://www.thehindubusinessline.com/news/with-8-engines-in-hand-for-amca-prototypes-mod-moves-to-close-delayed-ge-f414-ins6-deal/article71862044.ece",
             "category": "Defence",
-            "date": "2026-12-27T10:40:33Z"
-        },
-        {
-            "title": "Alegeri preziden\u021biale anticipate \u00een Serbia. Radomir Saicic, profesor de chimie, candidat din partea Listei Studen\u021bilor (de\u021bine majoritatea parlamentar\u0103), este considerat favorit. Partidul fostului pre\u0219edinte filorus Alexandr Vucic boicoteaz\u0103 scrutinul \u0219i nu are candidat.",
-            "summary": "Serbia is holding snap presidential elections amidst heightened political tension, following a tragic munitions factory explosion near Belgrade that claimed 20 lives and left numerous families devastated. For SSB aspirants, this event highlights the geopolitical and internal security challenges facing the Balkan region, emphasizing the critical importance of industrial safety and crisis management.",
-            "url": "https://www.biziday.ro/380337-2/",
-            "category": "International",
-            "date": "2026-12-27T09:45:10Z"
-        },
-        {
-            "title": "Une femme enterr\u00e9e en France il y a 23 000 ans portait de l\u2019ADN sib\u00e9rien, signe de contacts \u00e0 longue distance pendant la p\u00e9riode glaciaire",
-            "summary": "Scientists have successfully sequenced the DNA of a woman who lived 23,000 years ago, providing groundbreaking insights into prehistoric human migration, genetic lineages, and ancient European populations. This paleogenetic breakthrough enhances our understanding of human history and evolutionary adaptation during the Last Glacial Maximum, offering valuable lessons in historical analysis for SSB aspirants.",
-            "url": "https://theconversation.com/une-femme-enterree-en-france-il-y-a-23-000-ans-portait-de-ladn-siberien-signe-de-contacts-a-longue-distance-pendant-la-periode-glaciaire-299633",
-            "category": "Sci & Tech",
-            "date": "2026-12-27T09:25:22Z"
+            "date": "2026-12-27T13:56:05Z"
         }
     ]
 }
