@@ -1,152 +1,250 @@
 {
-    "last_updated": "2026-12-29T05:35:35.776340+00:00",
+    "last_updated": "2026-12-29T19:30:41.938624+00:00",
     "articles": [
         {
-            "title": "Hasina to return to Bangladesh after border address today",
-            "summary": "Former Bangladesh Prime Minister Sheikh Hasina, who has been residing in India following her ouster, is reportedly preparing for her return to Bangladesh. Indian media reports indicate she has been moved from New Delhi as political developments unfold, a situation holding significant diplomatic and strategic implications for South Asia and India's foreign policy.",
-            "url": "https://peoplesreview.com.np/2026/12/28/hasina-to-return-to-bangladesh-after-border-address-today/",
+            "title": "ClutchPoints\u2019 2026-27 NBA Power Rankings Week 11: Nuggets back in title mix after Aaron Gordon trade?",
+            "summary": "NBA power rankings for Week 11 have sparked discussions regarding the Denver Nuggets re-entering championship contention following a strategic trade involving Aaron Gordon. As the regular season progresses, roster adjustments and player performances continue to heavily influence team standings and competitive dynamics across the league.",
+            "url": "https://clutchpoints.com/nba/nba-stories/2026-27-nba-power-rankings-week-11-nuggets-title-mix-after-aaron-gordon-trade",
             "category": "International",
-            "date": "2026-12-28T05:00:00Z"
+            "date": "2026-12-28T19:20:33Z"
         },
         {
-            "title": "Residential House Damaged Due to Heavy Snowfall in Thayan Kalaroos; Army Extends Assistance to Affected Family",
-            "summary": "Heavy snowfall in Thayan village, Kupwara district, caused significant damage to a residential house in Kalaroos, leaving the affected family in distress. Such extreme weather events in high-altitude regions like Jammu and Kashmir highlight the operational and humanitarian challenges faced by local residents and security forces during harsh winter months.",
-            "url": "https://kashmirnewsbureau.com/residential-house-damaged-due-to-heavy-snowfall-in-thayan-kalaroos-army-extends-assistance-to-affected-family/",
+            "title": "GRAHAM GRANT: Fat cats and failures pick up the prizes in a year blighted by SNP scandal",
+            "summary": "This satirical opinion piece humorously critiques public sector bureaucracy and inefficiency in Scotland, highlighting perceived poor governance and questionable decisions by public officials. While not a conventional news report, it underscores the ongoing public discourse surrounding administrative accountability and the challenges within state-run institutions.",
+            "url": "https://www.dailymail.com/news/article-16398075/GRAHAM-GRANT-Fat-cats-failures-pick-prizes-year-blighted-SNP-scandal.html",
             "category": "National",
-            "date": "2026-12-28T04:58:26Z"
+            "date": "2026-12-28T19:00:08Z"
         },
         {
-            "title": "Ayurvedic vs Unani vs Modern Herbal Remedies for Liver Health - Shahi Herbal",
-            "summary": "Traditional systems of medicine like Ayurveda and Unani have long utilized specific medicinal plants and herbal compounds to promote and maintain liver health. Recent scientific discussions continue to explore the pharmacological properties and therapeutic efficacy of these botanical formulations in treating various hepatic disorders, bridging ancient knowledge with modern medical research for better healthcare outcomes.",
-            "url": "https://shahiherbal.in/ayurvedic-vs-unani-vs-modern-herbal-remedies-for-liver-health/",
-            "category": "Sci & Tech",
-            "date": "2026-12-28T04:31:28Z"
-        },
-        {
-            "title": "Kevin Costner Thought the 1991 Robin Hood: Prince of Thieves NES Game Was Too Violent for His Face",
-            "summary": "When adapting the 1991 film 'Robin Hood: Prince of Thieves' for the NES, developer Virgin Interactive excluded Kevin Costner's face from the game's box art and dialogue portraits. This decision was primarily driven by high likeness costs and technical limitations of the era, reflecting early challenges in video game adaptations of cinematic properties.",
-            "url": "https://lockergnome.com/kevin-costner-robin-hood-prince-of-thieves-nes-face/",
-            "category": "Sci & Tech",
-            "date": "2026-12-28T04:09:13Z"
-        },
-        {
-            "title": "robots-sitemap-audit added to PyPI",
-            "summary": "A technical tool has been introduced to analyze 'robots.txt' files and XML sitemaps, verifying syntax correctness and parsing accuracy for both repository files and live websites. For SSB aspirants, understanding such digital infrastructure and web protocols is increasingly relevant in the modern era of cyber operations and technological advancements.",
-            "url": "https://pypi.org/project/robots-sitemap-audit/",
-            "category": "Sci & Tech",
-            "date": "2026-12-28T02:20:55Z"
-        },
-        {
-            "title": "Naval chiefs are left red-faced as \u00a312million drone boats can't cope in rough seas",
-            "summary": "The UK Royal Navy faces embarrassment after a \u00a312 million fleet of unmanned drone boats, purchased to protect Britain's coastline, was found unable to operate in high seas. This revelation highlights significant capability gaps and procurement challenges in modernizing naval defense systems against evolving maritime threats.",
-            "url": "https://www.dailymail.com/news/article-16396629/Naval-chiefs-drone-Royal-Navy-Britain-Russia.html",
-            "category": "Defence",
-            "date": "2026-12-27T23:45:38Z"
-        },
-        {
-            "title": "Manitoba anglers concerned, hopeful after provincial site, app down due to 'security incident'",
-            "summary": "Professional anglers in Manitoba are expressing frustration following a severe cybersecurity breach that forced the offline shutdown of a leading trophy fishing database and mobile application. While the sudden loss of this critical catch-recording and historical data infrastructure has disrupted the angling community, users and experts remain hopeful that the platform will eventually be restored and secured.",
-            "url": "https://www.cbc.ca/news/canada/manitoba/master-angler-security-incident-outage-9.7475410",
-            "category": "Sci & Tech",
-            "date": "2026-12-27T23:12:46Z"
-        },
-        {
-            "title": "Show HN: gpucc \u2013 A C compiler that runs on the GPU",
-            "summary": "Developers have introduced 'gpucc', an experimental C99/GNU-C compiler that executes its entire compilation pipeline on an NVIDIA GPU. This end-to-end tool manages architecture, benchmarks, Linux kernel booting, and daemon modes, showcasing significant advancements in leveraging GPU hardware for software development and compilation tasks.",
-            "url": "https://github.com/kklemon/gpucc",
-            "category": "Sci & Tech",
-            "date": "2026-12-27T22:56:12Z"
-        },
-        {
-            "title": "Firefighters pump water out of Royal Navy warship after it started to flood",
-            "summary": "Emergency services responded to Scotland's HMS Glasgow, a \u00a31 billion Royal Navy anti-submarine warship, after it began taking on water overnight. Firefighters and crew spent hours pumping out the water. This incident highlights critical safety and maintenance concerns for advanced naval assets, an important case study for defense aspirants regarding military logistics and damage control.",
-            "url": "https://www.dailymail.com/news/article-16394965/Firefighters-pump-water-Royal-Navy-warship-started-flood.html",
-            "category": "Defence",
-            "date": "2026-12-27T22:33:06Z"
-        },
-        {
-            "title": "EC-121 Lost: A Look at the Shootdown of \u2018Deep Sea 129\u2019",
-            "summary": "In January 1968, despite North Korea capturing the USS Pueblo, the U.S. Navy initially deemed the communist state's threat minimal and continued reconnaissance missions along its coast. This historical Cold War incident highlights naval intelligence assessments and operational risks, offering valuable strategic lessons in threat perception and crisis management relevant to military aspirants.",
-            "url": "https://theaviationist.com/2026/12/27/ec-121-lost-shoot-down-of-deep-sea-129/",
-            "category": "Defence",
-            "date": "2026-12-27T21:35:22Z"
-        },
-        {
-            "title": "Show HN: Everyday Linux commands rewritten in Blood",
-            "summary": "A developer has rewritten everyday command-line tools like 'ls' and 'cat' using a custom programming language called Blood, combining them into a single binary that operates on Linux systems. This innovation highlights ongoing experimental developments in systems programming and open-source command-line utilities.",
-            "url": "https://github.com/arxhr007/blood-bank",
-            "category": "Sci & Tech",
-            "date": "2026-12-27T21:22:15Z"
-        },
-        {
-            "title": "Don\u2019t Hold Your Breath for IRON LUNG 2, Markiplier Is Moving On",
-            "summary": "Popular YouTuber and filmmaker Markiplier has successfully transitioned from digital content creation to independent cinema with the adaptation of the horror video game 'Iron Lung.' Following this box-office success, he is exploring new creative endeavors in filmmaking, showcasing the growing influence of digital creators in mainstream entertainment and media production.",
-            "url": "https://geektyrant.com/news/dont-hold-your-breath-for-iron-lung-2-markiplier-is-moving-on",
-            "category": "International",
-            "date": "2026-12-27T21:03:00Z"
-        },
-        {
-            "title": "bet365 Bonus Code FOX365 Unlocks $200 in Bonuses for Chiefs vs. Bills During NFL Week 16",
-            "summary": "The provided text contains promotional content regarding affiliate links for legal sports betting partners associated with FOX Sports. As it lacks substantive news value, current affairs relevance, or information pertinent to defence, national affairs, international relations, or science and technology, no significant update is available for SSB aspirants.",
-            "url": "https://www.foxsports.com/stories/betting/bet365-bonus-code-fox365-unlocks-200-bonuses-chiefs-vs-bills-during-nfl-week-16",
+            "title": "Week 17 Fantasy Football Waiver Wire: Justice Hill and Antonio Williams lead top pickups for title matchups",
+            "summary": "This sports-related text discusses fantasy football strategy, specifically analyzing recommended waiver-wire pickups and Free-Agent Budget (FAB) allocations based on Yahoo league roster percentages. While not relevant to defence or geopolitical current affairs, SSB aspirants can note the importance of strategic planning and resource management, skills critical for leadership and tactical decision-making.",
+            "url": "https://sports.yahoo.com/fantasy/article/week-17-fantasy-football-waiver-wire-justice-hill-and-antonio-williams-lead-top-pickups-for-title-matchups-184247061.html",
             "category": "National",
-            "date": "2026-12-27T20:40:33Z"
+            "date": "2026-12-28T18:42:47Z"
         },
         {
-            "title": "Kalshi Promo Code FOX55 Unlocks a $55 Bonus for Chiefs vs. 49ers or Any NFL Week 16 Matchup",
-            "summary": "This article discusses a promotional offer by Kalshi providing a $55 bonus for new users, in partnership with sports prediction markets. Such commercial and financial market platforms highlight the growing intersection of digital finance and consumer engagement, reflecting trends relevant to modern economic and technological awareness for aspirants.",
-            "url": "https://www.foxsports.com/stories/predictions/kalshi-promo-code-fox55-unlocks-55-bonus-chiefs-vs-49ers-any-nfl-week-16-matchup",
+            "title": "Refining the POLbrem: Nampo Port Almost Certainly Continuing to Expand Refined POL Storage and Handling Infrastructure",
+            "summary": "Recent satellite imagery reveals that North Korea is actively expanding its refined petroleum, oil, and lubricants (POL) storage and handling infrastructure at Nampo Port. This ongoing development indicates Pyongyang's continued efforts to bolster its logistical capabilities and potentially evade international sanctions, posing significant monitoring challenges for regional security and defence analysts.",
+            "url": "https://www.armscontrolwonk.com/archive/1222607/refining-the-polbrem-nampo-port-almost-certainly-continuing-to-expand-refined-pol-storage-and-handling-infrastructure/",
+            "category": "International",
+            "date": "2026-12-28T18:41:57Z"
+        },
+        {
+            "title": "Vladimir Putin recunoa\u0219te c\u0103 o rachet\u0103 ruseasc\u0103 a intrat \u00een spa\u021biul aerian al Finlandei, s\u0103pt\u0103m\u00e2na trecut\u0103, dar pretinde c\u0103 incidentul nu a fost unul inten\u021bionat, ci cauzat de o defec\u021biune tehnic\u0103: \u201cL-am asigurat pe pre\u0219edintele finlandez c\u0103 vom face tot ce putem pentru ca astfel de incidente s\u0103 nu se mai repete\u201d.",
+            "summary": "Finnish President Alexander Stubb revealed that during a phone call, Russian President Vladimir Putin acknowledged that a Russian missile breached Finnish airspace last week. This incident highlights ongoing regional tensions, emphasizing the critical importance of robust national airspace monitoring and swift diplomatic engagement for aspirants studying border security and international relations.",
+            "url": "https://www.biziday.ro/380464-2/",
+            "category": "International",
+            "date": "2026-12-28T18:41:50Z"
+        },
+        {
+            "title": "Grammy nominee KT Tunstall deletes video of mid-air performance to hundreds of trapped Southwest passengers after fans blasted 'nightmare' decision to perform",
+            "summary": "Scottish musician KT Tunstall faced severe social media backlash after performing an impromptu live gig mid-air on a Southwest Airlines flight. The unsolicited in-flight concert annoyed several passengers, who labeled the experience a 'nightmare' on social media, ultimately compelling the artist to delete her posts regarding the event.",
+            "url": "https://www.dailymail.com/tvshowbiz/article-16397741/kt-tunstall-performance-airplane-grammy.html",
+            "category": "International",
+            "date": "2026-12-28T18:31:26Z"
+        },
+        {
+            "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+            "summary": "Recent Russian aerial attacks across Ukraine, notably utilizing jet-powered drones in the eastern Kharkiv region, have resulted in the deaths of at least eight civilians. This ongoing conflict highlights the critical need for robust air defense mechanisms and strategic resilience, serving as a key operational lesson in modern warfare for defense aspirants.",
+            "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+            "category": "International",
+            "date": "2026-12-28T18:15:48Z"
+        },
+        {
+            "title": "2 docking missions greenlit to test key tech for lunar sample return, Space station",
+            "summary": "ISRO has approved two follow-on missions to the Space Docking Experiment (SpaDeX). A key upcoming mission will demonstrate crucial docking and sample-transfer technologies in low Earth orbit. This advancement is vital for the success of India's ambitious Chandrayaan-4 lunar sample-return mission, significantly enhancing ISRO's autonomous rendezvous and spacecraft docking capabilities.",
+            "url": "https://timesofindia.indiatimes.com/science/2-docking-missions-greenlit-to-test-key-tech-for-lunar-sample-return-space-station/articleshow/137119684.cms",
             "category": "Sci & Tech",
-            "date": "2026-12-27T20:15:03Z"
+            "date": "2026-12-28T18:13:38Z"
         },
         {
-            "title": "AMC\u2019s 3-Part Dark Fantasy Masterpiece Is Perfect From Start to Finish",
-            "summary": "Anne Rice\u2019s iconic gothic novel 'Interview with the Vampire' marks its 50th anniversary. Over the decades, the beloved literary property has seen various adaptations, most notably the 1994 feature film and a recent critically acclaimed television series. These modern adaptations successfully reimagine the complex vampire chronicles for contemporary audiences while preserving the original story's dark, atmospheric charm.",
-            "url": "https://collider.com/interview-with-the-vampire-amc-dark-fantasy-masterpiece-perfect/",
+            "title": "Poll: What Were The Best Comic Book Movies And TV Shows In 2026? Here's Your Chance To Decide",
+            "summary": "The superhero genre experienced another tumultuous year across films and television. The theatrical release of 'Supergirl' in June faced critical backlash, potentially jeopardizing the future of the DC Universe (DCU). This ongoing struggle highlights shifting audience trends and challenges major studios face in sustaining the popularity and quality of comic book adaptations.",
+            "url": "https://comicbookmovie.com/marvel-studios/poll-what-were-the-best-comic-book-movies-and-tv-shows-in-2026-heres-your-chance-to-decide-a231731",
             "category": "International",
-            "date": "2026-12-27T19:27:12Z"
+            "date": "2026-12-28T17:32:00Z"
         },
         {
-            "title": "Fanatics Sportsbook Promo Code FOX2026 Unlocks $1000 FanCash for NFL Week 16",
-            "summary": "The provided text contains promotional content regarding legal sports betting partnerships and affiliate links for FOX Sports. It does not contain substantive news or current affairs relevant to defence, national security, international relations, or science and technology.",
-            "url": "https://www.foxsports.com/stories/betting/fanatics-sportsbook-promo-code-fox2026-unlocks-1000-fancash-nfl-week-16",
+            "title": "The Internet Mercilessly Bullied KT Tunstall Into Deleting Viral Video Of Live Concert On Southwest Flight",
+            "summary": "Passengers on a recent Southwest flight experienced an unexpected live performance by acclaimed singer-songwriter KT Tunstall, famous for her hit tracks 'Black Horse and the Cherry Tree' and 'Suddenly I See.' Such spontaneous cultural events highlight the power of music in uplifting public spirits during routine travel.",
+            "url": "https://brobible.com/culture/article/kt-tunstall-flight-plane-southwest-concert-reaction-delete-post-video/",
             "category": "National",
-            "date": "2026-12-27T17:32:24Z"
+            "date": "2026-12-28T17:27:19Z"
         },
         {
-            "title": "ratecenter added to PyPI",
-            "summary": "A new telecom intelligence tool provides offline data verification for US and Canadian phone numbers, detailing carrier ownership, historical assignments, and regulatory status. For SSB aspirants, understanding secure communication infrastructure, intelligence gathering, and technological self-reliance is vital for comprehending modern information warfare and strategic defense logistics.",
-            "url": "https://pypi.org/project/ratecenter/",
-            "category": "Sci & Tech",
-            "date": "2026-12-27T16:34:11Z"
-        },
-        {
-            "title": "BetMGM Bonus Code FOXNEWS Unlocks $1500 First Bet Cover for This Sunday NFL Slate, Week 16",
-            "summary": "Despite holding an 8-6 record and staying strong in the NFL playoff race, the Cleveland Browns remain underdogs against the 4-9-1 Baltimore Ravens. This matchup highlights the unpredictable nature of divisional rivalries in professional sports, where regular-season standings often take a back seat to intense head-to-head competition and team momentum heading into the season's final stretch.",
-            "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-unlocks-1500-first-bet-cover-sunday-nfl-slate-week-16",
+            "title": "US Military attack on Cuba violates international law says UN chief",
+            "summary": "UN Secretary-General Ant\u00f3nio Guterres has urged the United States and Cuba to avoid new military escalations and resolve their bilateral differences through diplomatic dialogue. Speaking at UN headquarters, he emphasized regional stability, urging both nations to exercise restraint and prioritize peaceful negotiations over conflict, a development crucial for aspirants monitoring international relations and diplomacy.",
+            "url": "https://news.un.org/en/story/2026/12/1169081",
             "category": "International",
-            "date": "2026-12-27T15:54:26Z"
+            "date": "2026-12-28T17:23:45Z"
         },
         {
-            "title": "The happiest part of my marriage takes just 20 minutes a day and involves a martini and no phones",
-            "summary": "Maintaining strong interpersonal connections and daily communication rituals is vital for building resilience, emotional intelligence, and mutual support. For SSB aspirants, understanding human dynamics, empathy, and relationship management is crucial for effective leadership and clearing the psychological assessment tests.",
-            "url": "https://www.businessinsider.com/regular-sundowner-time-helps-wife-husband-truly-connect-ritual-2026-12",
+            "title": "9 Songs Written Under the Influence of Drugs",
+            "summary": "Lenny Lipton, lyricist of the 1960s classic 'Puff the Magic Dragon', has reiterated that the song is merely a nostalgic children's tune about the loss of childhood innocence, dispelling decades-old urban legends linking its whimsical lyrics to drug culture\u2014a reminder for SSB aspirants on the importance of critical analysis and looking beyond surface-level assumptions.",
+            "url": "https://www.mentalfloss.com/entertainment/music/songs-written-under-influence-drugs",
             "category": "National",
-            "date": "2026-12-27T15:12:01Z"
+            "date": "2026-12-28T17:00:03Z"
         },
         {
-            "title": "10 Fun Facts About 'The Angry Birds Movie 3,' From a Sonic Cameo to a Surprise Kardashian Family Debut",
-            "summary": "Popular animated franchise \"The Angry Birds Movie 3\" has officially returned to U.S. theaters after a seven-year hiatus. The latest installment follows the iconic lead character navigating the challenges of fatherhood alongside his traditional adventures, appealing to both nostalgic audiences and new viewers alike.",
-            "url": "https://www.ibtimes.com.au/angry-birds-movie-3-facts-cast-review-1882030",
-            "category": "International",
-            "date": "2026-12-27T14:43:35Z"
-        },
-        {
-            "title": "With 8 engines in Hand for AMCA prototypes, MoD moves to close delayed GE F414-INS6 deal",
-            "summary": "The Ministry of Defence has issued an Expression of Interest to a Bharat Forge-led consortium for the indigenous production of five prototypes of India's fifth-generation Advanced Medium Combat Aircraft (AMCA). This crucial step marks a major milestone in bolstering India's domestic defense manufacturing capabilities and cutting-edge stealth fighter program for the Indian Air Force.",
-            "url": "https://www.thehindubusinessline.com/news/with-8-engines-in-hand-for-amca-prototypes-mod-moves-to-close-delayed-ge-f414-ins6-deal/article71862044.ece",
+            "title": "Serbia. Guvernul confirm\u0103 c\u0103 armata a dobor\u00e2t \u00een urm\u0103 cu dou\u0103 zile o dron\u0103 care survola deasupra zonei restric\u021bionate din Baric, unde au avut loc mai multe deflagra\u021bii la o uzin\u0103 militar\u0103. Nu a precizat, \u00eens\u0103, originea dronei sau cine o controla.",
+            "summary": "The Serbian government confirmed that its armed forces shot down a drone flying over a restricted area near the Prva Iskra ammunition factory in Baric, following a recent explosion. This incident highlights heightened security measures and vigilance surrounding critical national defense infrastructure amid regional tensions, serving as a relevant case study for SSB aspirants on airspace security and threat neutralization.",
+            "url": "https://www.biziday.ro/380461-2/",
             "category": "Defence",
-            "date": "2026-12-27T13:56:05Z"
+            "date": "2026-12-28T16:36:00Z"
+        },
+        {
+            "title": "Three soldiers killed in Machil avalanche",
+            "summary": "Three Indian Army personnel tragically lost their lives after a massive avalanche struck a forward post in the Machil sector along the Line of Control in Jammu and Kashmir's Kupwara district. This incident highlights the extreme climatic challenges and geographical hazards faced by our troops while securing high-altitude borders in treacherous weather conditions.",
+            "url": "https://www.thehindubusinessline.com/news/national/three-soldiers-killed-in-machil-avalanche/article71866015.ece",
+            "category": "Defence",
+            "date": "2026-12-28T16:07:48Z"
+        },
+        {
+            "title": "College football coaching carousel grades: Marks for every FBS hire in the 2026-27 cycle",
+            "summary": "Coach Philip Vigil's inspiring career turnaround\u2014from a challenging 1-10 debut season at Division II Western New Mexico to achieving greater success\u2014highlights the core leadership traits of resilience, adaptability, and continuous improvement. For SSB aspirants, this journey exemplifies how overcoming initial failures through perseverance and strategic vision is essential for long-term success in any demanding leadership role.",
+            "url": "https://www.cbssports.com/college-football/news/college-football-coaching-carousel-grades-all-fbs-hires-2026-27-cycle/",
+            "category": "National",
+            "date": "2026-12-28T15:16:11Z"
+        },
+        {
+            "title": "LANTERNS Showrunner Offers Season 2 Update as DC Studios\u2019 Future Remains Uncertain",
+            "summary": "Despite critical acclaim and massive popularity as a major television hit, the future of DC Studios' latest project hangs in the balance. Internal restructuring and shifting strategic priorities under current studio leadership have cast uncertainty over its anticipated second season renewal, highlighting the volatile nature of modern entertainment franchise management.",
+            "url": "https://geektyrant.com/news/lanterns-showrunner-offers-season-2-update-as-dc-studios-future-remains-uncertain",
+            "category": "International",
+            "date": "2026-12-28T14:00:00Z"
+        },
+        {
+            "title": "Building a C++ Build System with C++ Modules Support",
+            "summary": "This technical blog post shares key insights, ideas, and practical points gathered during the implementation of a software build system. It serves as a valuable resource for developers and engineers interested in understanding the complexities of designing and building efficient compilation and project management tools from scratch.",
+            "url": "https://ozgurakkurt.com/blog/cpp-build-system/",
+            "category": "Sci & Tech",
+            "date": "2026-12-28T13:58:56Z"
+        },
+        {
+            "title": "Vietnam grants first crypto exchange license to SCEX",
+            "summary": "Vietnam has issued its maiden cryptocurrency exchange license, setting a strict six-month compliance window for domestic investors to transition away from unlicensed trading platforms or face penalties. This regulatory move by the Ministry of Finance aims to formalize digital asset trading, enhance financial oversight, and mitigate risks associated with unregulated crypto markets within the country.",
+            "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex",
+            "category": "International",
+            "date": "2026-12-28T13:48:41Z"
+        },
+        {
+            "title": "halogen 2.2.2",
+            "summary": "The provided article text is incomplete and appears to be a website loading error message rather than a news report. Therefore, no substantive current affairs or defense-related information is available to summarize for SSB aspirants at this moment.",
+            "url": "https://pypi.org/project/halogen/2.2.2/",
+            "category": "National",
+            "date": "2026-12-28T12:19:55Z"
+        },
+        {
+            "title": "From Rafale and Tejas to S-400 and BrahMos: India's defence journey in 2026",
+            "summary": "As India marches toward its vision of 'Viksit Bharat' by 2047, the nation celebrates significant milestones leading into 2027. Key achievements include record-breaking defense and commercial exports, rapid advancements in indigenous technology, and a massive surge in installed clean energy capacity, showcasing robust economic growth, strategic self-reliance, and sustainable development across multiple strategic sectors.",
+            "url": "https://timesofindia.indiatimes.com/defence/news/from-rafale-and-tejas-to-s-400-and-brahmos-indias-defence-journey-in-2026/articleshow/137108326.cms",
+            "category": "National",
+            "date": "2026-12-28T12:04:53Z"
+        },
+        {
+            "title": "The Cube Collective Is Listening",
+            "summary": "A researcher has developed an advanced smart-home cube equipped with mmWave radar technology that continuously listens, thinks, and analyzes human presence to automate household appliances like televisions. This innovation highlights the rapid integration of intelligent sensing and machine learning in modern ambient computing, enhancing everyday convenience and smart-living ecosystems.",
+            "url": "https://hackaday.com/2026/12/28/the-cube-collective-is-listening/",
+            "category": "Sci & Tech",
+            "date": "2026-12-28T12:00:44Z"
+        },
+        {
+            "title": "Fantasy football Week 17 PPR rankings: Walker, Hubbard, Bowers boost title lineups",
+            "summary": "While this article focuses on fantasy football rankings and player injuries for Week 17, it falls outside the purview of current affairs relevant to SSB interviews. Aspirants should focus on national, international, defence, and science & tech news rather than sports entertainment updates for their general awareness preparation.",
+            "url": "https://www.thebiglead.com/fantasy-football-week-17-ppr-rankings-kenneth-walker-chuba-hubbard-brock-bowers/",
+            "category": "National",
+            "date": "2026-12-28T11:54:05Z"
+        },
+        {
+            "title": "sada-mri added to PyPI",
+            "summary": "Turan-Cybernetics has introduced the AlphaEvolve Workstation #3 (sada-mri), featuring a CLI tool on port 8783 and an open repository. Drawing its name from linguistic roots meaning 'echo' or 'resonance,' this advanced technological package highlights growing capabilities in specialized computational systems and digital infrastructure, relevant for tech-savvy defence aspirants keeping pace with modern technological innovations.",
+            "url": "https://pypi.org/project/sada-mri/",
+            "category": "Sci & Tech",
+            "date": "2026-12-28T11:41:17Z"
+        },
+        {
+            "title": "ASK IRA: Is it time for the Heat to accept that things again have to change?",
+            "summary": "Sports analysts and fans are fiercely debating the tactical decisions of NBA coaches like Erik Spoelstra, questioning defensive strategies against three-pointers and struggling player performances. For SSB aspirants, this highlights the critical leadership qualities of adaptability, quick decision-making under pressure, and accountability during crises\u2014traits essential for effective military command and team management.",
+            "url": "https://www.sun-sentinel.com/2026/12/28/ask-ira-is-it-time-for-the-heat-to-accept-that-things-again-have-to-change/",
+            "category": "National",
+            "date": "2026-12-28T11:05:00Z"
+        },
+        {
+            "title": "Cleared for take-off, short of airlines",
+            "summary": "In 2026, India's civil aviation sector faced a significant downturn marked by declining air traffic and the suspension of SpiceJet's operations in December. This turbulence highlights critical infrastructure and financial vulnerabilities within the industry, serving as a vital case study for SSB aspirants analyzing national economic stability, logistical challenges, and sector-specific crisis management in modern India.",
+            "url": "https://www.thehindubusinessline.com/news/cleared-for-take-off-short-of-airlines/article71864708.ece",
+            "category": "National",
+            "date": "2026-12-28T10:27:48Z"
+        },
+        {
+            "title": "Three Army Soldiers\u2019 Bodies Recovered After Massive Avalanche Hits Machil Sector in Kupwara; Search On for Fourth Missing Jawan",
+            "summary": "Bodies of three Army personnel missing after an avalanche struck the Machil sector along the Line of Control (LoC) in Jammu and Kashmir's Kupwara district have been recovered. Rescue operations faced severe challenges due to heavy snow and adverse weather conditions in the high-altitude terrain before successfully locating the soldiers.",
+            "url": "https://kashmirnewsbureau.com/three-army-soldiers-bodies-recovered-after-massive-avalanche-hits-machil-sector-in-kupwara-search-on-for-fourth-missing-jawan/",
+            "category": "Defence",
+            "date": "2026-12-28T10:19:01Z"
+        },
+        {
+            "title": "Why I Bought The Blancpain \u00d7 Swatch Scuba Fifty Fathoms Green Abyss",
+            "summary": "A recent psychological study explores the phenomenon of 'impulse buying,' defined as a sudden and persistent urge to purchase items immediately. Understanding these consumer triggers is vital for analyzing modern economic behavior, retail market trends, and psychological decision-making processes relevant to everyday leadership and administrative awareness.",
+            "url": "https://www.fratellowatches.com/why-i-bought-the-blancpain-x-swatch-scuba-fifty-fathoms-green-abyss/",
+            "category": "Sci & Tech",
+            "date": "2026-12-28T10:00:36Z"
+        },
+        {
+            "title": "Two-pion exchange potential in ${D}^{(*)}{D}^{(*)}$ system",
+            "summary": "The provided text snippet lacks substantive news content, indicating only that the article is available for reuse under the Creative Commons Attribution 4.0 International license. For SSB aspirants, staying updated requires following verified national, defense, and international current affairs rather than licensing metadata.",
+            "url": "https://link.aps.org/doi/10.1103/w7m9-kh51",
+            "category": "National",
+            "date": "2026-12-28T10:00:00Z"
+        },
+        {
+            "title": "Boko Haram kills 56 Chadian soldiers",
+            "summary": "Boko Haram militants killed 56 Chadian soldiers and wounded 145 others in a devastating attack in the Lake Chad region, marking one of the deadliest strikes against the Central African nation\u2019s military in recent times. The incident highlights the persistent asymmetric security threats posed by insurgent groups in the region, underscoring the critical need for robust counter-terrorism strategies and regional stability.",
+            "url": "https://rt-english.com/africa/650647-boko-haram-kills-56-chadian-soldiers/",
+            "category": "International",
+            "date": "2026-12-28T09:38:43Z"
+        },
+        {
+            "title": "Green Lantern: The Dying Of The Light First Look Reveals Fugitive Old Man Hal Jordan In DC Black Label Comic",
+            "summary": "After two decades of imprisonment for unfounded crimes, former Green Lantern Hal Jordan is finally free and on the run. In this upcoming March release, Jordan must fight relentlessly for one final opportunity to clear his name and prove his ultimate innocence in a high-stakes interstellar narrative.",
+            "url": "https://comicbookmovie.com/comics/dc-comics/green-lantern-the-dying-of-the-light-first-look-reveals-fugitive-old-man-hal-jordan-in-dc-black-label-comic-a231719",
+            "category": "Sci & Tech",
+            "date": "2026-12-28T09:32:00Z"
+        },
+        {
+            "title": "DefenceTech Startup UNMANND raises $5 million in seed funding led by Accel and Speciale Invest",
+            "summary": "DefenceTech startup UNMANND has raised $5 million in seed funding to advance its autonomous counter-drone interceptors and tactical high-altitude heavy-lift platforms. This critical funding highlights the growing importance of indigenous innovation in counter-UAS technology, directly strengthening India's tactical defence capabilities against evolving aerial threats\u2014an essential topic for SSB aspirants following modern military modernization.",
+            "url": "https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece",
+            "category": "Defence",
+            "date": "2026-12-28T09:10:10Z"
+        },
+        {
+            "title": "Canada's new warships face the design dilemma Ottawa sought to avoid",
+            "summary": "The Royal Canadian Navy and industry partners are evaluating potential hull design modifications for Canada's new River-class destroyers, despite the construction of the lead warship already underway. This assessment aims to address emerging operational requirements and ensure optimal performance for the future surface combatants.",
+            "url": "https://www.cbc.ca/news/politics/navy-destroyers-construction-design-defence-funding-9.7470914",
+            "category": "Defence",
+            "date": "2026-12-28T09:00:00Z"
+        },
+        {
+            "title": "Germany news: Arms exports hit record high in 2026",
+            "summary": "Addiction researchers highlight that New Year's Eve drinking traditions can create psychological hurdles, making it significantly harder for individuals to refuse alcohol subsequently. While youth drinking trends in Germany show gradual shifts, habitual holiday consumption often reinforces dependency cycles, posing challenges for those attempting moderation or sobriety as part of their lifestyle or fitness goals.",
+            "url": "https://www.dw.com/en/germany-news-arms-exports-hit-record-high-in-2026/live-80302889",
+            "category": "National",
+            "date": "2026-12-28T07:41:00Z"
+        },
+        {
+            "title": "SUA au atacat aerian Cuba. Donald Trump anun\u021b\u0103 c\u0103 armata american\u0103 \u201da lansat un atac de precizie\u201d \u0219i revendic\u0103 un succes deplin: \u201dAm distrus instala\u021bia militar\u0103 \u0219i \u0219antierul naval din portul Havanei, locul \u00een care regimul cubanez construia, asambla \u0219i testa diverse drone de atac, at\u00e2t amfibii, c\u00e2t \u0219i aeriene\u201d.",
+            "summary": "US President Donald Trump announced a precision US military strike against Cuba targeting its offensive drone and missile programs. This significant geopolitical development highlights US intervention in the region, impacting international relations, hemispheric security dynamics, and foreign policy strategies relevant to global strategic studies.",
+            "url": "https://www.biziday.ro/380375-2/",
+            "category": "International",
+            "date": "2026-12-28T07:32:31Z"
+        },
+        {
+            "title": "Flight Operations at Srinagar Airport Expected to Resume from 2 PM; ILS Facilities to Remain Unavailable",
+            "summary": "Flight operations at Srinagar International Airport are scheduled to resume from 2:00 PM on Sunday, following temporary disruptions. Airport authorities have confirmed that the first arriving flight will be permitted after this time, clearing the path for the restoration of normal schedules and easing travel for passengers in the region.",
+            "url": "https://kashmirnewsbureau.com/flight-operations-at-srinagar-airport-expected-to-resume-from-2-pm-ils-facilities-to-remain-unavailable/",
+            "category": "National",
+            "date": "2026-12-28T07:12:04Z"
         }
     ]
 }
