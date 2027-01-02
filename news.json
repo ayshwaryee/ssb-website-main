@@ -1,138 +1,166 @@
 {
-    "last_updated": "2027-01-01T19:20:18.493233+00:00",
+    "last_updated": "2027-01-02T04:29:37.886176+00:00",
     "articles": [
         {
-            "title": "openral-hal 0.5.1",
-            "summary": "Due to technical issues, browser settings, or ad blockers, a mandatory section of the website failed to load. Users are advised to check their internet connection, disable extensions, or switch browsers to access the full content. SSB aspirants must stay resilient and adaptable in the face of such unforeseen technical hurdles.",
-            "url": "https://pypi.org/project/openral-hal/0.5.1/",
+            "title": "WB mine blast: Rescue efforts hit fresh hurdle as dewatering exercise halted",
+            "summary": "Rescue and recovery operations at the blast-hit Chinakuri coal mine in West Bengal faced a fresh setback when dewatering efforts were temporarily suspended due to the detection of hazardous conditions. This operation highlights the severe safety challenges and complex engineering hurdles involved in disaster management and industrial rescue missions in deep underground environments.",
+            "url": "https://www.thehindubusinessline.com/news/national/wb-mine-blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-exercise-halted/article71878968.ece",
+            "category": "National",
+            "date": "2027-01-01T03:43:55Z"
+        },
+        {
+            "title": "Massive avalanche buries Kashmir village in India, leaving 65 dead",
+            "summary": "A massive avalanche in a remote village of Indian-administered Kashmir has resulted in a tragic loss of life, with reports confirming at least 60 to 65 fatalities. Rescue and relief operations by disaster management teams were swiftly mobilized in the challenging terrain. Such natural disasters highlight the harsh environmental conditions faced by security personnel and locals in the region.",
+            "url": "https://english.khabarhub.com/2027/01/581751/",
+            "category": "National",
+            "date": "2027-01-01T02:36:53Z"
+        },
+        {
+            "title": "New Year gold rates: Tanishq vs Malabar vs Kalyan vs Joyalukkas; check 22k gold prices in your city on 1 January 2027",
+            "summary": "As the New Year begins on January 1, 2027, domestic gold prices for 22-karat remain elevated, hovering above \u20b91.14 lakh per 10 grams across leading retail jewellers like Tanishq and Malabar Gold. This surge reflects sustained market demand and economic trends impacting precious metals at the start of the year.",
+            "url": "https://www.livemint.com/money/personal-finance/new-year-gold-rates-tanishq-vs-malabar-vs-kalyan-vs-joyalukkas-check-22k-gold-prices-in-your-city-on-1-january-2027-11798766567103.html",
+            "category": "National",
+            "date": "2027-01-01T02:29:36Z"
+        },
+        {
+            "title": "Putin says \"together we will prevail\" as Russia welcomes 2027 amid war with Ukraine",
+            "summary": "In his New Year's Eve address, Russian President Vladimir Putin projected strong defiance, expressing absolute confidence in Russia's military goals and ultimate victory in the ongoing conflict. He praised the nation's armed forces for their resilience and unity, signaling no retreat from Moscow's geopolitical objectives as the war enters a new phase.",
+            "url": "https://m.economictimes.com/news/international/world-news/putin-says-together-we-will-prevail-as-russia-welcomes-2027-amid-war-with-ukraine/articleshow/137213673.cms",
+            "category": "International",
+            "date": "2027-01-01T01:37:17Z"
+        },
+        {
+            "title": "Show HN: Remote Instruments \u2013 179 free physical scientific instruments",
+            "summary": "A newly introduced cross-disciplinary catalog offers researchers and enthusiasts free, remote access to real, physical scientific instruments and hardware testbeds over the internet. Users can schedule, program, and operate these sophisticated tools remotely, democratizing advanced scientific experimentation and hands-on technological research on a global scale.",
+            "url": "https://github.com/AshishBora/awesome-remote-instruments",
             "category": "Sci & Tech",
-            "date": "2026-12-31T19:02:49Z"
+            "date": "2027-01-01T00:40:12Z"
+        },
+        {
+            "title": "Fantasy football Week 17 Start 'Em & Sit 'Em: Kaelon Black vaults into must-start RB1 with McCaffrey injury",
+            "summary": "As fantasy football leagues reach their decisive Week 17 championship matchups, managers face critical lineup decisions. Navigating injuries, player rest strategies, and favorable matchups becomes paramount for securing the title. Aspirants must note that strategic planning, adaptability, and execution under pressure are key traits required both in fantasy sports and real-world leadership challenges.",
+            "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-17-start-em-sit-em-christian-mccaffrey-injury-kaelon-black/",
+            "category": "National",
+            "date": "2027-01-01T00:25:55Z"
+        },
+        {
+            "title": "Metal Stitching Sews Cracked Cast Iron Shut Cold With Alloy Keys and Zero Welding",
+            "summary": "Metal stitching is an advanced, heat-free repair technique used to fix fractured components made of cast iron, steel, bronze, and aluminum. By strategically drilling across breaks to insert specialized alloy keys and interlocking studs, this method restores structural integrity without thermal distortion\u2014making it a crucial engineering innovation applicable in heavy machinery maintenance.",
+            "url": "https://lockergnome.com/metal-stitching-sews-cracked-cast-iron-shut-cold/",
+            "category": "Sci & Tech",
+            "date": "2027-01-01T00:15:27Z"
+        },
+        {
+            "title": "2026: The Year Robots Were A Pain In Our Shiny Metal Ass",
+            "summary": "Tech industry leaders have raised concerns over the exceptionally rapid development of Artificial Intelligence, warning of potential future risks. They have called for immediate regulatory frameworks and a slower, more cautious pace of innovation to ensure safety and ethical alignment before AI capabilities outpace human control.",
+            "url": "https://www.wonkette.com/p/2026-the-year-robots-were-a-pain",
+            "category": "Sci & Tech",
+            "date": "2027-01-01T00:01:55Z"
+        },
+        {
+            "title": "Why There Is Still No Peace On Earth",
+            "summary": "US global military presence, encompassing numerous overseas bases and strategic alliances, has historically been justified by perceived foreign threats. However, critics argue that this vast global footprint often leads to overreach and unnecessary geopolitical entanglements, prompting ongoing debates regarding the true necessity and long-term sustainability of America's expansive hegemonic policies.",
+            "url": "https://original.antiwar.com/david_stockman/2026/12/31/why-there-is-still-no-peace-on-earth/",
+            "category": "International",
+            "date": "2027-01-01T00:00:39Z"
+        },
+        {
+            "title": "Fantasy Football 2026: Week 17 preview \u2014 Start/Sit and more",
+            "summary": "As the calendar transitions from 2026 to 2027, sports enthusiasts enter Week 17 of the NFL season, coinciding with high-stakes fantasy football championships. This period marks a crucial juncture for competitive leagues as participants vie for championship titles amid the New Year celebrations.",
+            "url": "https://www.bigblueview.com/new-york-giants-roster/186177/fantasy-football-2026-week-17-preview-start-sit-and-more",
+            "category": "National",
+            "date": "2026-12-31T23:00:00Z"
+        },
+        {
+            "title": "stagerail added to PyPI",
+            "summary": "StageRail has released version 1.4.0 of its configuration-driven agentic software factory orchestrator. Easily installable via PyPI, this self-hosted tool aims to streamline and secure software development pipelines by meticulously managing stages and transitions, enhancing automation efficiency for tech developers.",
+            "url": "https://pypi.org/project/stagerail/",
+            "category": "Sci & Tech",
+            "date": "2026-12-31T22:46:44Z"
+        },
+        {
+            "title": "Ukraine says three people killed during new year truce with Russia",
+            "summary": "Russia and Ukraine exchanged accusations over ceasefire violations while successfully completing the fourth stage of a significant prisoner-of-war exchange. Despite ongoing hostilities and broken holiday truce agreements, the humanitarian prisoner swap proceeded, highlighting complex dynamics on the diplomatic and military fronts as the conflict continues to impact regional stability.",
+            "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+            "category": "International",
+            "date": "2026-12-31T22:40:07Z"
+        },
+        {
+            "title": "26 Minutes To Decide: Pentagon Says China Is Getting Closer To \"Launch On Warning\" Nuclear Posture",
+            "summary": "A historical 1960 incident where the US mistook the Moon for a Soviet missile strike highlights the critical dangers of early warning radar anomalies. As the Pentagon notes modern escalations involving China, such historical errors underscore the vital importance of accurate intelligence, technological reliability, and cool-headed crisis management in preventing accidental nuclear conflict.",
+            "url": "https://www.zerohedge.com/military/26-minutes-decide-pentagon-says-china-getting-closer-launch-warning-nuclear-posture",
+            "category": "Defence",
+            "date": "2026-12-31T22:10:00Z"
+        },
+        {
+            "title": "My 10 Favorite TV Shows of 2026: Knights, Nightmares, Superheroes, and Everything in Between",
+            "summary": "A review of the fictional series 'A Knight of the Seven Kingdoms' highlights its engaging adventure set in Westeros, following a wandering knight and his companion. While entertaining for pop culture enthusiasts, it holds no relevance to current national security, defence developments, or strategic affairs crucial for SSB aspirants.",
+            "url": "https://geektyrant.com/news/y70ienhs58go4o0oabf5zo3uqf3x7t",
+            "category": "National",
+            "date": "2026-12-31T22:00:00Z"
+        },
+        {
+            "title": "Wisconsin governor reaches deals with 5 of 11 tribes to launch online sports gambling",
+            "summary": "Wisconsin moved closer to legalizing online sports gambling as the outgoing governor finalized agreements with five of the state's eleven American Indian tribes. This marks a significant step toward expanding regulated betting markets within tribal lands, pending federal approvals and final state implementation.",
+            "url": "https://abcnews.com/US/wireStory/wisconsin-governor-reaches-deals-5-11-tribes-launch-139287762",
+            "category": "National",
+            "date": "2026-12-31T21:39:14Z"
+        },
+        {
+            "title": "Fantasy Football Rankings: Hayden Winks' QB/TE/DEF/K Blueprint for Week 17",
+            "summary": "The provided text appears to be an excerpt from a sports or fantasy analysis column discussing player rankings and weekly positional breakdowns. As this content lacks relevance to current affairs, national security, or SSB preparation, no significant defense or geopolitical updates are conveyed in this snippet.",
+            "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-rankings-hayden-winks-qbtedefk-blueprint-for-week-17-211723808.html",
+            "category": "National",
+            "date": "2026-12-31T21:17:23Z"
+        },
+        {
+            "title": "Behind the scenes at one of Ottawa's New Year's Eve fireworks displays",
+            "summary": "Months of meticulous planning, intricate wiring, and extensive preparation went into orchestrating a spectacular New Year's Eve fireworks display by Gatineau native Maxime Lessard-Giroux. Such complex coordination and execution highlight the value of meticulous attention to detail, advanced planning, and rigorous preparation\u2014qualities essential for SSB aspirants in strategic planning and operational management.",
+            "url": "https://www.cbc.ca/news/canada/ottawa/behind-the-scenes-at-one-of-ottawa-s-new-year-s-eve-fireworks-displays-9.7478378",
+            "category": "National",
+            "date": "2026-12-31T21:04:57Z"
         },
         {
             "title": "openral-runner 0.5.1",
-            "summary": "The provided news text appears to be an error message regarding a website failure to load due to browser settings, network issues, or ad blockers. No substantive defence, national, international, or scientific information was contained in the provided article text to summarize for SSB aspirants.",
+            "summary": "The provided article text is incomplete due to a loading error, likely caused by network issues, browser settings, or ad-blockers. Consequently, no specific news content is available for summarization. Aspirants are advised to ensure stable connectivity and check browser configurations to access news updates.",
             "url": "https://pypi.org/project/openral-runner/0.5.1/",
             "category": "National",
             "date": "2026-12-31T19:02:41Z"
         },
         {
             "title": "nba-projected-minutes added to PyPI",
-            "summary": "A new open-source Python tool allows users to easily access and analyze NBA projected player minutes and real-time injury reports for free without any registration. This lightweight library simplifies sports analytics data retrieval, making it accessible for developers and basketball enthusiasts interested in automated data processing and predictive modeling.",
+            "summary": "A developer has released a free Python tool, available via pip, to instantly access projected NBA minutes and player injury reports without requiring any sign-up. This open-source utility simplifies sports data analysis and scripting for enthusiasts looking to integrate real-time basketball statistics directly into their custom Python applications.",
             "url": "https://pypi.org/project/nba-projected-minutes/",
             "category": "Sci & Tech",
             "date": "2026-12-31T19:00:28Z"
         },
         {
             "title": "The best meal prep containers to help you get organized in the kitchen",
-            "summary": "Meal prepping helps individuals stay on autopilot regarding healthy eating habits by preparing meals and snacks in advance, according to Dr. Lisa Young, a New York University nutrition professor. This practice promotes better dietary choices, saves time, and ensures nutritional control, making it an effective strategy for maintaining a disciplined and healthy lifestyle amidst busy daily schedules.",
+            "summary": "Meal prepping is a practical strategy that simplifies healthy eating by reducing decision fatigue and ensuring nutritious food is readily available. By planning and preparing meals in advance, individuals can maintain better control over their diet, save time, and stay focused on health and fitness goals with minimal daily effort.",
             "url": "https://www.nbcnews.com/select/shopping/best-meal-prep-containers-rcna617122",
             "category": "Sci & Tech",
             "date": "2026-12-31T18:45:43Z"
         },
         {
-            "title": "Anubhav Singh Bassi buys \u20b97 crore Mumbai home: Meet the other celebrities investing in DLF The Westpark",
-            "summary": "Stand-up comedian and actor Anubhav Singh Bassi has purchased a luxury apartment valued at approximately \u20b97 crore in DLF The Westpark, located in Andheri West, Mumbai. This real estate investment highlights the growing financial success and prominent profile of independent artists within India's thriving entertainment and media industry.",
-            "url": "https://www.livemint.com/industry/real-estate/anubhav-singh-bassi-buys-rs-7-crore-mumbai-home-meet-the-other-celebrities-investing-in-dlf-the-westpark-11798736661758.html",
-            "category": "National",
-            "date": "2026-12-31T17:20:04Z"
-        },
-        {
-            "title": "19 Full House Cast Stories: Who Came Back For Fuller House?",
-            "summary": "The television sequel series 'Fuller House,' which premiered in 2016, focused on the next generation taking charge of the iconic Tanner household. While the show featured nostalgic appearances from several original cast members for special reunions and milestone events, others chose not to return, marking a nostalgic yet evolving continuation of the beloved classic sitcom.",
-            "url": "https://www.thepinknews.com/2026/12/31/full-house-cast-returns/",
-            "category": "National",
-            "date": "2026-12-31T17:05:04Z"
-        },
-        {
             "title": "Men of Steel: The Films of Christopher Reeve, Superman and Beyond",
-            "summary": "This article is part of the 'Men of Steel' profile series, which historically explores notable figures associated with iconic roles like Superman (such as George Reeves and Kirk Alyn). However, the provided text snippet is incomplete and lacks current defence, national, or geopolitical relevance required for SSB preparation.",
+            "summary": "This article is part of the 'Men of Steel' profile series, which historically explores iconic actors and figures associated with the Superman legacy, such as George Reeves and Bob Holiday. However, the provided text contains incomplete fragments from a lengthy biographical retrospective and lacks current defense, national, or geopolitical significance.",
             "url": "https://comicbookmovie.com/exclusives/men-of-steel-the-films-of-christopher-reeve-superman-and-beyond-a231779",
             "category": "National",
             "date": "2026-12-31T16:48:00Z"
         },
         {
-            "title": "Week 17 Fantasy Football Rankings: TE, K, DEF",
-            "summary": "While the provided text discusses fantasy football player matchups involving Isaiah Likely, Tyler Warren, and Juwan Johnson, it contains no strategic, defence, or national news relevance required for SSB aspirants preparing for general awareness assessments.",
-            "url": "https://www.nbcsports.com/fantasy/football/news/week-17-fantasy-football-rankings-te-k-def",
-            "category": "National",
-            "date": "2026-12-31T16:38:45Z"
-        },
-        {
             "title": "Week 17 Fantasy Football Rankings: WR",
-            "summary": "In recent NFL action, wide receiver Amon-Ra St. Brown demonstrated resilience by playing through a rib injury against the Bears. Meanwhile, teammates Parker Washington and Pat Bryant are focused on overcoming recent setbacks, specifically a quiet fantasy performance and a lost fumble, respectively, as they prepare to bounce back in upcoming games.",
+            "summary": "This sports news snippet highlights NFL players overcoming recent setbacks, including Amon-Ra St. Brown playing through a rib injury against the Bears, Parker Washington aiming to recover from a quiet fantasy outing, and Pat Bryant looking to bounce back after a lost fumble. Such resilience and mental toughness under pressure are key traits evaluated in SSB aspirants.",
             "url": "https://www.nbcsports.com/fantasy/football/news/week-17-fantasy-football-rankings-wr",
-            "category": "International",
+            "category": "National",
             "date": "2026-12-31T16:38:43Z"
         },
         {
             "title": "Week 17 Fantasy Football Rankings: RB",
-            "summary": "This article discusses fantasy football strategies, highlighting player performances and matchups for running backs like Ashton Jeanty, Sean Tucker, and Jeremiyah Love as they head into crucial games. While not directly related to defense, maintaining situational awareness and strategic planning are core analytical skills valuable for SSB aspirants.",
+            "summary": "This sports news snippet highlights top-performing American football running backs, including Ashton Jeanty, Sean Tucker, and Jeremiyah Love, as they prepare for crucial upcoming matchups and fantasy football performances. Such athletic analyses focus on strategy, player value, and game tactics, which align with physical endurance and competitive assessment.",
             "url": "https://www.nbcsports.com/fantasy/football/news/week-17-fantasy-football-rankings-rb",
             "category": "National",
             "date": "2026-12-31T16:38:42Z"
-        },
-        {
-            "title": "Week 17 Fantasy Football Rankings: QB",
-            "summary": "Although the provided text discusses American football player matchups like Caleb Williams, Spencer Rattler, and Jameis Winston for a sports streaming context, it lacks substantive news for SSB aspirants regarding defense, national affairs, international relations, or science and technology. Candidates should focus on current affairs relevant to national security and governance.",
-            "url": "https://www.nbcsports.com/fantasy/football/news/week-17-fantasy-football-rankings-qb",
-            "category": "National",
-            "date": "2026-12-31T16:38:41Z"
-        },
-        {
-            "title": "The 15 Best Netflix Limited Series of 2026",
-            "summary": "Netflix continues its strong run in 2026 with a diverse lineup of hit limited series across crime, horror, and prestige period dramas, captivating global audiences and reinforcing the streaming platform's dominance in high-quality episodic content and binge-worthy entertainment production.",
-            "url": "https://www.whats-on-netflix.com/what-to-watch/the-15-best-netflix-limited-series-of-2026/",
-            "category": "Sci & Tech",
-            "date": "2026-12-31T16:12:39Z"
-        },
-        {
-            "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-            "summary": "Russia and Ukraine exchanged 700 prisoners of war amidst mutual accusations of violations during a 48-hour holiday ceasefire brokered for the New Year. This exchange marks a rare humanitarian development amid the ongoing conflict, highlighting the complex dynamics of wartime negotiations and prisoner management that are critical for SSB aspirants tracking geopolitical developments.",
-            "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
-            "category": "International",
-            "date": "2026-12-31T16:05:31Z"
-        },
-        {
-            "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
-            "summary": "Despite having open-source access to millions of lines of code, modern users often feel a lack of true control over their computing environments due to extreme system complexity. For SSB aspirants, this highlights the growing challenge of technological dependency, system transparency, and cybersecurity in an increasingly complex digital landscape.",
-            "url": "https://alexalejandre.com/interviews/doug-moen/",
-            "category": "Sci & Tech",
-            "date": "2026-12-31T16:03:25Z"
-        },
-        {
-            "title": "Three New Year\u2019s Resolutions for the 2027 New York Yankees",
-            "summary": "As 2026 concludes and 2027 begins, the New York Yankees are eager to move past another disappointing postseason and refocus on future strategic improvements. For SSB aspirants, this highlights the crucial leadership traits of resilience, introspection, and strategic re-evaluation after setbacks, emphasizing that enduring success requires continuous adaptation and a forward-looking mindset in both sports and defense planning.",
-            "url": "https://sports.yahoo.com/mlb/articles/three-resolutions-2027-york-yankees-150051556.html",
-            "category": "National",
-            "date": "2026-12-31T15:00:51Z"
-        },
-        {
-            "title": "Turkey wants US to end sanctions \u2018as soon as possible\u2019",
-            "summary": "US Ambassador Tom Barrack acknowledged Turkey's statement regarding the removal of its Russian-made S-400 missile defense systems, noting that Washington will independently verify their departure. This development is significant for bilateral relations and NATO defense dynamics, potentially paving the way for resolving past disputes over advanced military technology acquisitions between the allied nations.",
-            "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/turkey-wants-us-to-end-sanctions-as-soon-as-possible",
-            "category": "International",
-            "date": "2026-12-31T14:24:41Z"
-        },
-        {
-            "title": "FanGraphs Q&A and Sunday Notes: The Best Quotes Of 2026",
-            "summary": "In 2026, extensive interviews with various figures within the sports industry provided deep insights into the game. Perspectives and key takeaways from these conversations were featured prominently in the Sunday Notes column and the Talks Hitting series, highlighting ongoing developments and trends in professional sports.",
-            "url": "https://blogs.fangraphs.com/fangraphs-qa-and-sunday-notes-the-best-quotes-of-2026/",
-            "category": "National",
-            "date": "2026-12-31T14:00:40Z"
-        },
-        {
-            "title": "Avalanche kills at least 65 people in India's Kashmir region",
-            "summary": "An avalanche struck a Himalayan village in Indian-administered Kashmir, resulting in the tragic deaths of at least 65 people, with rescue operations underway amid fears of more trapped villagers. This highlights the severe weather challenges faced in high-altitude regions, emphasizing the critical role of disaster management and specialized mountain rescue capabilities crucial for security forces operating in such terrains.",
-            "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-            "category": "National",
-            "date": "2026-12-31T11:28:51Z"
-        },
-        {
-            "title": "Dozens feared dead after avalanche buries Kashmir village",
-            "summary": "A massive avalanche triggered by the heaviest snowfall in decades in Indian Kashmir has left around 60 people dead. The severe weather has severely disrupted normal life, blocked vital transportation routes, and prompted rescue operations by disaster management and security forces in the vulnerable Himalayan region.",
-            "url": "https://www.irishtimes.com/world/asia-pacific/2026/12/31/dozens-feared-dead-after-avalanche-buries-kashmir-village/",
-            "category": "National",
-            "date": "2026-12-31T10:21:55Z"
         }
     ]
 }
